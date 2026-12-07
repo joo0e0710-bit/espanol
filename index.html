@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스페인어 시험 대비 전체 예문·연습문제 웹앱 (제13과~제17과 · 1차~4차)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'Inter', 'Noto Sans KR', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            paper: 'var(--bg-paper)',
+            ink: 'var(--text-ink)',
+            muted: 'var(--text-muted)',
+            rule: 'var(--border-rule)',
+            wash: 'var(--bg-wash)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-paper: #ffffff;
+      --text-ink: #111111;
+      --text-muted: #525252;
+      --border-rule: #e5e7eb;
+      --bg-wash: #fafafa;
+      --surface-elevated: #f5f5f5;
+      --border-strong: #d4d4d4;
+      --input-bg: #ffffff;
+      --input-border: #d4d4d4;
+      --header-bg: rgba(255, 255, 255, 0.95);
+    }
+
+    html.dark {
+      --bg-paper: #121316;
+      --text-ink: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border-rule: #262930;
+      --bg-wash: #191b20;
+      --surface-elevated: #20232a;
+      --border-strong: #373c47;
+      --input-bg: #16181d;
+      --input-border: #373c47;
+      --header-bg: rgba(18, 19, 22, 0.94);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-paper);
+      color: var(--text-ink);
+      font-family: 'Pretendard', 'Inter', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .sticky-header-surface {
+      background-color: var(--header-bg);
+    }
+
+    .surface-chip {
+      background-color: var(--surface-elevated);
+      border-color: var(--border-rule);
+    }
+
+    .input-surface {
+      background-color: var(--input-bg);
+      border-color: var(--input-border);
+      color: var(--text-ink);
+    }
+
+    .es-copy {
+      font-family: 'Inter', 'Noto Sans KR', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 12mm 11mm;
+      }
+
+      :root,
+      html.dark {
+        --bg-paper: #ffffff !important;
+        --text-ink: #000000 !important;
+        --text-muted: #404040 !important;
+        --border-rule: #d4d4d4 !important;
+        --bg-wash: #ffffff !important;
+        --surface-elevated: #f5f5f5 !important;
+        --border-strong: #bdbdbd !important;
+        --input-bg: #ffffff !important;
+        --input-border: #666666 !important;
+        --header-bg: #ffffff !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 9.5pt;
+        line-height: 1.4;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .print-only {
+        display: block !important;
+      }
+
+      .round-section {
+        border: 1px solid #bdbdbd !important;
+        box-shadow: none !important;
+        margin-bottom: 14px !important;
+        padding: 10px 12px !important;
+        background: #ffffff !important;
+      }
+
+      .question-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        border: 1px solid #d4d4d4 !important;
+        padding: 8px 10px !important;
+        background: #ffffff !important;
+      }
+
+      input[type="text"],
+      textarea {
+        border: none !important;
+        border-bottom: 1px solid #666666 !important;
+        border-radius: 0 !important;
+        background: transparent !important;
+        color: #000000 !important;
+        padding: 2px 2px !important;
+      }
+
+      .answer-panel {
+        display: block !important;
+        background: #fafafa !important;
+        border-color: #d4d4d4 !important;
+      }
+    }
+
+    .print-only {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink min-h-screen">
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-30 sticky-header-surface backdrop-blur border-b border-rule no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5">
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-[11px] font-bold tracking-wider uppercase px-2 py-0.5 rounded bg-ink text-paper">
+              LECCIONES 13–17 FULL SET
+            </span>
+            <span class="text-xs text-muted">
+              대화문 제외 · 전 예문 &amp; 연습문제 100% 수록 · 1차~4차 전체 회차
+            </span>
+          </div>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight text-ink mt-1">
+            스페인어 시험 대비 전체 예문·연습문제 웹앱
+          </h1>
+        </div>
+
+        <!-- Global Toolbar -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button
+            id="btn-theme-toggle"
+            type="button"
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-rule bg-wash hover:opacity-85 text-ink transition cursor-pointer inline-flex items-center gap-1.5"
+            aria-label="테마 변경"
+          >
+            <span id="theme-toggle-icon" aria-hidden="true">🌙</span>
+            <span id="theme-toggle-label">어두운 모드</span>
+          </button>
+          <button
+            id="btn-check-round"
+            type="button"
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-ink bg-ink text-paper hover:opacity-90 transition cursor-pointer"
+          >
+            현재 회차 전체 채점
+          </button>
+          <button
+            id="btn-toggle-all-answers"
+            type="button"
+            class="px-3 py-1.5 text-xs font-medium rounded-lg border border-rule bg-paper hover:bg-wash text-ink transition cursor-pointer"
+          >
+            모범답안 전체 토글
+          </button>
+          <button
+            id="btn-print-view"
+            type="button"
+            class="px-3 py-1.5 text-xs font-medium rounded-lg border border-rule bg-paper hover:bg-wash text-ink transition cursor-pointer"
+          >
+            전체 보기 / 인쇄용
+          </button>
+          <button
+            id="btn-reset-round"
+            type="button"
+            class="px-3 py-1.5 text-xs font-medium rounded-lg border border-rule text-muted hover:text-ink transition cursor-pointer"
+          >
+            현재 회차 초기화
+          </button>
+        </div>
+      </div>
+
+      <!-- Overall & Current Round Progress Bar -->
+      <div class="mt-2.5 pt-2 border-t border-rule flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-3 flex-1">
+          <span class="text-xs font-medium text-muted whitespace-nowrap">전체 진도</span>
+          <div class="w-40 sm:w-56 h-2 bg-wash rounded-full overflow-hidden border border-rule">
+            <div id="overall-progress-bar" class="h-full bg-ink transition-all duration-300" style="width: 0%;"></div>
+          </div>
+          <span id="overall-progress-label" class="text-xs font-semibold text-ink tabular-nums whitespace-nowrap">
+            0 / 0 (0%)
+          </span>
+          <span id="round-progress-badge" class="text-[11px] font-medium px-2 py-0.5 rounded surface-chip text-ink border tabular-nums">
+            현재 회차: 0 / 0
+          </span>
+        </div>
+        <div id="status-toast" class="text-xs font-semibold text-ink min-h-[1rem]"></div>
+      </div>
+
+      <!-- Top-Level Lesson Tabs (13과 ~ 17과) -->
+      <div class="mt-2.5">
+        <div id="lesson-tabs-container" class="flex items-center gap-1.5 overflow-x-auto pb-1" role="tablist" aria-label="과 선택">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Secondary Round Sub-Navigation Bar (1차 ~ 4차) -->
+        <div id="round-tabs-container" class="mt-1.5 flex items-center gap-1.5 overflow-x-auto pb-1" role="tablist" aria-label="차수 선택">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Filter & Spanish Character Helper Row -->
+      <div class="mt-2 pt-2 border-t border-rule flex flex-col md:flex-row md:items-center justify-between gap-2">
+        <!-- Status Filter -->
+        <div class="flex items-center gap-1">
+          <span class="text-[11px] font-semibold text-muted mr-1">문항 필터:</span>
+          <button type="button" data-filter="all" class="filter-btn px-2.5 py-1 text-[11px] font-semibold rounded border transition cursor-pointer">
+            전체
+          </button>
+          <button type="button" data-filter="incomplete" class="filter-btn px-2.5 py-1 text-[11px] font-semibold rounded border transition cursor-pointer">
+            미완료
+          </button>
+          <button type="button" data-filter="review" class="filter-btn px-2.5 py-1 text-[11px] font-semibold rounded border transition cursor-pointer">
+            오답 / 대조 필요
+          </button>
+        </div>
+
+        <!-- Spanish Special Character Helper -->
+        <div class="flex flex-wrap items-center gap-1">
+          <span class="text-[11px] font-semibold text-muted mr-1">특수문자:</span>
+          <span id="char-helper-buttons" class="inline-flex flex-wrap items-center gap-1"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Printable Header (Visible only in Print / PDF) -->
+  <div class="print-only max-w-5xl mx-auto px-2 pb-3 mb-4 border-b border-neutral-500">
+    <div class="flex justify-between items-baseline">
+      <h1 id="print-doc-title" class="text-base font-bold text-black">스페인어 시험 대비 연습문제 (제13과~제17과)</h1>
+      <span class="text-xs text-neutral-700">이름: _______________ · 점수: _____ / _____</span>
+    </div>
+    <p class="text-[11px] text-neutral-700 mt-1">
+      1차: 빈칸 채우기 · 2차: 틀린 문법 찾기 · 3차: 고치기 / 그대로 두기(O) · 4차: 스페인어 작문
+    </p>
+  </div>
+
+  <!-- Main Worksheet Container -->
+  <main id="exam-container" class="max-w-5xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Rendered dynamically -->
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="max-w-5xl mx-auto px-4 sm:px-6 py-8 mt-8 border-t border-rule text-xs text-muted flex flex-col sm:flex-row justify-between gap-2 no-print">
+    <span>모든 입력 답안, 채점 상태 및 진도는 브라우저 localStorage에 자동 저장됩니다.</span>
+    <span>13과(100문항×4) · 14과(82문항×4) · 15과(72문항×4) · 16과(78문항×4) · 17과(43문항×4) = 총 1,500문항</span>
+  </footer>
+
+  <script>
+    /**
+     * Compact builder to construct all 4 rounds (1차~4차) for every single sentence
+     * across Lecciones 13–17 without omitting a single item.
+     * Tuple structure: [r1Prompt, r1Ans, r2Prompt, r2Ans, r3Prompt, r3Ans, r4Prompt, r4Ans, explanation]
+     */
+    function buildLessonRounds(lessonNum, title, topic, tuples) {
+      const roundMeta = [
+        {
+          round: 1,
+          shortName: '1차 연습문제',
+          name: '1차 연습문제 · 빈칸 채우기',
+          instruction: '괄호 안의 동사를 알맞게 변형하거나 문맥에 맞는 접속사·관사·관계사·수사·명령형을 쓰시오.'
+        },
+        {
+          round: 2,
+          shortName: '2차 연습문제',
+          name: '2차 연습문제 · 틀린 문법 찾기 (시제/인칭/활용)',
+          instruction: '각 문장에서 시제, 인칭변화, 성·수 일치 또는 문법 표현이 틀린 부분을 찾아 바르게 고치시오.'
+        },
+        {
+          round: 3,
+          shortName: '3차 연습문제',
+          name: '3차 연습문제 · 고치기 / 그대로 두기 (O)',
+          instruction: '문법적으로 틀린 부분이 있으면 고쳐 쓰고, 올바른 문장이면 "O" 버튼을 누르거나 O를 입력하시오.'
+        },
+        {
+          round: 4,
+          shortName: '4차 연습문제',
+          name: '4차 연습문제 · 한국어 보고 스페인어 작문',
+          instruction: '제시된 한국어 문장(또는 변환 지시)을 스페인어로 작문하시오.'
+        }
+      ];
+
+      const rounds = roundMeta.map((meta) => {
+        const questions = tuples.map((t, idx) => {
+          const qNum = idx + 1;
+          const id = `l${lessonNum}-r${meta.round}-q${qNum}`;
+          let prompt = '';
+          let answer = '';
+          if (meta.round === 1) {
+            prompt = t[0];
+            answer = t[1];
+          } else if (meta.round === 2) {
+            prompt = t[2];
+            answer = t[3];
+          } else if (meta.round === 3) {
+            prompt = t[4];
+            answer = t[5];
+          } else {
+            prompt = t[6];
+            answer = t[7];
+          }
+          return {
+            id,
+            lesson: lessonNum,
+            lessonTitle: title,
+            round: meta.round,
+            roundName: meta.name,
+            prompt,
+            answer,
+            explanation: t[8] || ''
+          };
+        });
+
+        return {
+          round: meta.round,
+          shortName: meta.shortName,
+          name: meta.name,
+          instruction: meta.instruction,
+          questions
+        };
+      });
+
+      return {
+        lesson: lessonNum,
+        title,
+        topic,
+        rounds
+      };
+    }
+
+    // =========================================================================
+    // LECCIÓN 13 (100 items × 4 rounds = 400 items)
+    // =========================================================================
+    const L13_TUPLES = [
+      ['Hoy me __________ muy temprano. (levantarse)', 'he levantado', 'Hoy me levanté muy temprano. (현재완료 기준)', 'levanté → he levantado', 'Hoy me he levantado muy temprano.', 'O', '오늘 나는 매우 일찍 일어났다.', 'Hoy me he levantado muy temprano.', 'hoy는 현재가 포함된 시점이므로 현재완료 he levantado를 씁니다.'],
+      ['Esta semana nosotras __________ varias veces a la cafetería. (ir)', 'hemos ido', 'Esta semana nosotras fuimos varias veces a la cafetería.', 'fuimos → hemos ido', 'Esta semana nosotras hemos ido varias veces a la cafetería.', 'O', '이번 주에 우리는 여러 번 카페테리아에 갔다.', 'Esta semana nosotras hemos ido varias veces a la cafetería.', 'esta semana는 현재 시점을 포함하므로 현재완료 hemos ido를 사용합니다.'],
+      ['Este siglo __________ grandes acontecimientos. (ocurrir)', 'han ocurrido', 'Este siglo ocurrieron grandes acontecimientos.', 'ocurrieron → han ocurrido', 'Este siglo han ocurrido grandes acontecimientos.', 'O', '이번 세기에는 중요한 사건들이 벌어졌다.', 'Este siglo han ocurrido grandes acontecimientos.', 'este siglo처럼 현재가 속한 기간은 현재완료 han ocurrido로 나타냅니다.'],
+      ['Ayer mi hija pequeña __________ muchos libros, pero hoy no __________ nada. (leer / leer)', 'leyó / ha leído', 'Ayer mi hija pequeña ha leído muchos libros, pero hoy no leyó nada.', 'ha leído / leyó → leyó / ha leído', 'Ayer mi hija pequeña leyó muchos libros, pero hoy no ha leído nada.', 'O', '어제 나의 작은 딸은 많은 책을 읽었는데, 오늘은 아무것도 읽지 않았다.', 'Ayer mi hija pequeña leyó muchos libros, pero hoy no ha leído nada.', 'ayer는 완료된 과거이므로 부정과거 leyó, hoy는 현재완료 ha leído를 씁니다.'],
+      ['Esteban __________ la historia de Corea hace un rato. (estudiar)', 'ha estudiado', 'Esteban estudió la historia de Corea hace un rato.', 'estudió → ha estudiado', 'Esteban ha estudiado la historia de Corea hace un rato.', 'O', '조금 전까지 에스테반은 한국사를 공부했다.', 'Esteban ha estudiado la historia de Corea hace un rato.', 'hace un rato(조금 전)는 현재와 맞닿은 근접 과거이므로 현재완료 ha estudiado를 씁니다.'],
+      ['Mi sobrina les __________ un correo a sus padres. (enviar)', 'ha enviado', 'Mi sobrina les envió un correo a sus padres. (근접 완료 기준)', 'envió → ha enviado', 'Mi sobrina les ha enviado un correo a sus padres.', 'O', '나의 조카는 그의 부모님에게 메일을 보냈다.', 'Mi sobrina les ha enviado un correo a sus padres.', '조카가 부모님께 메일을 보낸 근접 완료 동작은 현재완료 ha enviado로 표현합니다.'],
+      ['Todavía no __________ mis tareas. (haber - yo + terminar)', 'he terminado', 'Todavía no terminé mis tareas. (현재완료 기준)', 'terminé → he terminado', 'Todavía no he terminado mis tareas.', 'O', '나는 아직 나의 과제를 끝내지 못했다.', 'Todavía no he terminado mis tareas.', 'todavía no(~아직 ~하지 못했다)는 현재완료와 함께 자주 쓰입니다.'],
+      ['Isabel siempre __________ venir a Corea. (haber - ella + querer)', 'ha querido', 'Isabel siempre quiso venir a Corea. (현재완료 기준)', 'quiso → ha querido', 'Isabel siempre ha querido venir a Corea.', 'O', '이사벨은 항상 한국에 오기를 원했다.', 'Isabel siempre ha querido venir a Corea.', '과거부터 현재까지 이어지는 지속적 희망은 현재완료 ha querido를 씁니다.'],
+      ['Nunca __________ a una persona tan tacaña. (haber - yo + conocer)', 'he conocido', 'Nunca conocí a una persona tan tacaña. (현재완료 기준)', 'conocí → he conocido', 'Nunca he conocido a una persona tan tacaña.', 'O', '나는 그렇게 구두쇠인 사람을 알지 못했다.', 'Nunca he conocido a una persona tan tacaña.', '현재까지의 경험을 부정하는 nunca는 현재완료 he conocido와 호응합니다.'],
+      ['– ¿Alguna vez __________ la paella valenciana? – Sí, la __________ el año pasado en Valencia. (haber - tú + probar / probar)', 'has probado / probé', '– ¿Alguna vez probaste la paella valenciana? – Sí, la he probado el año pasado en Valencia.', 'probaste / he probado → has probado / probé', '– ¿Alguna vez has probado la paella valenciana? – Sí, la probé el año pasado en Valencia.', 'O', '– 너는 발렌시아식 빠에야를 먹어 본 적이 있니? – 응, 작년에 발렌시아에서 먹어 봤어.', '– ¿Alguna vez has probado la paella valenciana? – Sí, la probé el año pasado en Valencia.', '경험 질문(alguna vez)은 현재완료 has probado, 특정 과거 시점(el año pasado)은 부정과거 probé를 씁니다.'],
+      ['En toda mi vida __________ a cuatro países. (haber - yo + viajar)', 'he viajado', 'En toda mi vida viajé a cuatro países. (현재완료 기준)', 'viajé → he viajado', 'En toda mi vida he viajado a cuatro países.', 'O', '일생 동안 나는 4개국을 여행했다.', 'En toda mi vida he viajado a cuatro países.', 'en toda mi vida는 현재까지 살아온 전체 기간이므로 현재완료 he viajado를 씁니다.'],
+      ['Todavía usted no __________ en mi país. (haber - usted + estar)', 'ha estado', 'Todavía usted no estuvo en mi país. (현재완료 기준)', 'estuvo → ha estado', 'Todavía usted no ha estado en mi país.', 'O', '당신은 아직 나의 나라에 가 보지 못했다(있어 보지 못했다).', 'Todavía usted no ha estado en mi país.', 'todavía no와 함께 경험을 나타낼 때 현재완료 ha estado를 씁니다.'],
+      ['– ¿Ya __________ esa película que está de moda? (haber - vosotros + ver)', 'habéis visto', '– ¿Ya visteis esa película que está de moda? (현재완료 기준)', 'visteis → habéis visto', '– ¿Ya habéis visto esa película que está de moda?', 'O', '– 너희들은 지금 유행하는 그 영화를 이미 봤니?', '– ¿Ya habéis visto esa película que está de moda?', 'ya(이미)와 함께 현재 시점의 완료 여부를 물을 때 현재완료 habéis visto를 씁니다.'],
+      ['– ¿Qué __________ la semana pasada? – __________ a ver a un amigo español. (hacer - tú / ir)', 'hiciste / Fui', '– ¿Qué has hecho la semana pasada? – He ido a ver a un amigo español.', 'has hecho / He ido → hiciste / Fui', '– ¿Qué hiciste la semana pasada? – Fui a ver a un amigo español.', 'O', '– 너는 지난주에 뭐 했니? – 나는 스페인 친구를 보러 갔어.', '– ¿Qué hiciste la semana pasada? – Fui a ver a un amigo español.', 'la semana pasada는 완전히 지나간 과거이므로 부정과거 hiciste, Fui를 씁니다.'],
+      ['– ¿Qué __________ esta mañana? – __________ de la estación de trenes para buscar a un amigo. (haber - tú + hacer / haber - yo + ir)', 'has hecho / He ido', '– ¿Qué hiciste esta mañana? – Fui de la estación de trenes para buscar a un amigo. (현재완료 기준)', 'hiciste / Fui → has hecho / He ido', '– ¿Qué has hecho esta mañana? – He ido de la estación de trenes para buscar a un amigo.', 'O', '– 오늘 아침에 너는 뭐 했니? – 나는 친구를 마중하러 기차역에 갔어.', '– ¿Qué has hecho esta mañana? – He ido de la estación de trenes para buscar a un amigo.', 'esta mañana는 오늘에 속한 시간이므로 현재완료 has hecho, He ido를 사용합니다.'],
+      ['Cuando Carlos __________ a la escuela, la clase ya __________. (llegar / haber - ella + terminar)', 'llegó / había terminado', 'Cuando Carlos llegó a la escuela, la clase ya terminó.', 'terminó → había terminado', 'Cuando Carlos llegó a la escuela, la clase ya había terminado.', 'O', '카를로스가 학교에 도착했을 때, 수업은 이미 끝났다.', 'Cuando Carlos llegó a la escuela, la clase ya había terminado.', '과거의 기준 시점(llegó)보다 먼저 완료된 대과거는 과거완료 había terminado로 나타냅니다.'],
+      ['Yo me __________ efectivo en casa por eso no pude comprar ninguna cosa. (haber - yo + dejar)', 'había dejado', 'Yo me dejé efectivo en casa por eso no pude comprar ninguna cosa. (대과거 기준)', 'dejé → había dejado', 'Yo me había dejado efectivo en casa por eso no pude comprar ninguna cosa.', 'O', '나는 집에 현금을 두고 와서, 아무 물건도 사지 못했다.', 'Yo me había dejado efectivo en casa por eso no pude comprar ninguna cosa.', '물건을 못 산 과거 시점(no pude) 이전에 현금을 두고 온 것이므로 과거완료 había dejado를 씁니다.'],
+      ['Ana me dijo que __________ el billete de avión para volver a España. (haber - ella + comprar)', 'había comprado', 'Ana me dijo que compró el billete de avión para volver a España.', 'compró → había comprado', 'Ana me dijo que había comprado el billete de avión para volver a España.', 'O', '아나는 나에게 스페인으로 돌아갈 비행기 표를 샀다고 말했다.', 'Ana me dijo que había comprado el billete de avión para volver a España.', '말한 과거 시점(dijo) 이전에 표를 산 것이므로 과거완료 había comprado를 씁니다.'],
+      ['Usted comentó que Pedro __________ un grave error. (haber - él + cometer)', 'había cometido', 'Usted comentó que Pedro cometió un grave error. (대과거 기준)', 'cometió → había cometido', 'Usted comentó que Pedro había cometido un grave error.', 'O', '당신은 페드로가 심각한 실수를 저질렀다고 코멘트했다.', 'Usted comentó que Pedro había cometido un grave error.', '코멘트한 과거 시점(comentó) 이전에 실수를 저지른 것이므로 과거완료 había cometido를 씁니다.'],
+      ['__________ a un antiguo amigo. = __________ a un antiguo amigo. (haber - nosotros + ver / ver)', 'Habíamos visto / Vimos', 'Vimos a un antiguo amigo. (과거완료 Habíamos visto 대조 기준)', 'Vimos → Habíamos visto', 'Habíamos visto a un antiguo amigo. = Vimos a un antiguo amigo.', 'O', '우리는 옛 친구 한 명을 보았다. (과거완료/부정과거 표현)', 'Habíamos visto a un antiguo amigo. = Vimos a un antiguo amigo.', '단독 문장에서 과거완료 Habíamos visto와 부정과거 Vimos의 시제 대조 예문입니다.'],
+      ['Quiero comprar las sillas __________ las mesas.', 'y', 'Quiero comprar las sillas e las mesas.', 'e → y', 'Quiero comprar las sillas y las mesas.', 'O', '나는 의자와 탁자를 사고 싶다.', 'Quiero comprar las sillas y las mesas.', '일반적인 명사 연결에는 접속사 y를 씁니다.'],
+      ['Mi padre habla francés __________ inglés.', 'e', 'Mi padre habla francés y inglés.', 'y → e', 'Mi padre habla francés e inglés.', 'O', '아버지는 프랑스어와 영어를 말한다.', 'Mi padre habla francés e inglés.', '뒤 단어가 i-로 시작하므로 y 대신 e를 씁니다.'],
+      ['– ¡Ser __________ no ser, esa es la cuestión!', 'o', '– ¡Ser u no ser, esa es la cuestión!', 'u → o', '– ¡Ser o no ser, esa es la cuestión!', 'O', '– 사느냐 죽느냐, 그것이 문제로다!', '– ¡Ser o no ser, esa es la cuestión!', '일반적인 선택 접속사는 o를 씁니다.'],
+      ['Tengo siete __________ ocho bolígrafos.', 'u', 'Tengo siete o ocho bolígrafos.', 'o → u', 'Tengo siete u ocho bolígrafos.', 'O', '나에게는 일곱 혹은 여덟 개의 볼펜이 있다.', 'Tengo siete u ocho bolígrafos.', '뒤 단어가 o-로 시작하므로 o 대신 u를 씁니다.'],
+      ['Estos días no escribo __________ cartas __________ correos.', 'ni / ni', 'Estos días no escribo y cartas y correos.', 'y ... y → ni ... ni', 'Estos días no escribo ni cartas ni correos.', 'O', '요즘에 나는 편지도 메일도 안 쓴다.', 'Estos días no escribo ni cartas ni correos.', '부정문에서 "A도 B도 아니다"는 ni ~ ni ~로 연결합니다.'],
+      ['No puedes __________ imaginar cómo era la situación.', 'ni', 'No puedes o imaginar cómo era la situación.', 'o → ni', 'No puedes ni imaginar cómo era la situación.', 'O', '너는 상황이 어떠했는지 상상조차도 못한다.', 'No puedes ni imaginar cómo era la situación.', '"~조차도 못하다"라는 강조 부정은 ni를 씁니다.'],
+      ['Mis hijas quieren ir a España, __________ mi mujer quiere ir a México.', 'pero', 'Mis hijas quieren ir a España, sino mi mujer quiere ir a México.', 'sino → pero', 'Mis hijas quieren ir a España, pero mi mujer quiere ir a México.', 'O', '나의 딸들은 스페인에 가기를 원하지만, 나의 아내는 멕시코에 가기를 원한다.', 'Mis hijas quieren ir a España, pero mi mujer quiere ir a México.', '앞 절이 긍정문이므로 역접 접속사 pero를 씁니다.'],
+      ['Isabel es simpática, __________ no estudiosa.', 'pero', 'Isabel es simpática, sino no estudiosa.', 'sino → pero', 'Isabel es simpática, pero no estudiosa.', 'O', '이사벨은 착하지만 공부를 잘하지는 못한다.', 'Isabel es simpática, pero no estudiosa.', '앞 절이 긍정이므로 역접 접속사 pero를 사용합니다.'],
+      ['Miguel no es gordo __________ delgado.', 'sino', 'Miguel no es gordo pero delgado.', 'pero → sino', 'Miguel no es gordo sino delgado.', 'O', '미겔은 뚱뚱한 것이 아니라 날씬하다.', 'Miguel no es gordo sino delgado.', '앞 절이 부정(no es)이고 대조되는 보어를 제시할 때 sino를 씁니다.'],
+      ['Ese hombre no solo fuma __________ que también bebe alcohol.', 'sino', 'Ese hombre no solo fuma sino también bebe alcohol.', 'sino también → sino que también', 'Ese hombre no solo fuma sino que también bebe alcohol.', 'O', '그 남자는 담배를 피울 뿐만 아니라 술도 마신다.', 'Ese hombre no solo fuma sino que también bebe alcohol.', '동사(fuma / bebe)끼리 연결하는 "A뿐만 아니라 B도" 구문에서는 sino que también을 씁니다.'],
+      ['Fernando solía estudiar no sólo inglés __________ también ruso.', 'sino', 'Fernando solía estudiar no sólo inglés pero también ruso.', 'pero también → sino también', 'Fernando solía estudiar no sólo inglés sino también ruso.', 'O', '페르난도는 종종 영어뿐만 아니라 러시아어도 공부를 했었다.', 'Fernando solía estudiar no sólo inglés sino también ruso.', '명사·형용사 등 비동사 성분을 연결할 때는 sino también을 씁니다.'],
+      ['Cristina no me ignoró, __________ me quiso ayudar.', 'más bien', 'Cristina no me ignoró, sino me quiso ayudar.', 'sino → más bien', 'Cristina no me ignoró, más bien me quiso ayudar.', 'O', '크리스티나는 나를 무시한 것이 아니라 오히려 나를 돕기를 원했다.', 'Cristina no me ignoró, más bien me quiso ayudar.', '"오히려 ~하다"는 접속구 más bien으로 연결합니다.'],
+      ['__________ que me dijiste la verdad, yo también te la digo.', 'Puesto', 'Puesto de que me dijiste la verdad, yo también te la digo.', 'Puesto de que → Puesto que', 'Puesto que me dijiste la verdad, yo también te la digo.', 'O', '네가 나에게 진실을 말했으니까, 나도 너에게 진실을 말하겠다.', 'Puesto que me dijiste la verdad, yo también te la digo.', '이유 접속사 puesto que(~이므로)는 전치사 de 없이 씁니다.'],
+      ['Tenemos que esforzarnos al máximo, __________ que depende de nosotros.', 'ya', 'Tenemos que esforzarnos al máximo, ya de que depende de nosotros.', 'ya de que → ya que', 'Tenemos que esforzarnos al máximo, ya que depende de nosotros.', 'O', '우리들에게 달려 있는 이상, 우리는 최선을 다해야 한다.', 'Tenemos que esforzarnos al máximo, ya que depende de nosotros.', '이유 접속사 ya que(~인 이상, ~이므로)를 사용합니다.'],
+      ['__________ no vinieron tus padres, tienes que quedarte en la residencia.', 'Como', 'Como que no vinieron tus padres, tienes que quedarte en la residencia.', 'Como que → Como', 'Como no vinieron tus padres, tienes que quedarte en la residencia.', 'O', '너의 부모님들이 오시지 않았기 때문에, 너는 기숙사에 남아야 한다.', 'Como no vinieron tus padres, tienes que quedarte en la residencia.', '이유를 나타내는 como(~이기 때문에)는 문두에 위치합니다.'],
+      ['__________ que eres universitario, tienes que disfrutar de la vida del campus.', 'En tanto', 'En tanto como eres universitario, tienes que disfrutar de la vida del campus.', 'En tanto como → En tanto que', 'En tanto que eres universitario, tienes que disfrutar de la vida del campus.', 'O', '대학생인 동안, 캠퍼스의 생활을 즐겨야 한다.', 'En tanto que eres universitario, tienes que disfrutar de la vida del campus.', '"~인 동안"은 접속구 en tanto que를 사용합니다.'],
+      ['__________ los chicos bajaron del autobús, se marchó con mucha prisa.', 'Apenas', 'Apenas los chicos bajaron del autobús, se marcharon con mucha prisa. (단수 주어 기준)', 'se marcharon → se marchó', 'Apenas los chicos bajaron del autobús, se marchó con mucha prisa.', 'O', '소년들이 버스에서 내리자마자, 급하게 떠났다.', 'Apenas los chicos bajaron del autobús, se marchó con mucha prisa.', 'apenas(~하자마자)가 문두에서 시간을 이끄는 교재 예문입니다.'],
+      ['En plena noche sin luna, __________ se ven los caminos.', 'apenas', 'En plena noche sin luna, tan se ven los caminos.', 'tan → apenas', 'En plena noche sin luna, apenas se ven los caminos.', 'O', '달이 없는 한밤중에는 길들이 거의 보이지 않는다.', 'En plena noche sin luna, apenas se ven los caminos.', '부사 apenas는 "거의 ~않다"라는 부정의 뜻을 나타냅니다.'],
+      ['Yo estaba __________ cansado que no pude ducharme por la noche.', 'tan', 'Yo estaba tanto cansado que no pude ducharme por la noche.', 'tanto cansado → tan cansado', 'Yo estaba tan cansado que no pude ducharme por la noche.', 'O', '나는 너무 피곤해서 밤에 샤워도 할 수 없었다.', 'Yo estaba tan cansado que no pude ducharme por la noche.', '형용사 cansado 앞에는 부사 tan을 씁니다.'],
+      ['Ella tiene __________ dinero que no sabe cómo gastarlo.', 'tanto', 'Ella tiene tan dinero que no sabe cómo gastarlo.', 'tan dinero → tanto dinero', 'Ella tiene tanto dinero que no sabe cómo gastarlo.', 'O', '그녀는 돈이 너무 많아서 그것을 어떻게 쓸 줄을 모른다.', 'Ella tiene tanto dinero que no sabe cómo gastarlo.', '명사 dinero 앞에는 형용사 tanto를 씁니다.'],
+      ['Nos vamos temprano __________ que podamos llegar a tiempo.', 'de modo', 'Nos vamos temprano de modo que podemos llegar a tiempo.', 'podemos → podamos', 'Nos vamos temprano de modo que podamos llegar a tiempo.', 'O', '우리는 일찍 출발하기에, 시간 안에 도착할 수 있다.', 'Nos vamos temprano de modo que podamos llegar a tiempo.', '목적을 나타내는 de modo que 뒤에는 접속법 podamos를 씁니다.'],
+      ['La estudiante mexicana no quiso ir a la excursión, __________ que fue Carmen.', 'de modo', 'La estudiante mexicana no quiso ir a la excursión, de modo que vaya Carmen.', 'vaya → fue', 'La estudiante mexicana no quiso ir a la excursión, de modo que fue Carmen.', 'O', '멕시코 여학생이 소풍 가기를 원하지 않아서, 카르멘이 갔다.', 'La estudiante mexicana no quiso ir a la excursión, de modo que fue Carmen.', '이미 일어난 결과를 나타내는 de modo que 뒤에는 직설법 fue를 씁니다.'],
+      ['Lo cierto es __________ el testigo no estuvo allí.', 'que', 'Lo cierto es de que el testigo no estuvo allí.', 'de que → que', 'Lo cierto es que el testigo no estuvo allí.', 'O', '확실한 것은 증인이 거기에 없었다는 것이다.', 'Lo cierto es que el testigo no estuvo allí.', '명사절 접속사 que가 보어절을 이끕니다.'],
+      ['__________ no fuiste a verla a ella fue un problema grave.', 'Que', 'De que no fuiste a verla a ella fue un problema grave.', 'De que → Que', 'Que no fuiste a verla a ella fue un problema grave.', 'O', '네가 그녀를 보러 가지 않은 것이 심각한 문제였다.', 'Que no fuiste a verla a ella fue un problema grave.', '주어절을 이끄는 명사절 접속사 Que입니다.'],
+      ['¡__________ no vas a ir a la escuela! / ¡__________ te quiero mucho!', 'Que / Que', '¡De que no vas a ir a la escuela! / ¡De que te quiero mucho!', 'De que → Que', '¡Que no vas a ir a la escuela! / ¡Que te quiero mucho!', 'O', '학교에 안 가겠다고! / 너를 많이 사랑한다고!', '¡Que no vas a ir a la escuela! / ¡Que te quiero mucho!', '감탄·강조의 문두 접속사 Que의 용법입니다.'],
+      ['__________ hombres tienen que trabajar hoy en día.', 'Los', 'Hombres tienen que trabajar hoy en día.', 'Hombres → Los hombres', 'Los hombres tienen que trabajar hoy en día.', 'O', '인간은 살기 위해 먹어야 한다(오늘날 사람들은 일해야 한다).', 'Los hombres tienen que trabajar hoy en día.', '총칭 복수 주어 앞에는 정관사 Los를 붙입니다.'],
+      ['__________ alcohol perjudica seriamente la salud.', 'El', 'Alcohol perjudica seriamente la salud.', 'Alcohol → El alcohol', 'El alcohol perjudica seriamente la salud.', 'O', '술은 건강을 심각하게 해친다.', 'El alcohol perjudica seriamente la salud.', '물질명사·추상명사가 일반 총칭 주어로 쓰일 때 정관사 El을 붙입니다.'],
+      ['Generalmente __________ flores son bonitas.', 'las', 'Generalmente flores son bonitas.', 'flores → las flores', 'Generalmente las flores son bonitas.', 'O', '보통 꽃들은 예쁘다.', 'Generalmente las flores son bonitas.', '일반적인 사물 전체를 가리킬 때 정관사 las를 씁니다.'],
+      ['__________ idea brillante crea __________ vida cómoda.', 'La / la', 'Idea brillante crea vida cómoda.', 'Idea brillante / vida cómoda → La idea brillante / la vida cómoda', 'La idea brillante crea la vida cómoda.', 'O', '훌륭한 아이디어는 편안한 삶을 창조한다.', 'La idea brillante crea la vida cómoda.', '총칭 단수 주어와 일반적 목적어에 정관사 La / la를 씁니다.'],
+      ['__________ hablar bien otro idioma es difícil.', 'El', 'Hablar bien otro idioma es difícil. (정관사 명사화 기준)', 'Hablar → El hablar', 'El hablar bien otro idioma es difícil.', 'O', '외국어를 잘 말하는 것은 어렵다.', 'El hablar bien otro idioma es difícil.', '동사원형이 주어로 명사화될 때 남성 단수 정관사 El을 붙일 수 있습니다.'],
+      ['Actualmente es muy importante __________ convivir con otras personas.', 'el', 'Actualmente es muy importante la convivir con otras personas.', 'la convivir → el convivir', 'Actualmente es muy importante el convivir con otras personas.', 'O', '현재에는 다른 사람과 조화롭게 사는 것이 매우 중요하다.', 'Actualmente es muy importante el convivir con otras personas.', '동사원형 명사화 앞에는 남성 단수 정관사 el을 씁니다.'],
+      ['__________ señor González es mi profesor.', 'El', 'Señor González es mi profesor.', 'Señor González → El señor González', 'El señor González es mi profesor.', 'O', '곤살레스 씨는 나의 교수님이시다.', 'El señor González es mi profesor.', '서술문에서 직함·존칭 앞에는 정관사 El을 붙입니다.'],
+      ['__________ señorita Martínez debe de ser mexicana.', 'La', 'Señorita Martínez debe de ser mexicana.', 'Señorita Martínez → La señorita Martínez', 'La señorita Martínez debe de ser mexicana.', 'O', '마르티네스 양은 멕시코 여자임에 틀림없다.', 'La señorita Martínez debe de ser mexicana.', '서술문에서 señorita 앞에는 정관사 La를 씁니다.'],
+      ['– ¿Cómo está, __________ señora Jiménez? Está bien, ¿no?', '관사 없음 (X)', '– ¿Cómo está, la señora Jiménez? Está bien, ¿no?', 'la señora Jiménez → señora Jiménez', '– ¿Cómo está, señora Jiménez? Está bien, ¿no?', 'O', '– 히메네스 부인, 안녕하세요? 잘 계시지요?', '– ¿Cómo está, señora Jiménez? Está bien, ¿no?', '상대방을 직접 부르는 호칭 앞에서는 정관사를 생략합니다.'],
+      ['– ¡Ah! __________ Señor Núñez. Estoy estupenda. Gracias.', '관사 없음 (X)', '– ¡Ah! El Señor Núñez. Estoy estupenda. Gracias.', 'El Señor Núñez → Señor Núñez', '– ¡Ah! Señor Núñez. Estoy estupenda. Gracias.', 'O', '– 아! 누네스 씨, 저는 아주 잘 있습니다. 고맙습니다.', '– ¡Ah! Señor Núñez. Estoy estupenda. Gracias.', '직접 부르는 호칭이므로 정관사를 쓰지 않습니다.'],
+      ['Las suecas tienen __________ ojos azules normalmente.', 'los', 'Las suecas tienen sus ojos azules normalmente.', 'sus ojos → los ojos', 'Las suecas tienen los ojos azules normalmente.', 'O', '대개 스웨덴 여자들은 파란 눈을 갖고 있다.', 'Las suecas tienen los ojos azules normalmente.', '신체 부위 명사 앞에는 소유형용사 대신 정관사를 씁니다.'],
+      ['Ayer me dolió __________ cabeza.', 'la', 'Ayer me dolió mi cabeza.', 'mi cabeza → la cabeza', 'Ayer me dolió la cabeza.', 'O', '어제 나는 머리가 아팠다.', 'Ayer me dolió la cabeza.', '신체 부위 앞에서는 정관사 la를 사용합니다.'],
+      ['A mi hija se le dobló __________ tobillo.', 'el', 'A mi hija se le dobló su tobillo.', 'su tobillo → el tobillo', 'A mi hija se le dobló el tobillo.', 'O', '나의 딸이 발목을 삐었다.', 'A mi hija se le dobló el tobillo.', '신체 부위 tobillo 앞에 정관사 el을 씁니다.'],
+      ['Tuvimos que levantar __________ mano cuando teníamos alguna duda.', 'la', 'Tuvimos que levantar nuestra mano cuando teníamos alguna duda.', 'nuestra mano → la mano', 'Tuvimos que levantar la mano cuando teníamos alguna duda.', 'O', '우리는 어떤 의문이 있을 때마다 손을 들어야만 했다.', 'Tuvimos que levantar la mano cuando teníamos alguna duda.', '신체 부위 mano 앞에 정관사 la를 씁니다.'],
+      ['– Hoy no quiero ponerme __________ corbata porque hace bastante calor.', 'la', '– Hoy no quiero ponerme mi corbata porque hace bastante calor.', 'mi corbata → la corbata', '– Hoy no quiero ponerme la corbata porque hace bastante calor.', 'O', '– 오늘은 아주 덥기 때문에, 나는 넥타이를 매기 싫다.', '– Hoy no quiero ponerme la corbata porque hace bastante calor.', '의복·소지품 착용 표현에서도 소유사 대신 정관사 la를 씁니다.'],
+      ['Son __________ seis y media.', 'las', 'Son seis y media.', 'seis y media → las seis y media', 'Son las seis y media.', 'O', '여섯 시 반이다.', 'Son las seis y media.', '시각 표현 앞에는 정관사 la/las를 붙입니다.'],
+      ['Después de __________ cena, hemos jugado al tenis.', 'la', 'Después de cena, hemos jugado al tenis.', 'cena → la cena', 'Después de la cena, hemos jugado al tenis.', 'O', '저녁식사 후에, 우리는 테니스를 쳤다.', 'Después de la cena, hemos jugado al tenis.', '식사 명사(cena) 앞에는 정관사 la를 씁니다.'],
+      ['A __________ veinte años me fui a España.', 'los', 'A veinte años me fui a España.', 'veinte años → los veinte años', 'A los veinte años me fui a España.', 'O', '스무 살 때 나는 스페인으로 갔다.', 'A los veinte años me fui a España.', '나이(연령)를 나타낼 때 a + 정관사 + 숫자 + años를 씁니다.'],
+      ['Ella vendió __________ libros.', 'unos', 'Ella vendió uno libros.', 'uno libros → unos libros', 'Ella vendió unos libros.', 'O', '그녀는 몇 권의 책을 팔았다.', 'Ella vendió unos libros.', '"약간의, 몇 권의"를 나타낼 때 복수 부정관사 unos를 씁니다.'],
+      ['Tengo __________ cuadros muy famosos.', 'unos', 'Tengo uno cuadros muy famosos.', 'uno cuadros → unos cuadros', 'Tengo unos cuadros muy famosos.', 'O', '나는 유명한 그림 몇 점을 갖고 있다.', 'Tengo unos cuadros muy famosos.', '복수 명사 cuadros 앞에 unos를 씁니다.'],
+      ['Pedro habló como __________ político.', 'un', 'Pedro habló como político. (비유 맥락 기준)', 'político → un político', 'Pedro habló como un político.', 'O', '페드로는 (정치가가 아닌데도) 정치인처럼 말했다.', 'Pedro habló como un político.', '직업이 아닌 비유("~처럼")로 쓸 때는 부정관사 un을 붙입니다.'],
+      ['– No te comportes como __________ tonto.', 'un', '– No te comportes como tonto. (비유 맥락 기준)', 'tonto → un tonto', '– No te comportes como un tonto.', 'O', '– 바보처럼 행동하지 마라.', '– No te comportes como un tonto.', '비유적 묘사에서는 como un tonto처럼 부정관사를 씁니다.'],
+      ['Ella es __________ colombiana.', '관사 없음 (X)', 'Ella es una colombiana.', 'una colombiana → colombiana', 'Ella es colombiana.', 'O', '그녀는 콜롬비아 여자이다.', 'Ella es colombiana.', 'ser 뒤에서 단독으로 국적·신분을 나타낼 때는 관사를 생략합니다.'],
+      ['Mi padre es __________ cocinero. / Mi padre es __________ cocinero muy famoso.', '관사 없음 (X) / un', 'Mi padre es un cocinero. / Mi padre es cocinero muy famoso.', 'un cocinero → cocinero / cocinero muy famoso → un cocinero muy famoso', 'Mi padre es cocinero. / Mi padre es un cocinero muy famoso.', 'O', '나의 아버지는 요리사이시다. / 나의 아버지는 아주 유명한 요리사이시다.', 'Mi padre es cocinero. / Mi padre es un cocinero muy famoso.', '수식어 없는 직업은 무관사, 수식어가 붙으면 부정관사 un을 씁니다.'],
+      ['Hay __________ libros. / Tengo __________ libros.', '관사 없음 (X) / 관사 없음 (X)', 'Hay los libros. / Tengo los libros. (불특정 복수 목적어 기준)', 'los libros → libros', 'Hay libros. / Tengo libros.', 'O', '책들이 있다. / 나는 책들을 갖고 있다.', 'Hay libros. / Tengo libros.', '불특정 복수 명사가 목적어로 쓰일 때 관사를 생략합니다.'],
+      ['Hemos bebido __________ vino en la comida. / Antonio escribe __________ novelas. / Pepe siempre come __________ carne.', '관사 없음 (X)', 'Hemos bebido el vino en la comida. / Antonio escribe las novelas. / Pepe siempre come la carne.', 'el vino / las novelas / la carne → vino / novelas / carne', 'Hemos bebido vino en la comida. / Antonio escribe novelas. / Pepe siempre come carne.', 'O', '우리는 점심식사에 포도주를 마셨다. / 안토니오는 소설을 쓴다. / 페페는 항상 고기를 먹는다.', 'Hemos bebido vino en la comida. / Antonio escribe novelas. / Pepe siempre come carne.', '물질명사와 불특정 복수 목적어 앞에는 관사를 생략합니다.'],
+      ['__________ café con leche / __________ profesor de español / __________ libro escrito en inglés', 'El / El / El', 'Café con leche / Profesor de español / Libro escrito en inglés (한정 명사 기준)', 'Café / Profesor / Libro → El café / El profesor / El libro', 'El café con leche / El profesor de español / El libro escrito en inglés', 'O', '라떼 커피 / 스페인어 교수 / 영어로 쓴 책', 'El café con leche / El profesor de español / El libro escrito en inglés', '전치사구나 분사구로 한정된 명사 앞에는 정관사를 붙입니다.'],
+      ['Queremos hablar __________ español cuanto antes. / Estudio chino desde hace 3 años. / Tenemos que aprender bien __________ español cuanto antes.', '관사 없음 (X) / el', 'Queremos hablar el español cuanto antes. / Tenemos que aprender bien español cuanto antes.', 'el español → español / español → el español', 'Queremos hablar español cuanto antes. / Estudio chino desde hace 3 años. / Tenemos que aprender bien el español cuanto antes.', 'O', '되도록 빨리 우리는 스페인어를 말하고 싶다. / 3년 전부터 나는 중국어를 배우고 있다. / 되도록 빨리 우리는 스페인어를 제대로 배워야 한다.', 'Queremos hablar español cuanto antes. / Estudio chino desde hace 3 años. / Tenemos que aprender bien el español cuanto antes.', '동사 바로 뒤 언어명은 무관사, 부사(bien) 등이 사이에 오면 정관사 el을 씁니다.'],
+      ['__________ bueno es que se cambia cada mes. / __________ más fácil era estudiar.', 'Lo / Lo', 'El bueno es que se cambia cada mes. / El más fácil era estudiar.', 'El → Lo', 'Lo bueno es que se cambia cada mes. / Lo más fácil era estudiar.', 'O', '좋은 것은 매월 바뀐다는 것이다. / 가장 쉬웠던 것은 공부하는 것이었다.', 'Lo bueno es que se cambia cada mes. / Lo más fácil era estudiar.', 'lo + 형용사 단수형은 "~한 것"이라는 추상 명사 역할을 합니다.'],
+      ['– ¿Sabes __________ de Juan? Me refiero a __________ de ayer.', 'lo / lo', '– ¿Sabes el de Juan? Me refiero a el de ayer.', 'el → lo', '– ¿Sabes lo de Juan? Me refiero a lo de ayer.', 'O', '– 후안의 일을 알고 있니? 어제의 일을 언급하는 거야.', '– ¿Sabes lo de Juan? Me refiero a lo de ayer.', 'lo de ~는 "~에 관한 일/사건"을 뜻합니다.'],
+      ['¡Hombre! __________ ocurrido ya es pasado.', 'Lo', '¡Hombre! El ocurrido ya es pasado.', 'El ocurrido → Lo ocurrido', '¡Hombre! Lo ocurrido ya es pasado.', 'O', '이 사람아! 일어났던 일은 벌써 과거야.', '¡Hombre! Lo ocurrido ya es pasado.', 'lo + 과거분사는 "~된 일/것"을 나타냅니다.'],
+      ['__________ que ella dijo / __________ que hago / No me gustó __________ que ella me dijo. / __________ que hizo tu padre es por ti. / __________ que comiste ayer fue carne de cordero.', 'Lo / Lo / lo / Lo / Lo', 'El que ella dijo / No me gustó el que ella me dijo. (사건·내용 기준)', 'El que → Lo que', 'Lo que ella dijo / Lo que hago / No me gustó lo que ella me dijo. / Lo que hizo tu padre es por ti. / Lo que comiste ayer fue carne de cordero.', 'O', '그녀가 말했던 것 / 내가 한 것 / 나는 그녀가 나에게 말한 것이 마음에 들지 않았다. / 너의 아버지가 한 일은 너 때문이다. / 네가 어제 먹은 것은 양고기였다.', 'Lo que ella dijo / Lo que hago / No me gustó lo que ella me dijo. / Lo que hizo tu padre es por ti. / Lo que comiste ayer fue carne de cordero.', 'lo que + 동사는 "~하는 것"이라는 명사절을 만듭니다.'],
+      ['– Carmen es simpática, ¿no? – Sí, __________ es.', 'lo', '– Carmen es simpática, ¿no? – Sí, ella es.', 'ella es → lo es', '– Carmen es simpática, ¿no? – Sí, lo es.', 'O', '– 카르멘은 상냥하지요, 그렇지요? – 예, 그렇습니다.', '– Carmen es simpática, ¿no? – Sí, lo es.', 'ser 동사의 보어(simpática)를 대신 받을 때 중성대명사 lo를 씁니다.'],
+      ['Estoy cansadísimo. __________ estoy desde hace tres horas.', 'Lo', 'Estoy cansadísimo. Ella estoy desde hace tres horas.', 'Ella estoy → Lo estoy', 'Estoy cansadísimo. Lo estoy desde hace tres horas.', 'O', '나는 매우 지쳐 있다. 세 시간 전부터 이렇게 지쳐 있다.', 'Estoy cansadísimo. Lo estoy desde hace tres horas.', 'estar 동사의 상태 보어(cansadísimo)를 중성대명사 lo로 받습니다.'],
+      ['Pienso que el maestro está enfadado, aunque no __________ parece.', 'lo', 'Pienso que el maestro está enfadado, aunque no él parece.', 'él parece → lo parece', 'Pienso que el maestro está enfadado, aunque no lo parece.', 'O', '비록 그렇게 보이지는 않지만, 나는 선생님이 화가 나 있다고 생각한다.', 'Pienso que el maestro está enfadado, aunque no lo parece.', 'parecer의 보어를 중성대명사 lo로 받습니다.'],
+      ['[연습문제 1-1] Hoy me __________ muy temprano. (levantarse)', 'he levantado', '[연습문제 1-1] Hoy me levanté muy temprano. (현재완료 기준)', 'levanté → he levantado', '[연습문제 1-1] Hoy me he levantado muy temprano.', 'O', '[연습문제 1-1] 오늘 나는 매우 일찍 일어났다.', 'Hoy me he levantado muy temprano.', 'hoy와 함께 쓰이는 현재완료 1인칭 단수형입니다.'],
+      ['[연습문제 1-2] Esta semana nosotros __________ tres veces a la biblioteca. (ir)', 'hemos ido', '[연습문제 1-2] Esta semana nosotros fuimos tres veces a la biblioteca.', 'fuimos → hemos ido', '[연습문제 1-2] Esta semana nosotros hemos ido tres veces a la biblioteca.', 'O', '[연습문제 1-2] 이번 주에 우리는 도서관에 세 번 갔다.', 'Esta semana nosotros hemos ido tres veces a la biblioteca.', 'esta semana는 현재완료 hemos ido를 씁니다.'],
+      ['[연습문제 1-3] Este verano __________ mucho calor en Daegu. (hacer)', 'ha hecho', '[연습문제 1-3] Este verano hizo mucho calor en Daegu. (현재완료 기준)', 'hizo → ha hecho', '[연습문제 1-3] Este verano ha hecho mucho calor en Daegu.', 'O', '[연습문제 1-3] 올여름 대구는 매우 더웠다.', 'Este verano ha hecho mucho calor en Daegu.', 'este verano는 현재완료 ha hecho를 씁니다.'],
+      ['[연습문제 1-4] Cuando María llegó a la escuela, sus compañeros ya __________. (llegar)', 'habían llegado', '[연습문제 1-4] Cuando María llegó a la escuela, sus compañeros ya llegaron.', 'llegaron → habían llegado', '[연습문제 1-4] Cuando María llegó a la escuela, sus compañeros ya habían llegado.', 'O', '[연습문제 1-4] 마리아가 학교에 도착했을 때, 그녀의 친구들은 이미 도착해 있었다.', 'Cuando María llegó a la escuela, sus compañeros ya habían llegado.', '도착(llegó) 이전의 대과거이므로 과거완료 habían llegado를 씁니다.'],
+      ['[연습문제 1-5] – ¿Qué has hecho esta mañana? – __________ un libro. (leer)', 'He leído', '[연습문제 1-5] – ¿Qué has hecho esta mañana? – Leí un libro. (현재완료 기준)', 'Leí → He leído', '[연습문제 1-5] – ¿Qué has hecho esta mañana? – He leído un libro.', 'O', '[연습문제 1-5] – 오늘 아침에 너는 뭐 했니? – 책을 한 권 읽었다.', '– ¿Qué has hecho esta mañana? – He leído un libro.', '현재완료 질문에 맞춰 현재완료 He leído로 답합니다.'],
+      ['[연습문제 1-6] Todavía yo no __________ esta marca de vino español. (probar)', 'he probado', '[연습문제 1-6] Todavía yo no probé esta marca de vino español.', 'probé → he probado', '[연습문제 1-6] Todavía yo no he probado esta marca de vino español.', 'O', '[연습문제 1-6] 나는 아직 이 스페인 와인 브랜드를 맛보지 못했다.', 'Todavía yo no he probado esta marca de vino español.', 'todavía no와 호응하는 현재완료 he probado입니다.'],
+      ['[연습문제 1-7] ¿Alguna vez __________ tú un Ferrari? (conducir)', 'has conducido', '[연습문제 1-7] ¿Alguna vez condujiste tú un Ferrari?', 'condujiste → has conducido', '[연습문제 1-7] ¿Alguna vez has conducido tú un Ferrari?', 'O', '[연습문제 1-7] 너는 페라리를 운전해 본 적이 있니?', '¿Alguna vez has conducido tú un Ferrari?', '경험을 묻는 alguna vez는 현재완료 has conducido를 씁니다.'],
+      ['[연습문제 1-8] Antes de comenzar el partido, el estadio ya __________ lleno. (estar)', 'estaba', '[연습문제 1-8] Antes de comenzar el partido, el estadio ya fue lleno.', 'fue lleno → estaba lleno', '[연습문제 1-8] Antes de comenzar el partido, el estadio ya estaba lleno.', 'O', '[연습문제 1-8] 경기가 시작되기 전에, 경기장은 이미 가득 차 있었다.', 'Antes de comenzar el partido, el estadio ya estaba lleno.', '과거의 상태를 묘사할 때 estar 불완료과거 estaba를 씁니다.'],
+      ['[연습문제 1-9] Pepe me dijo que __________ con Susana. (romper)', 'había roto', '[연습문제 1-9] Pepe me dijo que rompió con Susana. (대과거 기준)', 'rompió → había roto', '[연습문제 1-9] Pepe me dijo que había roto con Susana.', 'O', '[연습문제 1-9] 페페는 나에게 수산나와 헤어졌다고 말했다.', 'Pepe me dijo que había roto con Susana.', 'romper의 불규칙 과거분사는 roto이며, 과거완료 había roto를 씁니다.'],
+      ['[연습문제 1-10] Hace un rato que usted __________ nuestro problema. (resolver)', 'ha resuelto', '[연습문제 1-10] Hace un rato que usted resolvió nuestro problema.', 'resolvió → ha resuelto', '[연습문제 1-10] Hace un rato que usted ha resuelto nuestro problema.', 'O', '[연습문제 1-10] 조금 전에 당신이 우리의 문제를 해결했다.', 'Hace un rato que usted ha resuelto nuestro problema.', 'resolver의 불규칙 과거분사는 resuelto이며, 현재완료 ha resuelto를 씁니다.'],
+      ['[연습문제 3-1] __________ hombres tienen que trabajar hoy en día.', 'Los', '[연습문제 3-1] Hombres tienen que trabajar hoy en día.', 'Hombres → Los hombres', '[연습문제 3-1] Los hombres tienen que trabajar hoy en día.', 'O', '[연습문제 3-1] 오늘날 사람들은 일해야 한다.', 'Los hombres tienen que trabajar hoy en día.', '총칭 복수 주어 앞에 정관사 Los를 씁니다.'],
+      ['[연습문제 3-2] Los estudiantes aprenden __________ español.', '관사 없음 (X)', '[연습문제 3-2] Los estudiantes aprenden el español.', 'el español → español', '[연습문제 3-2] Los estudiantes aprenden español.', 'O', '[연습문제 3-2] 학생들은 스페인어를 배운다.', 'Los estudiantes aprenden español.', '동사 바로 뒤 언어 목적어는 관사를 생략합니다.'],
+      ['[연습문제 3-3] Luis es __________ de mis amigos.', 'uno', '[연습문제 3-3] Luis es un de mis amigos.', 'un de → uno de', '[연습문제 3-3] Luis es uno de mis amigos.', 'O', '[연습문제 3-3] 루이스는 내 친구 중 한 명이다.', 'Luis es uno de mis amigos.', '"~중의 하나"는 대명사 형태 uno de를 씁니다.'],
+      ['[연습문제 3-4] No puedo creer __________ que ella me dijo.', 'lo', '[연습문제 3-4] No puedo creer el que ella me dijo.', 'el que → lo que', '[연습문제 3-4] No puedo creer lo que ella me dijo.', 'O', '[연습문제 3-4] 나는 그녀가 나에게 말한 것을 믿을 수 없다.', 'No puedo creer lo que ella me dijo.', '"그녀가 말한 것"은 중성 lo que를 씁니다.'],
+      ['[연습문제 3-5] Ayer bebimos __________ vino.', '관사 없음 (X)', '[연습문제 3-5] Ayer bebimos el vino.', 'el vino → vino', '[연습문제 3-5] Ayer bebimos vino.', 'O', '[연습문제 3-5] 어제 우리는 와인을 마셨다.', 'Ayer bebimos vino.', '물질명사 vino가 일반 목적어로 쓰일 때 관사를 생략합니다.'],
+      ['[연습문제 3-6] – ¿Cómo está __________ señor López?', 'el', '[연습문제 3-6] – ¿Cómo está señor López? (3인칭 안부 질문 기준)', 'señor López → el señor López', '[연습문제 3-6] – ¿Cómo está el señor López?', 'O', '[연습문제 3-6] – 로페스 씨(그분)는 어떻게 지내세요?', '– ¿Cómo está el señor López?', '3인칭으로 로페스 씨의 안부를 물을 때는 정관사 el을 붙입니다.'],
+      ['[연습문제 3-7] Fernando es muy guapo. Tiene __________ ojos grandísimos.', 'los', '[연습문제 3-7] Fernando es muy guapo. Tiene sus ojos grandísimos.', 'sus ojos → los ojos', '[연습문제 3-7] Fernando es muy guapo. Tiene los ojos grandísimos.', 'O', '[연습문제 3-7] 페르난도는 매우 잘생겼다. 그는 아주 큰 눈을 가지고 있다.', 'Fernando es muy guapo. Tiene los ojos grandísimos.', '신체 부위 ojos 앞에 정관사 los를 씁니다.'],
+      ['[연습문제 3-8] __________ más difícil era entenderte.', 'Lo', '[연습문제 3-8] El más difícil era entenderte.', 'El más difícil → Lo más difícil', '[연습문제 3-8] Lo más difícil era entenderte.', 'O', '[연습문제 3-8] 너를 이해하는 것이 가장 어려웠다.', 'Lo más difícil era entenderte.', '중성 lo + 최상급 형용사(lo más difícil)를 씁니다.'],
+      ['[연습문제 3-9] A __________ treinta y dos años, él se casó con una mujer italiana.', 'los', '[연습문제 3-9] A treinta y dos años, él se casó con una mujer italiana.', 'treinta y dos años → los treinta y dos años', '[연습문제 3-9] A los treinta y dos años, él se casó con una mujer italiana.', 'O', '[연습문제 3-9] 서른두 살에, 그는 이탈리아 여성과 결혼했다.', 'A los treinta y dos años, él se casó con una mujer italiana.', '나이를 나타내는 a los ~ años 구문입니다.'],
+      ['[연습문제 3-10] Tenemos que recordar __________ ocurrido en el pasado.', 'lo', '[연습문제 3-10] Tenemos que recordar el ocurrido en el pasado.', 'el ocurrido → lo ocurrido', '[연습문제 3-10] Tenemos que recordar lo ocurrido en el pasado.', 'O', '[연습문제 3-10] 우리는 과거에 일어났던 일을 기억해야 한다.', 'Tenemos que recordar lo ocurrido en el pasado.', 'lo + 과거분사(lo ocurrido = 일어난 일)를 씁니다.']
+    ];
+
+    // =========================================================================
+    // LECCIÓN 14 (82 items × 4 rounds = 328 items)
+    // =========================================================================
+    const L14_TUPLES = [
+      ['Yo compré el coche __________ es caro.', 'que', 'Yo compré el coche quien es caro.', 'quien → que', 'Yo compré el coche que es caro.', 'O', '나는 비싼 차를 샀다.', 'Yo compré el coche que es caro.', '사물 선행사 el coche의 주격 관계대명사 que를 씁니다.'],
+      ['El coche __________ compré yo es caro.', 'que', 'El coche quien compré yo es caro.', 'quien → que', 'El coche que compré yo es caro.', 'O', '내가 산 차는 비싸다.', 'El coche que compré yo es caro.', '사물 선행사 el coche의 목적격 관계대명사 que를 씁니다.'],
+      ['Yo compré las casas __________ son bonitas.', 'que', 'Yo compré las casas quienes son bonitas.', 'quienes → que', 'Yo compré las casas que son bonitas.', 'O', '나는 예쁜 집들을 샀다.', 'Yo compré las casas que son bonitas.', '복수 사물 선행사 las casas에도 단·복수 불변 que를 씁니다.'],
+      ['Las casas __________ compré yo son bonitas.', 'que', 'Las casas quienes compré yo son bonitas.', 'quienes → que', 'Las casas que compré yo son bonitas.', 'O', '내가 산 집들은 예쁘다.', 'Las casas que compré yo son bonitas.', '목적격 관계대명사 que를 씁니다.'],
+      ['La tarea __________ habla Juan es difícil.', 'de la que', 'La tarea del que habla Juan es difícil.', 'del que → de la que', 'La tarea de la que habla Juan es difícil.', 'O', '후안이 말한 숙제는 어렵다.', 'La tarea de la que habla Juan es difícil.', 'hablar de의 de와 여성 단수 선행사 tarea를 받는 la que가 결합합니다.'],
+      ['Fue un proyecto muy importante __________ participaron los especialistas.', 'en el que', 'Fue un proyecto muy importante en la que participaron los especialistas.', 'en la que → en el que', 'Fue un proyecto muy importante en el que participaron los especialistas.', 'O', '전문가들이 참여했던 것은 매우 중요한 프로젝트였다.', 'Fue un proyecto muy importante en el que participaron los especialistas.', 'participar en의 en과 남성 단수 선행사 proyecto를 받는 el que가 결합합니다.'],
+      ['La maestra __________ vino a enseñar a mi hija me conoce.', 'que', 'La maestra quien vino a enseñar a mi hija me conoce. (제한절 기준)', 'quien → que', 'La maestra que vino a enseñar a mi hija me conoce.', 'O', '내 딸을 가르치러 온 선생님은 나를 안다.', 'La maestra que vino a enseñar a mi hija me conoce.', '제한적 관계절의 주격에는 que를 씁니다.'],
+      ['El chico __________ vi ayer en el gimnasio es Marcos.', 'que', 'El chico quien vi ayer en el gimnasio es Marcos.', 'quien → que', 'El chico que vi ayer en el gimnasio es Marcos.', 'O', '내가 어제 체육관에서 본 소년은 마르코스이다.', 'El chico que vi ayer en el gimnasio es Marcos.', '제한적 관계절의 직접목적격에는 que(또는 a quien)를 씁니다.'],
+      ['El chico __________ vi ayer en el gimnasio es Marcos. (전치사+관계사)', 'a quien', 'El chico quien vi ayer en el gimnasio es Marcos.', 'quien → a quien', 'El chico a quien vi ayer en el gimnasio es Marcos.', 'O', '내가 어제 체육관에서 본 그 소년은 마르코스이다.', 'El chico a quien vi ayer en el gimnasio es Marcos.', '사람 직접목적어 강조 시 전치사 a + quien을 씁니다.'],
+      ['El chico __________ habla Nacho es español.', 'del que', 'El chico del quien habla Nacho es español.', 'del quien → del que', 'El chico del que habla Nacho es español.', 'O', '나초가 말한 그 소년은 스페인 남자이다.', 'El chico del que habla Nacho es español.', 'de + el que 축약형 del que(또는 de quien)를 씁니다.'],
+      ['Yo no tengo casa __________ vivir.', 'en que', 'Yo no tengo casa en quien vivir.', 'en quien → en que', 'Yo no tengo casa en que vivir.', 'O', '나는 살 집이 없다.', 'Yo no tengo casa en que vivir.', '전치사 en + 관계사 que + 동사원형 구문입니다.'],
+      ['Carlos no tiene un lugar __________ ir.', 'adonde', 'Carlos no tiene un lugar quienes ir.', 'quienes → adonde', 'Carlos no tiene un lugar adonde ir.', 'O', '카를로스는 갈 곳이 없다.', 'Carlos no tiene un lugar adonde ir.', '방향을 나타내는 관계부사 adonde(또는 a donde)를 씁니다.'],
+      ['Isabel no tiene ni una pluma __________ escribir.', 'con que', 'Isabel no tiene ni una pluma con quien escribir.', 'con quien → con que', 'Isabel no tiene ni una pluma con que escribir.', 'O', '이사벨은 쓸 펜조차도 없다.', 'Isabel no tiene ni una pluma con que escribir.', '도구 전치사 con + que + 동사원형 구문입니다.'],
+      ['Hay otras cosas __________ investigar.', 'que', 'Hay otras cosas quienes investigar.', 'quienes → que', 'Hay otras cosas que investigar.', 'O', '연구해야 할 다른 것들이 있다.', 'Hay otras cosas que investigar.', 'tener/haber + 명사 + que + 동사원형 구문입니다.'],
+      ['En aquel momento no teníamos nada __________ hacer.', 'que', 'En aquel momento no teníamos nada quien hacer.', 'quien → que', 'En aquel momento no teníamos nada que hacer.', 'O', '그때 우리는 아무것도 해야 할 일이 없었다.', 'En aquel momento no teníamos nada que hacer.', '부정대명사 nada 뒤에서 que + 동사원형을 씁니다.'],
+      ['Te dimos algo __________ estudiar.', 'que', 'Te dimos algo quien estudiar.', 'quien → que', 'Te dimos algo que estudiar.', 'O', '우리는 너에게 공부해야 할 것을 주었다.', 'Te dimos algo que estudiar.', '부정대명사 algo 뒤에서 que + 동사원형을 씁니다.'],
+      ['Pedro, __________ estudió en la universidad, llegó a ser abogado.', 'quien', 'Pedro, quienes estudió en la universidad, llegó a ser abogado.', 'quienes → quien', 'Pedro, quien estudió en la universidad, llegó a ser abogado.', 'O', '대학에서 공부했던 페드로는 변호사가 되었다.', 'Pedro, quien estudió en la universidad, llegó a ser abogado.', '계속적 용법에서 단수 사람 선행사 Pedro는 quien으로 받습니다.'],
+      ['Yo les envié un regalo a mis padres, __________ viven en otra ciudad.', 'quienes', 'Yo les envié un regalo a mis padres, quien viven en otra ciudad.', 'quien → quienes', 'Yo les envié un regalo a mis padres, quienes viven en otra ciudad.', 'O', '나는 부모님에게 선물을 보냈고, 그들은 다른 도시에 살고 계신다.', 'Yo les envié un regalo a mis padres, quienes viven en otra ciudad.', '복수 사람 선행사 mis padres는 quienes로 받습니다.'],
+      ['El hombre __________ tienes que saludar está en el salón.', 'a quien', 'El hombre a quienes tienes que saludar está en el salón.', 'a quienes → a quien', 'El hombre a quien tienes que saludar está en el salón.', 'O', '네가 인사를 해야 할 사람은 거실에 있다.', 'El hombre a quien tienes que saludar está en el salón.', 'saludar a + 사람 단수이므로 a quien을 씁니다.'],
+      ['El profesor __________ hablamos nosotros ayer se fue a su país.', 'de quien', 'El profesor de quienes hablamos nosotros ayer se fue a su país.', 'de quienes → de quien', 'El profesor de quien hablamos nosotros ayer se fue a su país.', 'O', '어제 우리가 이야기한 그 교수는 그의 나라로 갔다.', 'El profesor de quien hablamos nosotros ayer se fue a su país.', 'hablar de + 사람 단수이므로 de quien을 씁니다.'],
+      ['¿Dónde vive la chica __________ sale Carlos?', 'con quien', '¿Dónde vive la chica con quienes sale Carlos?', 'con quienes → con quien', '¿Dónde vive la chica con quien sale Carlos?', 'O', '카를로스랑 사귀는 여자가 어디에 살고 있니?', '¿Dónde vive la chica con quien sale Carlos?', 'salir con + 사람 단수이므로 con quien을 씁니다.'],
+      ['La persona __________ estoy interesado debe ser honesta.', 'por quien', 'La persona por quienes estoy interesado debe ser honesta.', 'por quienes → por quien', 'La persona por quien estoy interesado debe ser honesta.', 'O', '내가 관심 있는 사람은 정직해야 한다.', 'La persona por quien estoy interesado debe ser honesta.', 'estar interesado por + 사람 단수이므로 por quien을 씁니다.'],
+      ['__________ habla mucho sabe poco.', 'Quien', 'Quienes habla mucho sabe poco.', 'Quienes → Quien', 'Quien habla mucho sabe poco.', 'O', '말이 많은 자는 조금밖에 모른다.', 'Quien habla mucho sabe poco.', '단수 동사(habla, sabe)와 호응하는 명사적 용법 Quien입니다.'],
+      ['Este hombre es __________ baila mejor.', 'quien', 'Este hombre es quienes baila mejor.', 'quienes → quien', 'Este hombre es quien baila mejor.', 'O', '이 남자가 춤을 잘 추는 사람이다.', 'Este hombre es quien baila mejor.', 'ser 뒤에서 단수 사람을 받는 quien입니다.'],
+      ['Isabel es __________ estudia más en la clase.', 'quien', 'Isabel es quienes estudia más en la clase.', 'quienes → quien', 'Isabel es quien estudia más en la clase.', 'O', '이사벨은 반에서 공부를 많이 하는 사람이다.', 'Isabel es quien estudia más en la clase.', '이사벨 단수 인물을 받는 quien입니다.'],
+      ['Este estudiante es __________ tengo que enseñar español.', 'a quien', 'Este estudiante es a quienes tengo que enseñar español.', 'a quienes → a quien', 'Este estudiante es a quien tengo que enseñar español.', 'O', '이 학생이 내가 스페인어를 가르쳐야 하는 학생이다.', 'Este estudiante es a quien tengo que enseñar español.', 'enseñar a + 사람 단수이므로 a quien을 씁니다.'],
+      ['Tú no eres __________ estoy enfadado. Lo es Mario.', 'con quien', 'Tú no eres con quienes estoy enfadado. Lo es Mario.', 'con quienes → con quien', 'Tú no eres con quien estoy enfadado. Lo es Mario.', 'O', '내가 화가 난 사람은 네가 아니다. 마리오이다.', 'Tú no eres con quien estoy enfadado. Lo es Mario.', 'estar enfadado con + 사람 단수이므로 con quien을 씁니다.'],
+      ['La universidad __________ estudiamos es famosa.', 'en la que', 'La universidad en el que estudiamos es famosa.', 'en el que → en la que', 'La universidad en la que estudiamos es famosa.', 'O', '우리가 공부하는 대학은 유명하다.', 'La universidad en la que estudiamos es famosa.', '여성 단수 선행사 universidad를 받는 en la que입니다.'],
+      ['El bolígrafo __________ escribo es de Juan.', 'con el que', 'El bolígrafo con la que escribo es de Juan.', 'con la que → con el que', 'El bolígrafo con el que escribo es de Juan.', 'O', '내가 쓰고 있는 볼펜은 후안의 것이다.', 'El bolígrafo con el que escribo es de Juan.', '남성 단수 선행사 bolígrafo를 받는 con el que입니다.'],
+      ['La chica __________ sale Andrés es rubia.', 'con la que', 'La chica con el que sale Andrés es rubia.', 'con el que → con la que', 'La chica con la que sale Andrés es rubia.', 'O', '안드레스와 사귀는 여자아이는 금발이다.', 'La chica con la que sale Andrés es rubia.', '여성 단수 선행사 chica를 받는 con la que입니다.'],
+      ['__________ no tienen coche, pueden venir conmigo.', 'Los que', 'Los que no tiene coche, pueden venir conmigo.', 'tiene → tienen', 'Los que no tienen coche, pueden venir conmigo.', 'O', '차가 없는 사람들은 나와 함께 갈 수 있다.', 'Los que no tienen coche, pueden venir conmigo.', '복수 주어 Los que에 맞춰 복수 동사 tienen을 씁니다.'],
+      ['El novio de ella, __________ visitó Madrid, va a cenar aquí.', 'el que', 'El novio de ella, la que visitó Madrid, va a cenar aquí.', 'la que → el que', 'El novio de ella, el que visitó Madrid, va a cenar aquí.', 'O', '그녀의 애인은 마드리드를 방문했는데, 그는 여기서 저녁식사를 할 것이다.', 'El novio de ella, el que visitó Madrid, va a cenar aquí.', '남성 단수 선행사 el novio를 받는 el que입니다.'],
+      ['Llegaron a Daegu Tomás y Alicia, __________ perdió su maleta.', 'la cual', 'Llegaron a Daegu Tomás y Alicia, el cual perdió su maleta.', 'el cual → la cual', 'Llegaron a Daegu Tomás y Alicia, la cual perdió su maleta.', 'O', '토마스와 알리시아가 대구에 왔는데, 그녀(알리시아)는 가방을 잃어버렸다.', 'Llegaron a Daegu Tomás y Alicia, la cual perdió su maleta.', '여성 단수 Alicia를 명확히 구분해 받기 위해 la cual을 씁니다.'],
+      ['La ventana __________ entró el gato estaba abierta.', 'por la cual', 'La ventana por el cual entró el gato estaba abierta.', 'por el cual → por la cual', 'La ventana por la cual entró el gato estaba abierta.', 'O', '고양이가 들어온 창문은 열려 있었다.', 'La ventana por la cual entró el gato estaba abierta.', '여성 단수 선행사 ventana를 받는 por la cual입니다.'],
+      ['Los alumnos estudian mucho, __________ estoy contento.', 'por lo que', 'Los alumnos estudian mucho, por el que estoy contento.', 'por el que → por lo que', 'Los alumnos estudian mucho, por lo que estoy contento.', 'O', '학생들이 열심히 공부를 해서, 나는 그것이 만족스럽다.', 'Los alumnos estudian mucho, por lo que estoy contento.', '앞 문장 전체를 받는 중성 관계사 por lo que(또는 por lo cual)를 씁니다.'],
+      ['Ana no ha venido a verme, __________ lamento mucho.', 'lo cual', 'Ana no ha venido a verme, el cual lamento mucho.', 'el cual → lo cual', 'Ana no ha venido a verme, lo cual lamento mucho.', 'O', '아나가 나를 보러 오지 않았는데, 나는 그것을 매우 유감으로 느낀다.', 'Ana no ha venido a verme, lo cual lamento mucho.', '앞 문장 전체를 받는 중성 관계사 lo cual(또는 lo que)을 씁니다.'],
+      ['__________ me encantó fue que mi hija había sacado buenas notas.', 'Lo que', 'Lo cual me encantó fue que mi hija había sacado buenas notas.', 'Lo cual → Lo que', 'Lo que me encantó fue que mi hija había sacado buenas notas.', 'O', '내가 매우 좋았던 것은 나의 딸이 좋은 성적을 얻은 것이었다.', 'Lo que me encantó fue que mi hija había sacado buenas notas.', '선행 문장 없이 문두에서 "~한 것"을 나타낼 때는 Lo que만 씁니다.'],
+      ['La chica __________ sale Nacho es rubia.', 'con quien', 'La chica con quienes sale Nacho es rubia.', 'con quienes → con quien', 'La chica con quien sale Nacho es rubia.', 'O', '나초가 사귀는 여자는 금발이다.', 'La chica con quien sale Nacho es rubia.', '단수 사람 선행사 la chica 뒤에서 con quien을 씁니다.'],
+      ['El centro __________ se celebra el acto tiene una sala grande.', 'dentro del cual', 'El centro dentro de la cual se celebra el acto tiene una sala grande.', 'dentro de la cual → dentro del cual', 'El centro dentro del cual se celebra el acto tiene una sala grande.', 'O', '행사가 열리는 그 센터는 큰 방을 가지고 있다.', 'El centro dentro del cual se celebra el acto tiene una sala grande.', '복합 전치사구 dentro de 뒤에는 정관사+cual 형태(dentro del cual)를 씁니다.'],
+      ['Ayer vi a Juan, __________ profesión es abogado.', 'cuya', 'Ayer vi a Juan, cuyo profesión es abogado.', 'cuyo profesión → cuya profesión', 'Ayer vi a Juan, cuya profesión es abogado.', 'O', '어제 나는 후안을 보았는데, 그의 직업은 변호사이다.', 'Ayer vi a Juan, cuya profesión es abogado.', 'cuyo는 뒤 명사 profesión(여성 단수)에 일치시켜 cuya를 씁니다.'],
+      ['Fuimos a la cafetería nueva, __________ diseño nos gustó mucho.', 'cuyo', 'Fuimos a la cafetería nueva, cuya diseño nos gustó mucho.', 'cuya diseño → cuyo diseño', 'Fuimos a la cafetería nueva, cuyo diseño nos gustó mucho.', 'O', '우리는 새로 생긴 카페에 갔는데, 우리는 그 디자인을 좋아했다.', 'Fuimos a la cafetería nueva, cuyo diseño nos gustó mucho.', '뒤 명사 diseño(남성 단수)에 일치시켜 cuyo를 씁니다.'],
+      ['Salgo con una chica mexicana, __________ padres viven en Monterrey.', 'cuyos', 'Salgo con una chica mexicana, cuya padres viven en Monterrey.', 'cuya padres → cuyos padres', 'Salgo con una chica mexicana, cuyos padres viven en Monterrey.', 'O', '나는 멕시코 여자와 사귀는데, 그녀의 부모님은 몬테레이에 살고 계신다.', 'Salgo con una chica mexicana, cuyos padres viven en Monterrey.', '뒤 명사 padres(남성 복수)에 일치시켜 cuyos를 씁니다.'],
+      ['Ignacio compró __________ gorras había en la tienda.', 'cuantas', 'Ignacio compró cuanto gorras había en la tienda.', 'cuanto gorras → cuantas gorras', 'Ignacio compró cuantas gorras había en la tienda.', 'O', '이그나시오는 가게에 있던 모자 전부를 샀다.', 'Ignacio compró cuantas gorras había en la tienda.', '뒤 명사 gorras(여성 복수)에 맞춰 cuantas를 씁니다.'],
+      ['Puedo darte todo __________ tengo ahora.', 'cuanto', 'Puedo darte todo cuantos tengo ahora.', 'cuantos → cuanto', 'Puedo darte todo cuanto tengo ahora.', 'O', '나는 너에게 지금 내가 갖고 있는 모두를 줄 수 있다.', 'Puedo darte todo cuanto tengo ahora.', 'todo 뒤에서 포괄적 의미를 나타낼 때 중성 cuanto를 씁니다.'],
+      ['El piso __________ vivo está en segunda planta.', 'donde', 'El piso cuando vivo está en segunda planta.', 'cuando → donde', 'El piso donde vivo está en segunda planta.', 'O', '내가 사는 아파트는 2층에 있다.', 'El piso donde vivo está en segunda planta.', '장소 선행사 el piso를 받는 관계부사 donde를 씁니다.'],
+      ['David fue a un concierto, __________ perdió su cartera.', 'donde', 'David fue a un concierto, como perdió su cartera.', 'como → donde', 'David fue a un concierto, donde perdió su cartera.', 'O', '다비드는 콘서트에 갔는데, 그곳에서 그의 지갑을 잃어버렸다.', 'David fue a un concierto, donde perdió su cartera.', '장소 선행사 un concierto를 받는 계속적 관계부사 donde입니다.'],
+      ['Ana me indicó el sitio __________ habían salido los ratones.', 'por donde', 'Ana me indicó el sitio por cuando habían salido los ratones.', 'por cuando → por donde', 'Ana me indicó el sitio por donde habían salido los ratones.', 'O', '아나는 나에게 쥐들이 나간 장소를 알려 주었다.', 'Ana me indicó el sitio por donde habían salido los ratones.', '통과 경로를 나타내는 전치사 por + donde를 씁니다.'],
+      ['Aquí es __________ comí el almuerzo con Clara ayer.', 'donde', 'Aquí es cuando comí el almuerzo con Clara ayer.', 'cuando → donde', 'Aquí es donde comí el almuerzo con Clara ayer.', 'O', '여기가 어제 클라라와 점심을 먹은 곳이다.', 'Aquí es donde comí el almuerzo con Clara ayer.', '장소 부사 Aquí를 받는 관계부사 donde입니다.'],
+      ['Fue entonces __________ ocurrió el accidente.', 'cuando', 'Fue entonces donde ocurrió el accidente.', 'donde → cuando', 'Fue entonces cuando ocurrió el accidente.', 'O', '그때가 사고가 벌어진 때이다.', 'Fue entonces cuando ocurrió el accidente.', '시간 부사 entonces를 받는 관계부사 cuando입니다.'],
+      ['Ahora es __________ tenemos que estudiar español.', 'cuando', 'Ahora es donde tenemos que estudiar español.', 'donde → cuando', 'Ahora es cuando tenemos que estudiar español.', 'O', '지금이 우리가 스페인어를 공부해야 할 때이다.', 'Ahora es cuando tenemos que estudiar español.', '시간 부사 Ahora를 받는 관계부사 cuando입니다.'],
+      ['Ya sé la manera __________ puedo salir de aquí.', 'como', 'Ya sé la manera donde puedo salir de aquí.', 'donde → como', 'Ya sé la manera como puedo salir de aquí.', 'O', '이제 여기서 어떻게 나가는지(나가는 방법) 안다.', 'Ya sé la manera como puedo salir de aquí.', '방법 선행사 la manera를 받는 관계부사 como입니다.'],
+      ['Me encantó el modo __________ se actuaba Elena.', 'como', 'Me encantó el modo cuando se actuaba Elena.', 'cuando → como', 'Me encantó el modo como se actuaba Elena.', 'O', '나는 엘레나가 행동하는 방식이 매우 좋았다.', 'Me encantó el modo como se actuaba Elena.', '방식 선행사 el modo를 받는 관계부사 como입니다.'],
+      ['100 → __________ / 169 → __________ / 100.000 → __________ / 100 chicos → __________', 'cien / ciento sesenta y nueve / cien mil / cien chicos', 'Ciento chicos vinieron a la clase ayer.', 'Ciento chicos → Cien chicos', 'Ciento sesenta y nueve / cien mil / cien chicos.', 'O', '100 / 169 / 100,000 / 백 명의 소년들', 'cien / ciento sesenta y nueve / cien mil / cien chicos', '100 단독 및 명사·mil 앞에서는 cien, 101~199에서는 ciento를 씁니다.'],
+      ['500 → __________ / 700 → __________ / 900 → __________ / 1.000.000 → __________', 'quinientos/-as / setecientos/-as / novecientos/-as / un millón', 'Quinientos quince euros y setecientos cuarenta y una sillas.', 'setecientos cuarenta y una sillas → setecientas cuarenta y una sillas', 'Doscientos cincuenta y tres soldados / quinientos quince euros / setecientas cuarenta y una sillas / novecientas doce páginas.', 'O', '500 / 700 / 900 / 백만', 'quinientos/-as / setecientos/-as / novecientos/-as / un millón', '200~900 백 단위 수사는 수식하는 명사의 성에 맞춰 -os/-as로 일치합니다.'],
+      ['11° → __________ / 12° → __________ / 13° → __________ / 17° → __________', 'undécimo/-a / duodécimo/-a / decimotercero/-a / decimoséptimo/-a', '11° → décimo uno / 12° → décimo dos', 'décimo uno / décimo dos → undécimo / duodécimo', '11° undécimo / 12° duodécimo / 13° decimotercero / 17° decimoséptimo.', 'O', '제11회 / 제12회 / 제13회 / 제17회', 'undécimo/-a / duodécimo/-a / decimotercero/-a / decimoséptimo/-a', '11번째와 12번째 서수는 undécimo, duodécimo를 씁니다.'],
+      ['20° → __________ / 22° → __________ / 26° → __________ / 30° → __________', 'vigésimo/-a / vigésimo/-a segundo/-a / vigésimo/-a sexto/-a / trigésimo/-a', '20° → veinteavo / 30° → treintavo', 'veinteavo / treintavo → vigésimo / trigésimo', '20° vigésimo / 22° vigésimo segundo / 26° vigésimo sexto / 30° trigésimo.', 'O', '제20회 / 제22회 / 제26회 / 제30회', 'vigésimo/-a / vigésimo/-a segundo/-a / vigésimo/-a sexto/-a / trigésimo/-a', '20번째는 vigésimo, 30번째는 trigésimo입니다.'],
+      ['40° → __________ / 50° → __________ / 60° → __________ / 70° → __________ / 80° → __________ / 90° → __________', 'cuadragésimo/-a / quincuagésimo/-a / sexagésimo/-a / septuagésimo/-a / octagésimo/-a / nonagésimo/-a', '50° → cincuentésimo / 90° → noventésimo', 'cincuentésimo / noventésimo → quincuagésimo / nonagésimo', '40° cuadragésimo / 50° quincuagésimo / 60° sexagésimo / 70° septuagésimo / 80° octagésimo / 90° nonagésimo.', 'O', '제40회 / 제50회 / 제60회 / 제70회 / 제80회 / 제90회', 'cuadragésimo/-a / quincuagésimo/-a / sexagésimo/-a / septuagésimo/-a / octagésimo/-a / nonagésimo/-a', '40~90단위 서수 어형을 익힙니다.'],
+      ['[연습문제 1-1] 347 → __________', 'trescientos cuarenta y siete', '[연습문제 1-1] 347 → trescientos cuarenta siete', 'cuarenta siete → cuarenta y siete', '[연습문제 1-1] 347 → trescientos cuarenta y siete', 'O', '[연습문제 1-1] 347', 'trescientos cuarenta y siete', '10단위와 1단위 사이에는 접속사 y를 씁니다.'],
+      ['[연습문제 1-2] 101송이의 꽃들 → __________', 'ciento una flores', '[연습문제 1-2] 101송이의 꽃들 → cien uno flores', 'cien uno flores → ciento una flores', '[연습문제 1-2] 101송이의 꽃들 → ciento una flores', 'O', '[연습문제 1-2] 101송이의 꽃들', 'ciento una flores', '101은 ciento를 쓰고 여성 복수 flores 앞에서 una를 씁니다.'],
+      ['[연습문제 1-3] 555 → __________', 'quinientos cincuenta y cinco', '[연습문제 1-3] 555 → cincocientos cincuenta y cinco', 'cincocientos → quinientos', '[연습문제 1-3] 555 → quinientos cincuenta y cinco', 'O', '[연습문제 1-3] 555', 'quinientos cincuenta y cinco', '500은 불규칙 quinientos입니다.'],
+      ['[연습문제 1-4] 715유로 → __________', 'setecientos quince euros', '[연습문제 1-4] 715유로 → sietecientos quince euros', 'sietecientos → setecientos', '[연습문제 1-4] 715유로 → setecientos quince euros', 'O', '[연습문제 1-4] 715유로', 'setecientos quince euros', '700은 불규칙 setecientos입니다.'],
+      ['[연습문제 1-5] 974명의 여학생 → __________', 'novecientas setenta y cuatro alumnas', '[연습문제 1-5] 974명의 여학생 → novecientos setenta y cuatro alumnas', 'novecientos → novecientas', '[연습문제 1-5] 974명의 여학생 → novecientas setenta y cuatro alumnas', 'O', '[연습문제 1-5] 974명의 여학생', 'novecientas setenta y cuatro alumnas', '여성 복수 alumnas 앞에서 900은 novecientas가 됩니다.'],
+      ['[연습문제 1-6] 24.000원 → __________', 'veinticuatro mil wones', '[연습문제 1-6] 24.000원 → veinticuatro miles wones', 'miles → mil', '[연습문제 1-6] 24.000원 → veinticuatro mil wones', 'O', '[연습문제 1-6] 24.000원', 'veinticuatro mil wones', '24는 한 단어 veinticuatro이며 mil은 복수형이 없습니다.'],
+      ['[연습문제 1-7] 408강의실 → __________', 'aula cuatrocientos ocho', '[연습문제 1-7] 408강의실 → aula cuatrocientos y ocho', 'cuatrocientos y ocho → cuatrocientos ocho', '[연습문제 1-7] 408강의실 → aula cuatrocientos ocho', 'O', '[연습문제 1-7] 408강의실', 'aula cuatrocientos ocho', '100단위와 1단위 사이에는 y를 쓰지 않습니다.'],
+      ['[연습문제 1-8] 2015년 → __________', 'dos mil quince', '[연습문제 1-8] 2015년 → dos miles quince', 'dos miles → dos mil', '[연습문제 1-8] 2015년 → dos mil quince', 'O', '[연습문제 1-8] 2015년', 'dos mil quince', '연도 2015는 dos mil quince로 읽고 씁니다.'],
+      ['[연습문제 1-9] 10.000 → __________', 'diez mil', '[연습문제 1-9] 10.000 → diez miles', 'diez miles → diez mil', '[연습문제 1-9] 10.000 → diez mil', 'O', '[연습문제 1-9] 10.000', 'diez mil', '10,000은 diez mil입니다.'],
+      ['[연습문제 1-10] 2.345.678 → __________', 'dos millones trescientos cuarenta y cinco mil seiscientos setenta y ocho', '[연습문제 1-10] 2.345.678 → dos millón trescientos cuarenta y cinco mil seiscientos setenta y ocho', 'dos millón → dos millones', '[연습문제 1-10] 2.345.678 → dos millones trescientos cuarenta y cinco mil seiscientos setenta y ocho', 'O', '[연습문제 1-10] 2.345.678', 'dos millones trescientos cuarenta y cinco mil seiscientos setenta y ocho', 'millón은 복수형 millones를 씁니다.'],
+      ['[연습문제 1-14] 수천 명의 관객들 → __________', 'miles de espectadores', '[연습문제 1-14] 수천 명의 관객들 → mil de espectadores', 'mil de → miles de', '[연습문제 1-14] 수천 명의 관객들 → miles de espectadores', 'O', '[연습문제 1-14] 수천 명의 관객들', 'miles de espectadores', '어림수 "수천의 ~"는 miles de + 복수명사입니다.'],
+      ['[연습문제 1-15] 수십 명의 의사들 → __________', 'decenas de médicos', '[연습문제 1-15] 수십 명의 의사들 → diez de médicos', 'diez de → decenas de', '[연습문제 1-15] 수십 명의 의사들 → decenas de médicos', 'O', '[연습문제 1-15] 수십 명의 의사들', 'decenas de médicos', '어림수 "수십의 ~"는 decenas de + 복수명사입니다.'],
+      ['[연습문제 1-16] 제24회 → __________', 'vigésimo cuarto/-a', '[연습문제 1-16] 제24회 → veinticuatroavo', 'veinticuatroavo → vigésimo cuarto', '[연습문제 1-16] 제24회 → vigésimo cuarto', 'O', '[연습문제 1-16] 제24회', 'vigésimo cuarto/-a', '24번째 서수는 vigésimo cuarto/-a입니다.'],
+      ['[연습문제 2-1] Tengo un coche. El coche tiene dos puertas. → Tengo un coche __________ tiene dos puertas.', 'que', '[연습문제 2-1] Tengo un coche quien tiene dos puertas.', 'quien → que', '[연습문제 2-1] Tengo un coche. El coche tiene dos puertas.', 'O', '[연습문제 2-1] 나는 차 한 대를 가지고 있다. 그 차는 문이 두 개 있다. (관계사 연결)', 'Tengo un coche que tiene dos puertas.', '공통 선행사 un coche를 주격 관계대명사 que로 연결합니다.'],
+      ['[연습문제 2-2] Aquel es Antonio. Tenemos que hablar con él. → Aquel es Antonio, __________ tenemos que hablar.', 'con quien', '[연습문제 2-2] Aquel es Antonio, con quienes tenemos que hablar.', 'con quienes → con quien', '[연습문제 2-2] Aquel es Antonio. Tenemos que hablar con él.', 'O', '[연습문제 2-2] 저 사람은 안토니오이다. 우리는 그와 이야기해야 한다. (관계사 연결)', 'Aquel es Antonio, con quien tenemos que hablar.', '전치사 con + 사람 단수 Antonio를 con quien으로 연결합니다.'],
+      ['[연습문제 3-1] Este camarero __________ trabaja en mi restaurante tiene su clientela.', 'que', '[연습문제 3-1] Este camarero quien trabaja en mi restaurante tiene su clientela. (제한절 기준)', 'quien → que', '[연습문제 3-1] Este camarero que trabaja en mi restaurante tiene su clientela.', 'O', '[연습문제 3-1] 내 식당에서 일하는 이 웨이터는 단골손님이 있다.', 'Este camarero que trabaja en mi restaurante tiene su clientela.', '제한절 주격에는 que를 씁니다.'],
+      ['[연습문제 3-2] Visitaron Corea Julio y Teresa, __________ era maestra en la escuela.', 'quien', '[연습문제 3-2] Visitaron Corea Julio y Teresa, quienes era maestra en la escuela.', 'quienes → quien', '[연습문제 3-2] Visitaron Corea Julio y Teresa, quien era maestra en la escuela.', 'O', '[연습문제 3-2] 훌리오와 테레사가 한국을 방문했는데, 그녀는 학교의 교사였다.', 'Visitaron Corea Julio y Teresa, quien era maestra en la escuela.', '뒤 동사가 단수 era maestra이므로 여성 단수 Teresa를 받는 quien을 씁니다.'],
+      ['[연습문제 3-3] La puerta __________ salió el ladrón estaba rota.', 'por la que', '[연습문제 3-3] La puerta por el que salió el ladrón estaba rota.', 'por el que → por la que', '[연습문제 3-3] La puerta por la que salió el ladrón estaba rota.', 'O', '[연습문제 3-3] 도둑이 나간 문은 부서져 있었다.', 'La puerta por la que salió el ladrón estaba rota.', '여성 단수 puerta와 통과 전치사 por가 결합해 por la que(또는 por donde)를 씁니다.'],
+      ['[연습문제 3-4] __________ habla mucho sabe poco.', 'Quien', '[연습문제 3-4] Quienes habla mucho sabe poco.', 'Quienes → Quien', '[연습문제 3-4] Quien habla mucho sabe poco.', 'O', '[연습문제 3-4] 말이 많은 사람은 아는 것이 적다.', 'Quien habla mucho sabe poco.', '선행사를 포함한 단수 주어 Quien입니다.'],
+      ['[연습문제 3-5] Antonio pasó vacaciones en esa playa, __________ conoció a su esposa.', 'donde', '[연습문제 3-5] Antonio pasó vacaciones en esa playa, cuando conoció a su esposa.', 'cuando → donde', '[연습문제 3-5] Antonio pasó vacaciones en esa playa, donde conoció a su esposa.', 'O', '[연습문제 3-5] 안토니오는 그 해변에서 휴가를 보냈는데, 그곳에서 그의 아내를 알게 되었다.', 'Antonio pasó vacaciones en esa playa, donde conoció a su esposa.', '장소 선행사 esa playa를 받는 관계부사 donde입니다.'],
+      ['[연습문제 3-6] Te quiero dar algo __________ estudiar.', 'que', '[연습문제 3-6] Te quiero dar algo quien estudiar.', 'quien → que', '[연습문제 3-6] Te quiero dar algo que estudiar.', 'O', '[연습문제 3-6] 나는 너에게 공부할 무언가를 주고 싶다.', 'Te quiero dar algo que estudiar.', 'algo + que + 동사원형 구문입니다.'],
+      ['[연습문제 3-7] Visité Nueva York el mes pasado, __________ ciudad viven varias razas.', 'en cuya', '[연습문제 3-7] Visité Nueva York el mes pasado, en cuyo ciudad viven varias razas.', 'en cuyo ciudad → en cuya ciudad', '[연습문제 3-7] Visité Nueva York el mes pasado, en cuya ciudad viven varias razas.', 'O', '[연습문제 3-7] 지난달에 나는 뉴욕을 방문했는데, 그 도시에는 여러 인종이 산다.', 'Visité Nueva York el mes pasado, en cuya ciudad viven varias razas.', 'ciudad가 여성 단수이므로 en cuya ciudad로 일치시킵니다.'],
+      ['[연습문제 3-8] __________ mil menos treinta mil son setenta mil.', 'Cien', '[연습문제 3-8] Ciento mil menos treinta mil son setenta mil.', 'Ciento mil → Cien mil', '[연습문제 3-8] Cien mil menos treinta mil son setenta mil.', 'O', '[연습문제 3-8] 십만 빼기 삼만은 칠만이다.', 'Cien mil menos treinta mil son setenta mil.', 'mil 앞에서는 cien을 씁니다.'],
+      ['[연습문제 3-9] Pedro vendió __________ manzanas había en su frutería.', 'cuantas', '[연습문제 3-9] Pedro vendió cuantos manzanas había en su frutería.', 'cuantos manzanas → cuantas manzanas', '[연습문제 3-9] Pedro vendió cuantas manzanas había en su frutería.', 'O', '[연습문제 3-9] 페드로는 그의 과일가게에 있던 사과들을 전부 팔았다.', 'Pedro vendió cuantas manzanas había en su frutería.', 'manzanas(여성 복수)에 일치시켜 cuantas를 씁니다.'],
+      ['[연습문제 3-10] Alicia, __________ compró una casa grande, es rica.', 'quien', '[연습문제 3-10] Alicia, quienes compró una casa grande, es rica.', 'quienes → quien', '[연습문제 3-10] Alicia, quien compró una casa grande, es rica.', 'O', '[연습문제 3-10] 큰 집을 샀던 알리시아는 부자이다.', 'Alicia, quien compró una casa grande, es rica.', '단수 인물 Alicia를 받는 계속적 용법의 quien입니다.']
+    ];
+
+    // =========================================================================
+    // LECCIÓN 15 (72 items × 4 rounds = 288 items)
+    // =========================================================================
+    const L15_TUPLES = [
+      ['Yo espero que Juan __________. (estudiar)', 'estudie', 'Yo espero que Juan estudia.', 'estudia → estudie', 'Yo espero que Juan estudie.', 'O', '나는 후안이 공부하기를 바란다.', 'Yo espero que Juan estudie.', '희망 동사 esperar que 뒤에는 접속법 현재 estudie를 씁니다.'],
+      ['Puede que Juan __________. (estudiar)', 'estudie', 'Puede que Juan estudia.', 'estudia → estudie', 'Puede que Juan estudie.', 'O', '후안은 공부할 가능성이 있다.', 'Puede que Juan estudie.', '불확실·가능 표현 puede que 뒤에는 접속법 estudie를 씁니다.'],
+      ['Quiero tener un piso que __________ piscina. (tener)', 'tenga', 'Quiero tener un piso que tiene piscina.', 'tiene → tenga', 'Quiero tener un piso que tenga piscina.', 'O', '나는 수영장이 있는 집을 갖고 싶다.', 'Quiero tener un piso que tenga piscina.', '희망하는 불특정 대상을 수식하는 형용사절에는 접속법 tenga를 씁니다.'],
+      ['Yo llamaré a Juan antes de que él __________. (estudiar)', 'estudie', 'Yo llamaré a Juan antes de que él estudia.', 'estudia → estudie', 'Yo llamaré a Juan antes de que él estudie.', 'O', '나는 후안이 공부를 하기 전에 그에게 전화를 하겠다.', 'Yo llamaré a Juan antes de que él estudie.', 'antes de que(~하기 전에)는 항상 접속법을 취합니다.'],
+      ['Me alegro de que Juan __________ el examen. (haber - él + aprobar)', 'haya aprobado', 'Me alegro de que Juan ha aprobado el examen.', 'ha aprobado → haya aprobado', 'Me alegro de que Juan haya aprobado el examen.', 'O', '나는 후안이 시험에 통과해서 기쁘다.', 'Me alegro de que Juan haya aprobado el examen.', '감정 표현 alegrarse de que 뒤에는 접속법(현재완료 haya aprobado)을 씁니다.'],
+      ['Dudo que Juan __________ peruano. (ser)', 'sea', 'Dudo que Juan es peruano.', 'es → sea', 'Dudo que Juan sea peruano.', 'O', '나는 후안이 페루 사람인 것을 의심한다.', 'Dudo que Juan sea peruano.', '의심 동사 dudar que 뒤에는 접속법 sea를 씁니다.'],
+      ['Niego que Juan __________ buena persona. (ser)', 'sea', 'Niego que Juan es buena persona.', 'es → sea', 'Niego que Juan sea buena persona.', 'O', '나는 후안이 착한 사람이라는 것을 부정한다.', 'Niego que Juan sea buena persona.', '부정 동사 negar que 뒤에는 접속법 sea를 씁니다.'],
+      ['¿Crees que Juan __________ peruano? (ser - 불확실 의문)', 'sea', '¿Crees que Juan es peruano? (불확실 의문 맥락 기준)', 'es → sea', '¿Crees que Juan sea peruano?', 'O', '너는 후안이 페루 사람이라고 믿니?', '¿Crees que Juan sea peruano?', '의문문에서 화자가 의구심을 가질 때 creer que 뒤에 접속법 sea를 씁니다.'],
+      ['Es lógico que __________ triste. (estar - tú)', 'estés', 'Es lógico que estás triste.', 'estás → estés', 'Es lógico que estés triste.', 'O', '네가 슬퍼하는 것은 당연하다.', 'Es lógico que estés triste.', '무인칭 평가 es lógico que 뒤에는 접속법 estés를 씁니다.'],
+      ['Puede que Juan __________ algo. (saber)', 'sepa', 'Puede que Juan sabe algo.', 'sabe → sepa', 'Puede que Juan sepa algo.', 'O', '후안은 무언가를 알고 있을 수도 있다.', 'Puede que Juan sepa algo.', 'saber의 접속법 현재 불규칙형은 sepa입니다.'],
+      ['Quiero que tú __________ español. (estudiar)', 'estudies', 'Quiero que tú estudias español.', 'estudias → estudies', 'Quiero que tú estudies español.', 'O', '나는 네가 스페인어를 공부하기를 원한다.', 'Quiero que tú estudies español.', '소망 동사 querer que 뒤에는 접속법 estudies를 씁니다.'],
+      ['Ellos desean que nos __________ más temprano. (levantarse)', 'levantemos', 'Ellos desean que nos levantamos más temprano.', 'levantamos → levantemos', 'Ellos desean que nos levantemos más temprano.', 'O', '그들은 우리가 더 일찍 일어나기를 바란다.', 'Ellos desean que nos levantemos más temprano.', 'desear que 뒤에는 접속법 levantemos를 씁니다.'],
+      ['¿Qué pretendes que __________ Marco? (hacer)', 'haga', '¿Qué pretendes que hace Marco?', 'hace → haga', '¿Qué pretendes que haga Marco?', 'O', '너는 마르코가 무엇을 하기를 원하니?', '¿Qué pretendes que haga Marco?', 'pretender que 뒤에는 hacer의 접속법 haga를 씁니다.'],
+      ['Los estudiantes solicitan que se __________ la asignatura. (cambiar)', 'cambie', 'Los estudiantes solicitan que se cambia la asignatura.', 'cambia → cambie', 'Los estudiantes solicitan que se cambie la asignatura.', 'O', '학생들은 수강 변경하는 것을 신청한다.', 'Los estudiantes solicitan que se cambie la asignatura.', '요청 동사 solicitar que 뒤에는 접속법 cambie를 씁니다.'],
+      ['¿Qué quieres que te __________ (yo)? (decir)', 'diga', '¿Qué quieres que te dice (yo)?', 'dice → diga', '¿Qué quieres que te diga (yo)?', 'O', '너는 내가 너에게 무슨 말을 하기를 원하니?', '¿Qué quieres que te diga (yo)?', 'decir의 접속법 현재 1인칭 단수 불규칙형은 diga입니다.'],
+      ['Te propongo que __________ a descansar toda la tarde. (ir - tú)', 'vayas', 'Te propongo que vas a descansar toda la tarde.', 'vas → vayas', 'Te propongo que vayas a descansar toda la tarde.', 'O', '나는 너에게 오후 내내 쉴 것을 제안한다.', 'Te propongo que vayas a descansar toda la tarde.', '제안 동사 proponer que 뒤에는 ir의 접속법 vayas를 씁니다.'],
+      ['El camarero nos recomienda que __________ gazpacho. (comer)', 'comamos', 'El camarero nos recomienda que comemos gazpacho.', 'comemos → comamos', 'El camarero nos recomienda que comamos gazpacho.', 'O', '웨이터는 우리들에게 가스파초를 먹을 것을 추천한다.', 'El camarero nos recomienda que comamos gazpacho.', 'recomendar que 뒤에는 접속법 comamos를 씁니다.'],
+      ['Los guardias no me permiten que yo __________ fotos en el museo. (sacar)', 'saque', 'Los guardias no me permiten que yo saco fotos en el museo.', 'saco → saque', 'Los guardias no me permiten que yo saque fotos en el museo.', 'O', '경비원들은 내가 박물관에서 사진을 찍는 것을 허용하지 않는다.', 'Los guardias no me permiten que yo saque fotos en el museo.', 'permitir que 뒤에는 sacar의 철자변화 접속법 saque(c→qu)를 씁니다.'],
+      ['Dudo que mi hija lo __________ bien. (saber)', 'sepa', 'Dudo que mi hija lo sabe bien.', 'sabe → sepa', 'Dudo que mi hija lo sepa bien.', 'O', '나는 나의 딸이 그것을 잘 아는지 의심한다.', 'Dudo que mi hija lo sepa bien.', 'dudar que 뒤에는 접속법 sepa를 씁니다.'],
+      ['Los padres mandan que sus hijos les __________. (obedecer)', 'obedezcan', 'Los padres mandan que sus hijos les obedecen.', 'obedecen → obedezcan', 'Los padres mandan que sus hijos les obedezcan.', 'O', '부모님들은 자식들에게 복종하라고 명령한다.', 'Los padres mandan que sus hijos les obedezcan.', 'mandar que 뒤에는 obedecer의 불규칙 접속법 obedezcan을 씁니다.'],
+      ['Los profesores han hecho que los estudiantes __________ mucho. (estudiar)', 'estudien', 'Los profesores han hecho que los estudiantes estudian mucho.', 'estudian → estudien', 'Los profesores han hecho que los estudiantes estudien mucho.', 'O', '교수님들은 학생들이 많이 공부하도록 시켰다.', 'Los profesores han hecho que los estudiantes estudien mucho.', '사역 hacer que 뒤에는 접속법 estudien을 씁니다.'],
+      ['Puede que Pedro __________ a Argentina. (ir)', 'vaya', 'Puede que Pedro va a Argentina.', 'va → vaya', 'Puede que Pedro vaya a Argentina.', 'O', '페드로가 아르헨티나에 갈 수도 있다.', 'Puede que Pedro vaya a Argentina.', 'puede que 뒤에는 ir의 접속법 vaya를 씁니다.'],
+      ['Es probable que la reunión se __________ la semana que viene. (convocar)', 'convoque', 'Es probable que la reunión se convoca la semana que viene.', 'convoca → convoque', 'Es probable que la reunión se convoque la semana que viene.', 'O', '회의가 다음 주에 소집될 수도 있다.', 'Es probable que la reunión se convoque la semana que viene.', 'es probable que 뒤에는 convocar의 접속법 convoque(c→qu)를 씁니다.'],
+      ['Es importante que se __________ cómo escribir. (aprender)', 'aprenda', 'Es importante que se aprende cómo escribir.', 'aprende → aprenda', 'Es importante que se aprenda cómo escribir.', 'O', '어떻게 글을 쓸 것인가를 배우는 것은 중요하다.', 'Es importante que se aprenda cómo escribir.', 'es importante que 뒤에는 접속법 aprenda를 씁니다.'],
+      ['Es bueno que __________ ejercicios. (practicar - ellos/ustedes)', 'practiquen', 'Es bueno que practican ejercicios.', 'practican → practiquen', 'Es bueno que practiquen ejercicios.', 'O', '운동을 하는 것은 좋다.', 'Es bueno que practiquen ejercicios.', 'practicar의 접속법 복수형은 practiquen(c→qu)입니다.'],
+      ['Es difícil que yo __________ a esa hora. (llegar)', 'llegue', 'Es difícil que yo llego a esa hora.', 'llego → llegue', 'Es difícil que yo llegue a esa hora.', 'O', '그 시간에 내가 도착하기는 어렵다.', 'Es difícil que yo llegue a esa hora.', 'llegar의 접속법 1인칭 단수형은 llegue(g→gu)입니다.'],
+      ['Es suficiente que la gente __________ 7 horas al día. (dormir)', 'duerma', 'Es suficiente que la gente duerme 7 horas al día.', 'duerme → duerma', 'Es suficiente que la gente duerma 7 horas al día.', 'O', '사람은 하루에 7시간 자는 것으로 충분하다.', 'Es suficiente que la gente duerma 7 horas al día.', 'dormir의 접속법 현재는 어간모음 변화(o→ue)로 duerma가 됩니다.'],
+      ['No hace falta que __________ otra vez. (venir - tú)', 'vengas', 'No hace falta que vienes otra vez.', 'vienes → vengas', 'No hace falta que vengas otra vez.', 'O', '너는 다시 올 필요는 없다.', 'No hace falta que vengas otra vez.', 'no hace falta que 뒤에는 venir의 접속법 vengas를 씁니다.'],
+      ['Conviene que __________ pronto. (venir - tú)', 'vengas', 'Conviene que vienes pronto.', 'vienes → vengas', 'Conviene que vengas pronto.', 'O', '네가 일찍 오는 것이 낫다.', 'Conviene que vengas pronto.', 'conviene que 뒤에는 접속법 vengas를 씁니다.'],
+      ['Busco una novia que __________ español. (hablar)', 'hable', 'Busco una novia que habla español.', 'habla → hable', 'Busco una novia que hable español.', 'O', '나는 스페인어를 말할 수 있는 애인을 찾고 있다.', 'Busco una novia que hable español.', '찾고 있는 미지의 대상이므로 형용사절에 접속법 hable을 씁니다.'],
+      ['Mi padre quiere regalar algo que no __________ mi madre. (tener)', 'tenga', 'Mi padre quiere regalar algo que no tiene mi madre.', 'tiene → tenga', 'Mi padre quiere regalar algo que no tenga mi madre.', 'O', '나의 아버지는 어머니가 갖고 있지 않을 뭔가를 선물하기를 원한다.', 'Mi padre quiere regalar algo que no tenga mi madre.', '불특정 선물 대상을 수식하므로 접속법 tenga를 씁니다.'],
+      ['No conozco a nadie que __________ conducir. (saber)', 'sepa', 'No conozco a nadie que sabe conducir.', 'sabe → sepa', 'No conozco a nadie que sepa conducir.', 'O', '나는 운전할 줄 아는 사람을 아무도 모른다.', 'No conozco a nadie que sepa conducir.', '부정 선행사 nadie를 수식하는 관계절은 접속법 sepa를 씁니다.'],
+      ['¿Conoces a alguien que __________ resolver este problema? (poder)', 'pueda', '¿Conoces a alguien que puede resolver este problema?', 'puede → pueda', '¿Conoces a alguien que pueda resolver este problema?', 'O', '너는 이 문제를 풀 수 있는 누군가를 알고 있니?', '¿Conoces a alguien que pueda resolver este problema?', '불특정 선행사 alguien을 묻는 의문문이므로 접속법 pueda를 씁니다.'],
+      ['¿Habrá un día que no __________ ningún conflicto? (haber)', 'haya', '¿Habrá un día que no hay ningún conflicto?', 'hay → haya', '¿Habrá un día que no haya ningún conflicto?', 'O', '분쟁이 없는 날이 있을까?', '¿Habrá un día que no haya ningún conflicto?', '미지의 날을 가정하는 의문문이므로 접속법 haya를 씁니다.'],
+      ['Te voy a llamar antes de que __________ de tu casa. (salir - tú)', 'salgas', 'Te voy a llamar antes de que sales de tu casa.', 'sales → salgas', 'Te voy a llamar antes de que salgas de tu casa.', 'O', '네가 너의 집에서 나가기 전에 너에게 전화를 하겠다.', 'Te voy a llamar antes de que salgas de tu casa.', 'antes de que 뒤에는 salir의 접속법 salgas를 씁니다.'],
+      ['Yo animo a mi equipo para que __________ el partido. (ganar)', 'gane', 'Yo animo a mi equipo para que gana el partido.', 'gana → gane', 'Yo animo a mi equipo para que gane el partido.', 'O', '나는 나의 팀이 경기에서 이기도록 응원을 한다.', 'Yo animo a mi equipo para que gane el partido.', 'para que 뒤에는 항상 접속법 gane을 씁니다.'],
+      ['El profesor explica el libro de gramática con el objeto de que los alumnos __________ mejor la gramática. (entender)', 'entiendan', 'El profesor explica el libro de gramática con el objeto de que los alumnos entienden mejor la gramática.', 'entienden → entiendan', 'El profesor explica el libro de gramática con el objeto de que los alumnos entiendan mejor la gramática.', 'O', '교수님은 학생들이 문법을 더 잘 이해하도록 문법책을 설명한다.', 'El profesor explica el libro de gramática con el objeto de que los alumnos entiendan mejor la gramática.', '목적 접속구 con el objeto de que 뒤에는 접속법 entiendan을 씁니다.'],
+      ['Te voy a comprar una mesa a fin de que __________ más cómodamente. (estudiar - tú)', 'estudies', 'Te voy a comprar una mesa a fin de que estudias más cómodamente.', 'estudias → estudies', 'Te voy a comprar una mesa a fin de que estudies más cómodamente.', 'O', '나는 네가 공부를 더 편하게 할 목적으로 책상을 살 예정이다.', 'Te voy a comprar una mesa a fin de que estudies más cómodamente.', '목적 접속구 a fin de que 뒤에는 접속법 estudies를 씁니다.'],
+      ['Le dejo mis apuntes a Luis con tal de que me los __________ mañana. (devolver)', 'devuelva', 'Le dejo mis apuntes a Luis con tal de que me los devuelve mañana.', 'devuelve → devuelva', 'Le dejo mis apuntes a Luis con tal de que me los devuelva mañana.', 'O', '나는 내일 나에게 되돌려 주는 조건으로 루이스에게 나의 노트 필기를 빌려준다.', 'Le dejo mis apuntes a Luis con tal de que me los devuelva mañana.', '조건 접속구 con tal de que 뒤에는 접속법 devuelva를 씁니다.'],
+      ['No voy al cine esta tarde a menos que tú __________. (querer)', 'quieras', 'No voy al cine esta tarde a menos que tú quieres.', 'quieres → quieras', 'No voy al cine esta tarde a menos que tú quieras.', 'O', '네가 원하지 않으면 나는 오늘 오후에 영화관에 가지 않겠다.', 'No voy al cine esta tarde a menos que tú quieras.', '조건 접속구 a menos que 뒤에는 접속법 quieras를 씁니다.'],
+      ['No te vayas sin que yo te __________. (avisar)', 'avise', 'No te vayas sin que yo te aviso.', 'aviso → avise', 'No te vayas sin que yo te avise.', 'O', '내가 너에게 알리지 않으면, 가지 마라.', 'No te vayas sin que yo te avise.', 'sin que 뒤에는 항상 접속법 avise를 씁니다.'],
+      ['Con solo que __________ dos puntos más, vas a aprobar. (tener - tú)', 'tengas', 'Con solo que tienes dos puntos más, vas a aprobar.', 'tienes → tengas', 'Con solo que tengas dos puntos más, vas a aprobar.', 'O', '네가 단지 2점만 더 얻었다면, 합격할 것이다.', 'Con solo que tengas dos puntos más, vas a aprobar.', '조건 접속구 con solo que 뒤에는 접속법 tengas를 씁니다.'],
+      ['Por muy difícil que __________, es mejor aprender español. (ser)', 'sea', 'Por muy difícil que es, es mejor aprender español.', 'es → sea', 'Por muy difícil que sea, es mejor aprender español.', 'O', '아무리 어렵더라도, 스페인어를 배우는 것이 좋다.', 'Por muy difícil que sea, es mejor aprender español.', '양보 구문 por muy + 형용사 + que 뒤에는 접속법 sea를 씁니다.'],
+      ['__________ lo que __________, tenemos que creer en ella. (decir)', 'Diga / diga', 'Dice lo que dice, tenemos que creer en ella.', 'Dice / dice → Diga / diga', 'Diga lo que diga, tenemos que creer en ella.', 'O', '무슨 이야기를 하든지 간에 우리는 그녀를 믿어야 한다.', 'Diga lo que diga, tenemos que creer en ella.', '접속법 동일 동사 반복 양보 구문 Diga lo que diga를 씁니다.'],
+      ['Cuando ellos __________ al hospital, tienen que lavarse las manos. (llegar - futuro)', 'lleguen', 'Cuando ellos llegan al hospital (futuro), tienen que lavarse las manos.', 'llegan → lleguen', 'Cuando ellos lleguen al hospital, tienen que lavarse las manos.', 'O', '그들은 병원에 도착할 때, 손을 씻어야 한다.', 'Cuando ellos lleguen al hospital, tienen que lavarse las manos.', '미래 시점을 가리키는 cuando절에는 접속법 lleguen(g→gu)을 씁니다.'],
+      ['Siempre que nos __________, vamos a saludarnos. (ver - futuro)', 'veamos', 'Siempre que nos vemos (futuro), vamos a saludarnos.', 'vemos → veamos', 'Siempre que nos veamos, vamos a saludarnos.', 'O', '언제나 우리가 서로 만나면, 인사를 합시다.', 'Siempre que nos veamos, vamos a saludarnos.', '미래 조건·시간의 siempre que 뒤에는 접속법 veamos를 씁니다.'],
+      ['Aunque __________ (hipótesis/futuro), ellos van a jugar al fútbol. (llover)', 'llueva', 'Aunque llueve (hipótesis/futuro), ellos van a jugar al fútbol.', 'llueve → llueva', 'Aunque llueva, ellos van a jugar al fútbol.', 'O', '비록 비가 온다 해도, 그들은 축구를 할 것이다.', 'Aunque llueva, ellos van a jugar al fútbol.', '가정·양보의 aunque 뒤에는 접속법 llueva를 씁니다.'],
+      ['Yo puedo cambiar mi objetivo como usted me __________. (decir - futuro)', 'diga', 'Yo puedo cambiar mi objetivo como usted me dice (futuro).', 'dice → diga', 'Yo puedo cambiar mi objetivo como usted me diga.', 'O', '나는 당신이 말하는 대로 나의 목표를 바꿀 수 있다.', 'Yo puedo cambiar mi objetivo como usted me diga.', '미래·미정의 양태 como 뒤에는 접속법 diga를 씁니다.'],
+      ['Quizá __________ Juan mañana. (venir - subjuntivo)', 'venga', 'Quizá viene Juan mañana. (접속법 기준)', 'viene → venga', 'Quizá venga Juan mañana.', 'O', '아마 후안은 내일 올지도 모른다.', 'Quizá venga Juan mañana.', '불확실 추측 부사 quizá 뒤에서 접속법 venga를 쓸 수 있습니다.'],
+      ['Tal vez __________ razón. (tener - tú - subjuntivo)', 'tengas', 'Tal vez tienes razón. (접속법 기준)', 'tienes → tengas', 'Tal vez tengas razón.', 'O', '아마 너의 말이 옳을 수도 있을 거다.', 'Tal vez tengas razón.', 'tal vez 뒤에서 접속법 tengas를 사용할 수 있습니다.'],
+      ['¡Ojalá (que) __________ nieve en la montaña para esquiar! (haber)', 'haya', '¡Ojalá (que) hay nieve en la montaña para esquiar!', 'hay → haya', '¡Ojalá (que) haya nieve en la montaña para esquiar!', 'O', '스키를 타기 위해 산에 눈이 있었으면 좋겠는데!', '¡Ojalá (que) haya nieve en la montaña para esquiar!', 'ojalá (que) 뒤에는 접속법 haya를 씁니다.'],
+      ['¡Ojalá que yo __________ en la luna! (estar)', 'estuviera', '¡Ojalá que yo estoy en la luna!', 'estoy → estuviera', '¡Ojalá que yo estuviera en la luna!', 'O', '내가 달에 있었다면 얼마나 좋을까!', '¡Ojalá que yo estuviera en la luna!', '비현실적 소망 ojalá que 뒤에는 접속법 과거 estuviera를 씁니다.'],
+      ['[연습문제 1-1] Espero que tú __________ a la biblioteca para estudiar. (ir)', 'vayas', '[연습문제 1-1] Espero que tú vas a la biblioteca para estudiar.', 'vas → vayas', '[연습문제 1-1] Espero que tú vayas a la biblioteca para estudiar.', 'O', '[연습문제 1-1] 나는 네가 공부하기 위해 도서관에 가기를 바란다.', 'Espero que tú vayas a la biblioteca para estudiar.', 'espero que 뒤에는 접속법 vayas를 씁니다.'],
+      ['[연습문제 1-2] Usted le aconseja a Pedro que __________ un poco más temprano. (levantarse)', 'se levante', '[연습문제 1-2] Usted le aconseja a Pedro que se levanta un poco más temprano.', 'se levanta → se levante', '[연습문제 1-2] Usted le aconseja a Pedro que se levante un poco más temprano.', 'O', '[연습문제 1-2] 당신은 페드로에게 조금 더 일찍 일어나라고 충고한다.', 'Usted le aconseja a Pedro que se levante un poco más temprano.', 'aconsejar que 뒤에는 접속법 se levante를 씁니다.'],
+      ['[연습문제 1-3] Mi hijo me dijo que __________ el examen de conducir ayer. (aprobar)', 'aprobó', '[연습문제 1-3] Mi hijo me dijo que apruebe el examen de conducir ayer.', 'apruebe → aprobó', '[연습문제 1-3] Mi hijo me dijo que aprobó el examen de conducir ayer.', 'O', '[연습문제 1-3] 내 아들은 어제 운전면허 시험에 합격했다고 나에게 말했다.', 'Mi hijo me dijo que aprobó el examen de conducir ayer.', '어제 합격한 사실 전달이므로 직설법 단순과거 aprobó를 씁니다.'],
+      ['[연습문제 1-4] Carmen se alegró mucho de que su novio __________ a verla con un regalo sorpresa. (venir)', 'viniera', '[연습문제 1-4] Carmen se alegró mucho de que su novio viene a verla con un regalo sorpresa.', 'viene → viniera', '[연습문제 1-4] Carmen se alegró mucho de que su novio viniera a verla con un regalo sorpresa.', 'O', '[연습문제 1-4] 카르멘은 그녀의 남자친구가 깜짝 선물을 가지고 그녀를 보러 와서 매우 기뻐한다.', 'Carmen se alegró mucho de que su novio viniera a verla con un regalo sorpresa.', '과거 감정 표현 alegró 뒤이므로 접속법 과거 viniera(또는 현재완료 haya venido)를 씁니다.'],
+      ['[연습문제 1-5] – ¿Por qué no le pides a Juan que te __________? (ayudar)', 'ayude', '[연습문제 1-5] – ¿Por qué no le pides a Juan que te ayuda?', 'ayuda → ayude', '[연습문제 1-5] – ¿Por qué no le pides a Juan que te ayude?', 'O', '[연습문제 1-5] – 왜 후안에게 너를 도와달라고 부탁하지 않니?', '– ¿Por qué no le pides a Juan que te ayude?', 'pedir que 뒤에는 접속법 ayude를 씁니다.'],
+      ['[연습문제 1-6] Yo he comprado este libro como tú me __________ ayer. (decir)', 'dijiste', '[연습문제 1-6] Yo he comprado este libro como tú me digas ayer.', 'digas → dijiste', '[연습문제 1-6] Yo he comprado este libro como tú me dijiste ayer.', 'O', '[연습문제 1-6] 나는 어제 네가 나에게 말한 대로 이 책을 샀다.', 'Yo he comprado este libro como tú me dijiste ayer.', 'ayer에 이미 말한 사실이므로 직설법 단순과거 dijiste를 씁니다.'],
+      ['[연습문제 1-7] Podemos volver el día que hemos decidido, a no ser que __________ algún retraso en el vuelo. (haber)', 'haya', '[연습문제 1-7] Podemos volver el día que hemos decidido, a no ser que hay algún retraso en el vuelo.', 'hay → haya', '[연습문제 1-7] Podemos volver el día que hemos decidido, a no ser que haya algún retraso en el vuelo.', 'O', '[연습문제 1-7] 비행기에 어떤 지연이 있지 않는 한, 우리가 결정한 날에 돌아갈 수 있다.', 'Podemos volver el día que hemos decidido, a no ser que haya algún retraso en el vuelo.', 'a no ser que 뒤에는 항상 접속법 haya를 씁니다.'],
+      ['[연습문제 1-8] Es probable que __________ mañana. (llover)', 'llueva', '[연습문제 1-8] Es probable que llueve mañana.', 'llueve → llueva', '[연습문제 1-8] Es probable que llueva mañana.', 'O', '[연습문제 1-8] 내일 비가 올 가능성이 있다.', 'Es probable que llueva mañana.', 'es probable que 뒤에는 접속법 llueva를 씁니다.'],
+      ['[연습문제 1-9] Ellos quieren tener un piso que __________ cerca de la playa. (estar)', 'esté', '[연습문제 1-9] Ellos quieren tener un piso que está cerca de la playa.', 'está → esté', '[연습문제 1-9] Ellos quieren tener un piso que esté cerca de la playa.', 'O', '[연습문제 1-9] 그들은 해변 근처에 있는 아파트를 갖기를 원한다.', 'Ellos quieren tener un piso que esté cerca de la playa.', '원하는 조건의 불특정 아파트이므로 접속법 esté를 씁니다.'],
+      ['[연습문제 1-10] – ¿Conocías a alguien que __________ tres hijos? (tener)', 'tuviera', '[연습문제 1-10] – ¿Conocías a alguien que tiene tres hijos?', 'tiene → tuviera', '[연습문제 1-10] – ¿Conocías a alguien que tuviera tres hijos?', 'O', '[연습문제 1-10] – 그 당시에 세 자녀를 둔 누군가를 알고 있었니?', '– ¿Conocías a alguien que tuviera tres hijos?', '과거 질문 conocías와 호응하는 불특정 누군가이므로 접속법 tuviera를 씁니다.'],
+      ['[연습문제 1-11] Te vamos a regalar un diccionario para que __________ otro idioma para el futuro. (aprender - tú)', 'aprendas', '[연습문제 1-11] Te vamos a regalar un diccionario para que aprendes otro idioma para el futuro.', 'aprendes → aprendas', '[연습문제 1-11] Te vamos a regalar un diccionario para que aprendas otro idioma para el futuro.', 'O', '[연습문제 1-11] 우리는 미래를 위해 네가 다른 언어를 배우도록 사전을 선물할 것이다.', 'Te vamos a regalar un diccionario para que aprendas otro idioma para el futuro.', 'para que 뒤에는 접속법 aprendas를 씁니다.'],
+      ['[연습문제 1-12] A lo mejor ella __________ esta noche con su familia. (salir)', 'saldrá', '[연습문제 1-12] A lo mejor ella salga esta noche con su familia.', 'salga → saldrá (또는 sale)', '[연습문제 1-12] A lo mejor ella saldrá esta noche con su familia.', 'O', '[연습문제 1-12] 아마 그녀는 오늘 밤 그녀의 가족과 함께 나갈 것이다.', 'A lo mejor ella saldrá (sale) esta noche con su familia.', 'a lo mejor 뒤에는 항상 직설법만 사용합니다.'],
+      ['[연습문제 1-13] Es cierto que el profesor __________ lo ocurrido ayer. (saber)', 'sabe', '[연습문제 1-13] Es cierto que el profesor sepa lo ocurrido ayer.', 'sepa → sabe', '[연습문제 1-13] Es cierto que el profesor sabe lo ocurrido ayer.', 'O', '[연습문제 1-13] 교수가 어제 일어난 일을 알고 있는 것은 확실하다.', 'Es cierto que el profesor sabe lo ocurrido ayer.', '확실한 사실을 나타내는 es cierto que 뒤에는 직설법 sabe를 씁니다.'],
+      ['[연습문제 1-14] Dudamos que Juan __________ un actor conocido. (ser)', 'sea', '[연습문제 1-14] Dudamos que Juan es un actor conocido.', 'es → sea', '[연습문제 1-14] Dudamos que Juan sea un actor conocido.', 'O', '[연습문제 1-14] 우리는 후안이 유명한 배우라고 의심한다.', 'Dudamos que Juan sea un actor conocido.', 'dudar que 뒤에는 접속법 sea를 씁니다.'],
+      ['[연습문제 1-15] Mi tío nos recomienda que __________ los libros clásicos. (leer - nosotros)', 'leamos', '[연습문제 1-15] Mi tío nos recomienda que leemos los libros clásicos.', 'leemos → leamos', '[연습문제 1-15] Mi tío nos recomienda que leamos los libros clásicos.', 'O', '[연습문제 1-15] 나의 삼촌은 우리에게 고전 책들을 읽으라고 추천한다.', 'Mi tío nos recomienda que leamos los libros clásicos.', 'recomendar que 뒤에는 접속법 leamos를 씁니다.'],
+      ['[연습문제 1-16] Usted prohíbe a los chicos que __________ esa asignatura. (escoger)', 'escojan', '[연습문제 1-16] Usted prohíbe a los chicos que escogen esa asignatura.', 'escogen → escojan', '[연습문제 1-16] Usted prohíbe a los chicos que escojan esa asignatura.', 'O', '[연습문제 1-16] 당신은 아이들에게 그 과목을 선택하는 것을 금지한다.', 'Usted prohíbe a los chicos que escojan esa asignatura.', 'escoger의 접속법 현재는 철자변화(g→j)로 escojan이 됩니다.'],
+      ['[연습문제 1-17] – ¿Crees que Carmen me __________ de verdad? (querer)', 'quiera', '[연습문제 1-17] – ¿Crees que Carmen me quiere de verdad? (불확실 의문 기준)', 'quiere → quiera', '[연습문제 1-17] – ¿Crees que Carmen me quiera de verdad?', 'O', '[연습문제 1-17] – 너는 카르멘이 진심으로 나를 사랑한다고 믿니?', '– ¿Crees que Carmen me quiera de verdad?', '의심·불확실 의문문 ¿Crees que ~? 뒤에는 접속법 quiera를 씁니다.'],
+      ['[연습문제 1-18] Te dejo que te vayas a España, a condición de que __________ dentro de cuatro meses. (volver - tú)', 'vuelvas', '[연습문제 1-18] Te dejo que te vayas a España, a condición de que vuelves dentro de cuatro meses.', 'vuelves → vuelvas', '[연습문제 1-18] Te dejo que te vayas a España, a condición de que vuelvas dentro de cuatro meses.', 'O', '[연습문제 1-18] 네가 4개월 안에 돌아온다는 조건으로, 내가 네가 스페인에 가는 것을 허락한다.', 'Te dejo que te vayas a España, a condición de que vuelvas dentro de cuatro meses.', 'a condición de que 뒤에는 접속법 vuelvas를 씁니다.'],
+      ['[연습문제 1-19] Luis ha esperado a su amigo hasta que __________ la reunión de la compañía. (terminar)', 'terminó', '[연습문제 1-19] Luis ha esperado a su amigo hasta que termine la reunión de la compañía. (완료 사실 기준)', 'termine → terminó', '[연습문제 1-19] Luis ha esperado a su amigo hasta que terminó la reunión de la compañía.', 'O', '[연습문제 1-19] 루이스는 회사의 회의가 끝날 때까지 그의 친구를 기다렸다.', 'Luis ha esperado a su amigo hasta que terminó la reunión de la compañía.', '이미 회의가 끝나서 기다림이 완료된 사실이므로 직설법 단순과거 terminó를 씁니다.'],
+      ['[연습문제 1-20] Por muy fácil que te __________ el examen, deberías esforzarte más. (parecer)', 'parezca', '[연습문제 1-20] Por muy fácil que te parece el examen, deberías esforzarte más.', 'parece → parezca', '[연습문제 1-20] Por muy fácil que te parezca el examen, deberías esforzarte más.', 'O', '[연습문제 1-20] 시험이 너에게 아무리 쉽게 보이더라도, 너는 더 노력해야 한다.', 'Por muy fácil que te parezca el examen, deberías esforzarte más.', 'por muy + 형용사 + que 뒤에는 접속법 parezca를 씁니다.']
+    ];
+
+    // =========================================================================
+    // LECCIÓN 16 (78 items × 4 rounds = 312 items)
+    // =========================================================================
+    const L16_TUPLES = [
+      ['Los hijos que habían ido al servicio militar __________ la semana que viene. (venir)', 'vendrán', 'Los hijos que habían ido al servicio militar venirán la semana que viene.', 'venirán → vendrán', 'Los hijos que habían ido al servicio militar vendrán la semana que viene.', 'O', '군대에 간 아들들이 다음 주에 돌아올 것이다.', 'Los hijos que habían ido al servicio militar vendrán la semana que viene.', 'venir의 직설법 미래 불규칙 어간은 vendr-입니다.'],
+      ['La secretaria os __________ la notificación de las notas. (enviar)', 'enviará', 'La secretaria os enviaráis la notificación de las notas.', 'enviaráis → enviará', 'La secretaria os enviará la notificación de las notas.', 'O', '비서가 너희들에게 점수 통지표를 보낼 것이다.', 'La secretaria os enviará la notificación de las notas.', '단수 주어 la secretaria에 맞춰 3인칭 단수 enviará를 씁니다.'],
+      ['Creo que ellos __________ a EE.UU. (ir)', 'irán', 'Creo que ellos irán a EE.UU. (미래 시제 확인)', 'irán (옳음)', 'Creo que ellos irán a EE.UU.', 'O', '나는 그들이 미국에 갈 것이라고 생각한다.', 'Creo que ellos irán a EE.UU.', '미래 전망을 나타내는 직설법 미래 irán입니다.'],
+      ['– ¿Qué hora es ahora? – __________ las diez de la noche, porque acaba de terminar el partido de fútbol. (ser)', 'Serán', '– ¿Qué hora es ahora? – Serán las diez de la noche, porque acaba de terminar el partido de fútbol. (현재 추측)', 'Serán (옳음)', '– ¿Qué hora es ahora? – Serán las diez de la noche, porque acaba de terminar el partido de fútbol.', 'O', '– 지금 몇 시야? – 밤 열 시일 거야. 왜냐하면 방금 축구 경기가 끝났잖아.', '– ¿Qué hora es ahora? – Serán las diez de la noche, porque acaba de terminar el partido de fútbol.', '현재 시각 추측은 직설법 미래 Serán으로 나타냅니다.'],
+      ['¿Quién __________ la que me quiera a mí? (ser)', 'será', '¿Quién será la que me quiera a mí? (미래 추측·의문)', 'será (옳음)', '¿Quién será la que me quiera a mí?', 'O', '나를 사랑할 사람은 누구일까?', '¿Quién será la que me quiera a mí?', '불확실한 의문·추측을 미래형 será로 나타냅니다.'],
+      ['Aún no ha llegado Daniel. Supongo que __________ en camino. (estar)', 'estará', 'Aún no ha llegado Daniel. Supongo que estará en camino. (현재 추측)', 'estará (옳음)', 'Aún no ha llegado Daniel. Supongo que estará en camino.', 'O', '다니엘이 아직 도착 못 했네. 나는 그가 지금 오는 중일 거라 짐작해.', 'Aún no ha llegado Daniel. Supongo que estará en camino.', '현재 상태 추측을 직설법 미래 estará로 표현합니다.'],
+      ['– No __________ esto a nadie, por favor. (decir - 미래 금지/부정명령)', 'dirás', '– No di esto a nadie, por favor.', 'No di → No dirás (또는 No digas)', '– No dirás esto a nadie, por favor.', 'O', '– 제발 아무에게도 이것을 말하지 말아야 해.', '– No dirás esto a nadie, por favor.', '미래형으로 완곡한 금지·당부를 나타내는 No dirás 용법입니다.'],
+      ['– __________ buena estudiante, así que __________ lo que te digo. (ser / estudiar - 미래)', 'Serás / estudiarás', '– Serás buena estudiante, así que estudiarás lo que te digo. (미래 당부)', 'Serás / estudiarás (옳음)', '– Serás buena estudiante, así que estudiarás lo que te digo.', 'O', '좋은 학생이 되어라. 그러면 내가 너에게 말한 것을 공부해라.', '– Serás buena estudiante, así que estudiarás lo que te digo.', '미래 시제를 통한 권유·당부 용법입니다.'],
+      ['Para el viernes, ya __________ el libro. (haber - nosotros + leer)', 'habremos leído', 'Para el viernes, ya habremos leído el libro. (미래완료)', 'habremos leído (옳음)', 'Para el viernes, ya habremos leído el libro.', 'O', '금요일까지 우리는 이미 책 읽기를 끝낼 것이다.', 'Para el viernes, ya habremos leído el libro.', '미래 시점(para el viernes) 이전 완료는 미래완료 habremos leído를 씁니다.'],
+      ['Cuando usted acabe el trabajo, la película __________ ya. (haber - ella + terminar)', 'habrá terminado', 'Cuando usted acabe el trabajo, la película habrá terminado ya. (미래완료)', 'habrá terminado (옳음)', 'Cuando usted acabe el trabajo, la película habrá terminado ya.', 'O', '당신이 작업을 마칠 때는, 영화가 이미 끝났을 겁니다.', 'Cuando usted acabe el trabajo, la película habrá terminado ya.', '미래의 다른 동작 이전 완료는 미래완료 habrá terminado를 씁니다.'],
+      ['Estoy seguro de que __________ esta canción, porque era muy famosa. (haber - tú + oír)', 'habrás oído', 'Estoy seguro de que habrás oído esta canción, porque era muy famosa. (과거 완료 추측)', 'habrás oído (옳음)', 'Estoy seguro de que habrás oído esta canción, porque era muy famosa.', 'O', '아주 유명했기 때문에, 나는 네가 이 노래를 들어 봤을 것이라고 확신한다.', 'Estoy seguro de que habrás oído esta canción, porque era muy famosa.', '과거에 이미 겪었을 일의 추측은 미래완료 habrás oído를 씁니다.'],
+      ['– ¿Se fue a la escuela nuestra hija? – Si se fue hace veinte minutos. Entonces ya __________ a su clase. (haber - ella + llegar)', 'habrá llegado', '– ¿Se fue a la escuela nuestra hija? – Si se fue hace veinte minutos. Entonces ya habrá llegado a su clase.', 'habrá llegado (옳음)', '– ¿Se fue a la escuela nuestra hija? – Si se fue hace veinte minutos. Entonces ya habrá llegado a su clase.', 'O', '– 우리 딸이 학교에 갔니? – 20분 전에 갔어요. 이미 교실에 도착했을 겁니다.', '– ¿Se fue a la escuela nuestra hija? – Si se fue hace veinte minutos. Entonces ya habrá llegado a su clase.', '과거 동작의 완료 추측은 미래완료 habrá llegado를 씁니다.'],
+      ['Marta me dice que me __________ el libro al día siguiente. (devolver - 주절 현재)', 'devolverá', 'Marta me dice que me devolvería el libro al día siguiente.', 'devolvería → devolverá', 'Marta me dice que me devolverá el libro al día siguiente.', 'O', '마르타는 나에게 다음날 책을 돌려줄 것이라고 말한다.', 'Marta me dice que me devolverá el libro al día siguiente.', '주절이 현재(dice)이면 종속절은 직설법 미래 devolverá를 씁니다.'],
+      ['Marta me dijo que me __________ el libro al día siguiente. (devolver - 주절 과거)', 'devolvería', 'Marta me dijo que me devolverá el libro al día siguiente.', 'devolverá → devolvería', 'Marta me dijo que me devolvería el libro al día siguiente.', 'O', '마르타는 나에게 다음날 책을 돌려주겠다고 말했다.', 'Marta me dijo que me devolvería el libro al día siguiente.', '주절이 과거(dijo)일 때 과거 속 미래는 가능형 devolvería를 씁니다.'],
+      ['Seguro que Luis te prometió que __________ alquiler. (pagar)', 'pagaría', 'Seguro que Luis te prometió que pagaría alquiler. (과거 속 미래)', 'pagaría (옳음)', 'Seguro que Luis te prometió que pagaría alquiler.', 'O', '루이스가 너에게 월세를 내겠다고 약속한 것이 확실하니?', 'Seguro que Luis te prometió que pagaría alquiler.', '과거 약속 시점 이후의 미래 행위는 가능형 pagaría를 씁니다.'],
+      ['Usted pensaba que Juan no __________ nada para resolver el problema. (hacer)', 'haría', 'Usted pensaba que Juan no haría nada para resolver el problema. (과거 속 미래)', 'haría (옳음)', 'Usted pensaba que Juan no haría nada para resolver el problema.', 'O', '당신은 후안이 문제를 해결하기 위해 아무것도 하지 않을 것이라고 생각했었다.', 'Usted pensaba que Juan no haría nada para resolver el problema.', 'hacer의 가능형 불규칙 어간은 har-이므로 haría가 됩니다.'],
+      ['__________ las once de la noche cuando llegó mi amigo. (ser - 과거 추측)', 'Serían', 'Serían las once de la noche cuando llegó mi amigo. (과거 추측)', 'Serían (옳음)', 'Serían las once de la noche cuando llegó mi amigo.', 'O', '친구가 도착했을 때는 11시였을 것이다.', 'Serían las once de la noche cuando llegó mi amigo.', '과거 시각 추측은 가능형 Serían으로 나타냅니다.'],
+      ['Esa chica __________ veintiún años cuando se fue a España. (tener - 과거 추측)', 'tendría', 'Esa chica tendría veintiún años cuando se fue a España. (과거 추측)', 'tendría (옳음)', 'Esa chica tendría veintiún años cuando se fue a España.', 'O', '그 여자아이가 스페인에 갔을 때는 21살이었을 것이다.', 'Esa chica tendría veintiún años cuando se fue a España.', '과거 연령 추측은 가능형 tendría를 씁니다.'],
+      ['Sus hijos están seguros de que sus padres __________ cualquier cosa por ellos. (hacer)', 'harían', 'Sus hijos están seguros de que sus padres harían cualquier cosa por ellos. (가정/가능)', 'harían (옳음)', 'Sus hijos están seguros de que sus padres harían cualquier cosa por ellos.', 'O', '자식들은 자기들을 위해서 부모들이 어떤 일이라도 할 것이라고 확신한다.', 'Sus hijos están seguros de que sus padres harían cualquier cosa por ellos.', '상황에 따른 가능성을 가능형 harían으로 표현합니다.'],
+      ['– ¡Ah! __________ cosas que hacer. (tener - 추측)', 'Tendría', '– ¡Ah! Tendría cosas que hacer. (과거/현재 추측)', 'Tendría (옳음)', '– ¡Ah! Tendría cosas que hacer.', 'O', '– 아 그래! 할 일들이 있었겠지.', '– ¡Ah! Tendría cosas que hacer.', '추측·짐작을 가능형 Tendría로 나타냅니다.'],
+      ['Me gustaría tener una novia que __________ español. (hablar)', 'hablara', 'Me gustaría tener una novia que hable español. (가능형 주절 호응)', 'hable → hablara', 'Me gustaría tener una novia que hablara español.', 'O', '스페인어를 하는 애인이 있었으면 좋겠다.', 'Me gustaría tener una novia que hablara español.', '가능형 me gustaría 뒤의 가정절에는 접속법 과거 hablara가 자연스럽습니다.'],
+      ['Quiero un café caliente. / Quería un café caliente. / __________ un café caliente. / Quisiera un café caliente. (querer - 가능형)', 'Querría', 'Querría un café caliente. (완곡 표현)', 'Querría (옳음)', 'Querría un café caliente.', 'O', '따뜻한 커피를 원합니다. (완곡·정중 표현)', 'Querría un café caliente.', '정중한 요청·희망은 querer의 가능형 Querría를 씁니다.'],
+      ['Me gustaría que me __________ una razón conveniente. (dar)', 'diera', 'Me gustaría que me diera una razón conveniente. (완곡 요청)', 'diera (옳음)', 'Me gustaría que me diera una razón conveniente.', 'O', '나에게 적절한 이유를 주기를 원합니다.', 'Me gustaría que me diera una razón conveniente.', 'me gustaría que 뒤에는 접속법 과거 diera를 씁니다.'],
+      ['Si yo tuviera mucho dinero, __________ por todo el mundo. (viajar)', 'viajaría', 'Si yo tuviera mucho dinero, viajaría por todo el mundo. (가정문 귀결절)', 'viajaría (옳음)', 'Si yo tuviera mucho dinero, viajaría por todo el mundo.', 'O', '돈이 있다면, 세계를 여행할 텐데.', 'Si yo tuviera mucho dinero, viajaría por todo el mundo.', '현재 사실 반대 가정문의 귀결절에는 가능형 viajaría를 씁니다.'],
+      ['El profesor Kim nos dijo que los alumnos __________ ya a México. (haber - ellos + llegar)', 'habrían llegado', 'El profesor Kim nos dijo que los alumnos habrían llegado ya a México. (과거 완료 추측)', 'habrían llegado (옳음)', 'El profesor Kim nos dijo que los alumnos habrían llegado ya a México.', 'O', '김 교수님은 학생들이 이미 멕시코에 도착했을 것이라고 말했다.', 'El profesor Kim nos dijo que los alumnos habrían llegado ya a México.', '과거 시점(dijo) 기준 이미 완료되었을 추측은 가능완료 habrían llegado를 씁니다.'],
+      ['Creí que ella me __________ de verdad. (haber - ella + amar)', 'habría amado', 'Creí que ella me habría amado de verdad. (과거 완료 추측)', 'habría amado (옳음)', 'Creí que ella me habría amado de verdad.', 'O', '나는 그녀가 나를 진정으로 사랑했을 것이라고 믿었다.', 'Creí que ella me habría amado de verdad.', '과거 기준 완료 추측은 가능완료 habría amado를 씁니다.'],
+      ['Es que ya __________ mil euros. (haber - nosotros + gastar)', 'habríamos gastado', 'Es que ya habríamos gastado mil euros. (추측)', 'habríamos gastado (옳음)', 'Es que ya habríamos gastado mil euros.', 'O', '우리는 이미 1,000유로나 썼을 것이다.', 'Es que ya habríamos gastado mil euros.', '완료 추측을 가능완료 habríamos gastado로 표현합니다.'],
+      ['Juan __________ español en la universidad. (deber + haber + estudiar)', 'debería haber estudiado', 'Juan debería haber estudiado español en la universidad. (과거 의무 미이행)', 'debería haber estudiado (옳음)', 'Juan debería haber estudiado español en la universidad.', 'O', '후안은 대학에서 스페인어를 공부했었어야만 한다.', 'Juan debería haber estudiado español en la universidad.', '과거에 했어야 할 일에 대한 후회·아쉬움은 debería haber + p.p.로 씁니다.'],
+      ['Usted __________ venido más temprano, pero no lo hizo. (poder + haber)', 'podría haber', 'Usted podría haber venido más temprano, pero no lo hizo. (과거 가능성)', 'podría haber (옳음)', 'Usted podría haber venido más temprano, pero no lo hizo.', 'O', '당신은 더 빨리 올 수 있었지만, 그렇게 하지 않았다.', 'Usted podría haber venido más temprano, pero no lo hizo.', '과거에 할 수 있었음을 나타낼 때 podría haber + p.p.를 씁니다.'],
+      ['긍정 명령 tú: hablar / lavarse → __________ / __________', 'habla / lávate', 'Tú habla y lávate. (주어 생략 명령형 기준)', 'Tú habla y lávate → Habla y lávate', 'Habla / Lávate.', 'O', '(너) 말해. / (너) 씻어.', 'Habla / Lávate.', 'tú 긍정 명령은 직설법 현재 3인칭 단수형이며 재귀대명사 te를 뒤에 붙입니다.'],
+      ['긍정 명령 usted: hablar / lavarse → __________ / __________', 'hable / lávese', 'Usted hable y lávese. (주어 후치/생략 명령형 기준)', 'Usted hable y lávese → Hable y lávese', 'Hable / Lávese.', 'O', '말씀하세요. / 씻으세요.', 'Hable / Lávese.', 'usted 긍정 명령은 접속법 현재 3인칭 단수형을 씁니다.'],
+      ['긍정 명령 nosotros: hablar / lavarse → __________ / __________', 'hablemos / lavémonos', 'Nosotros hablemos y lavémonos.', 'Nosotros hablemos y lavémonos → Hablemos y lavémonos', 'Hablemos / Lavémonos.', 'O', '말합시다(청유). / 씻읍시다(청유).', 'Hablemos / Lavémonos.', 'nosotros 긍정 명령에 nos가 붙으면 어말 -s가 탈락해 lavémonos가 됩니다.'],
+      ['긍정 명령 vosotros: hablar / lavarse → __________ / __________', 'hablad / lavaos', 'Vosotros hablad y lavados.', 'lavados → lavaos', 'Hablad / Lavaos.', 'O', '(너희들) 말해라. / (너희들) 씻어라.', 'Hablad / Lavaos.', 'vosotros 긍정 명령에 os가 붙으면 어말 -d가 탈락해 lavaos가 됩니다.'],
+      ['긍정 명령 ustedes: hablar / lavarse → __________ / __________', 'hablen / lávense', 'Ustedes hablen y lávense.', 'Ustedes hablen y lávense → Hablen y lávense', 'Hablen / Lávense.', 'O', '말씀하세요. / 씻으세요.', 'Hablen / Lávense.', 'ustedes 긍정 명령은 접속법 현재 3인칭 복수형을 씁니다.'],
+      ['tú 긍정 명령 불규칙: decir, hacer, ir(se), ser, poner, salir, venir, tener → __________', 'di, haz, ve, vete, sé, pon, sal, ven, ten', 'tú 긍정 명령 불규칙: dice, hace, va, es, pone, sale, viene, tiene', 'dice, hace... → di, haz, ve, vete, sé, pon, sal, ven, ten', 'Di / Haz / Ve / Vete / Sé / Pon / Sal / Ven / Ten.', 'O', 'tú 긍정 명령 불규칙 8종(decir, hacer, ir(se), ser, poner, salir, venir, tener)', 'di, haz, ve, vete, sé, pon, sal, ven, ten', 'tú 긍정 명령 불규칙 단음절 8개 동사를 정확히 암기합니다.'],
+      ['부정 명령: No __________ (tú - estudiar) / No te __________ / No se __________ / No os __________ / No se __________ (levantarse)', 'estudies / levantes / levante / levantéis / levanten', 'No estudia / No te levantas / No se levanta / No os levantáis / No se levantan', 'estudia... → estudies / levantes / levante / levantéis / levanten', 'No estudies / No te levantes / No se levante / No os levantéis / No se levanten.', 'O', '공부하지 마. / 일어나지 마. / 일어나지 마세요. / (너희들) 일어나지 마. / (당신들) 일어나지 마세요.', 'No estudies / No te levantes / No se levante / No os levantéis / No se levanten.', '모든 부정 명령은 접속법 현재형을 사용하며 대명사는 동사 앞에 둡니다.'],
+      ['Usted le da un regalo a su mujer. → Déle un regalo a su mujer. → __________', 'Déselo', 'Usted le da un regalo a su mujer. → Délelo.', 'Délelo → Déselo', 'Déselo.', 'O', '당신은 당신의 아내에게 선물을 준다. → 그녀에게 그것을 주세요.', 'Déselo.', 'le + lo가 결합하면 le가 se로 바뀌어 Déselo가 됩니다.'],
+      ['Tú le pones el abrigo a tu hermano. → Ponle el abrigo. → __________', 'Pónselo', 'Tú le pones el abrigo a tu hermano. → Pónlelo.', 'Pónlelo → Pónselo', 'Pónselo.', 'O', '너는 동생에게 외투를 입힌다. → 그에게 그것을 입혀라.', 'Pónselo.', 'pon + le + lo → Pónselo로 바뀌며 강세 부호가 붙습니다.'],
+      ['Tú te pones el abrigo. → Ponte el abrigo. → __________', 'Póntelo', 'Tú te pones el abrigo. → Pontelo.', 'Pontelo → Póntelo', 'Póntelo.', 'O', '너는 외투를 입는다. → 그것을 입어라.', 'Póntelo.', 'pon + te + lo 결합 시 3음절 뒤 강세 규칙에 따라 Póntelo에 악센트를 찍습니다.'],
+      ['Tú dices la verdad. → Dime la verdad. → __________ / No me __________ la verdad. → No me __________ digas.', 'Dímela / digas / la', 'Dime la verdad. → Dímelo. / No dímela.', 'Dímelo / No dímela → Dímela / No me la digas', 'Dímela / No me digas la verdad / No me la digas.', 'O', '너는 진실을 말한다. → 나에게 그것을 말해라. / 나에게 그것을 말하지 마라.', 'Dímela / No me digas la verdad / No me la digas.', 'la verdad가 여성 단수이므로 Dímela가 되며, 부정 명령에서는 동사 앞에 분리합니다.'],
+      ['Estudia y __________ éxito. (tener - tú)', 'tendrás', 'Estudia y tienes éxito. (미래 결과 강조 기준)', 'tienes → tendrás', 'Estudia y tendrás éxito.', 'O', '공부해라, 그러면 성공할 것이다.', 'Estudia y tendrás éxito.', '"명령 + y + 미래형"은 조건과 결과를 나타냅니다.'],
+      ['Juega con mi juguete, pero no te lo __________. (llevar - tú)', 'lleves', 'Juega con mi juguete, pero no llévatelo.', 'no llévatelo → no te lo lleves', 'Juega con mi juguete, pero no te lo lleves.', 'O', '나의 장난감을 갖고 놀아라, 단 가져가지는 마라.', 'Juega con mi juguete, pero no te lo lleves.', '부정 명령은 no + 대명사 + 접속법(lleves) 어순입니다.'],
+      ['Come algo, o te __________ todo. (quitar - yo)', 'quitaré', 'Come algo, o te quito todo. (미래 경고 강조 기준)', 'quito → quitaré', 'Come algo, o te quitaré todo.', 'O', '좀 먹어라, 그렇지 않으면 (너에게서) 모두 치워 버릴 것이다.', 'Come algo, o te quitaré todo.', '"명령 + o + 미래형"은 경고의 결과를 나타냅니다.'],
+      ['Levántate ya, que __________ tarde a la escuela. (llegar - tú)', 'llegas', 'Levántate ya, que llegues tarde a la escuela.', 'llegues → llegas', 'Levántate ya, que llegas tarde a la escuela.', 'O', '일어나라, 학교에 늦으니까.', 'Levántate ya, que llegas tarde a la escuela.', '명령 뒤 이유를 설명하는 que절에는 직설법 llegas를 씁니다.'],
+      ['[연습문제 1-1] Ellos __________ a Inglaterra el año que viene. (viajar)', 'viajarán', '[연습문제 1-1] Ellos viajará a Inglaterra el año que viene.', 'viajará → viajarán', '[연습문제 1-1] Ellos viajarán a Inglaterra el año que viene.', 'O', '[연습문제 1-1] 그들은 내년에 영국으로 여행 갈 것이다.', 'Ellos viajarán a Inglaterra el año que viene.', '주어 Ellos에 맞춰 3인칭 복수 미래 viajarán을 씁니다.'],
+      ['[연습문제 1-2] Para el domingo él __________ los deberes. (terminar - 미래완료)', 'habrá terminado', '[연습문제 1-2] Para el domingo él habrán terminado los deberes.', 'habrán terminado → habrá terminado', '[연습문제 1-2] Para el domingo él habrá terminado los deberes.', 'O', '[연습문제 1-2] 일요일까지 그는 숙제를 끝낼 것이다.', 'Para el domingo él habrá terminado los deberes.', '주어 él에 맞춰 미래완료 habrá terminado를 씁니다.'],
+      ['[연습문제 1-3] Usted me dijo que __________ de aquí al día siguiente. (salir)', 'saldría', '[연습문제 1-3] Usted me dijo que saldré de aquí al día siguiente.', 'saldré → saldría', '[연습문제 1-3] Usted me dijo que saldría de aquí al día siguiente.', 'O', '[연습문제 1-3] 당신은 나에게 다음날 이곳을 떠날 것이라고 말했었다.', 'Usted me dijo que saldría de aquí al día siguiente.', '과거 시점(dijo) 기준 다음날의 미래이므로 가능형 saldría를 씁니다.'],
+      ['[연습문제 1-4] Entonces Juan no __________ en casa, porque no tenía su coche. (estar)', 'estaría', '[연습문제 1-4] Entonces Juan no estará en casa, porque no tenía su coche.', 'estará → estaría', '[연습문제 1-4] Entonces Juan no estaría en casa, porque no tenía su coche.', 'O', '[연습문제 1-4] 그때 후안은 집에 없었을 것이다. 왜냐하면 그의 차가 없었기 때문이다.', 'Entonces Juan no estaría en casa, porque no tenía su coche.', '과거 시점(entonces)의 추측에는 가능형 estaría를 씁니다.'],
+      ['[연습문제 1-5] Tú ya __________ esta canción antes. (haber - tú + oír)', 'habrás oído', '[연습문제 1-5] Tú ya habrá oído esta canción antes.', 'habrá oído → habrás oído', '[연습문제 1-5] Tú ya habrás oído esta canción antes.', 'O', '[연습문제 1-5] 너는 이미 예전에 이 노래를 들어 봤을 것이다.', 'Tú ya habrás oído esta canción antes.', '주어 Tú에 맞춰 미래완료 habrás oído를 씁니다.'],
+      ['[연습문제 1-6] __________ tomar una taza de té. (querer - 가능형)', 'Querría', '[연습문제 1-6] Quereríamos tomar una taza de té. (단수 주어 기준)', 'Quereríamos → Querría', '[연습문제 1-6] Querría tomar una taza de té.', 'O', '[연습문제 1-6] 차 한 잔 마시고 싶습니다.', 'Querría tomar una taza de té.', 'querer의 가능형 불규칙 어간은 querr-입니다.'],
+      ['[연습문제 1-7] Ahora __________ las diez. Acaba de empezar tu telenovela favorita. (ser)', 'serán', '[연습문제 1-7] Ahora serán las diez. Acaba de empezar tu telenovela favorita.', 'serán (옳음)', '[연습문제 1-7] Ahora serán las diez. Acaba de empezar tu telenovela favorita.', 'O', '[연습문제 1-7] 지금은 열 시일 것이다. 네가 좋아하는 드라마가 막 시작했다.', 'Ahora serán las diez. Acaba de empezar tu telenovela favorita.', '현재 시각 추측 serán las diez입니다.'],
+      ['[연습문제 1-8] Creo que ese estudiante __________ a Sevilla. (haber - él + llegar)', 'habrá llegado', '[연습문제 1-8] Creo que ese estudiante habrán llegado a Sevilla.', 'habrán llegado → habrá llegado', '[연습문제 1-8] Creo que ese estudiante habrá llegado a Sevilla.', 'O', '[연습문제 1-8] 나는 그 학생이 세비야에 도착했을 것이라고 생각한다.', 'Creo que ese estudiante habrá llegado a Sevilla.', '단수 주어 ese estudiante에 맞춰 미래완료 habrá llegado를 씁니다.'],
+      ['[연습문제 1-9] No __________ a nadie. (mentir - tú)', 'mientas', '[연습문제 1-9] No mientes a nadie.', 'mientes → mientas', '[연습문제 1-9] No mientas a nadie.', 'O', '[연습문제 1-9] 누구에게도 거짓말 하지 마라.', 'No mientas a nadie.', 'mentir의 접속법 현재 tú형은 mientas(e→ie)입니다.'],
+      ['[연습문제 1-10] Elena me prometió que te __________ el dinero prestado. (devolver)', 'devolvería', '[연습문제 1-10] Elena me prometió que te devolverá el dinero prestado.', 'devolverá → devolvería', '[연습문제 1-10] Elena me prometió que te devolvería el dinero prestado.', 'O', '[연습문제 1-10] 엘레나는 너에게 빌린 돈을 갚을 것이라고 나에게 약속했다.', 'Elena me prometió que te devolvería el dinero prestado.', '과거 약속 시점 이후의 미래 행위는 가능형 devolvería를 씁니다.'],
+      ['[연습문제 2] hablar (tú, usted, vosotros, ustedes) → __________', 'habla, hable, hablad, hablen', '[연습문제 2] hablar: hable, habla, hablad, hablen', 'hable, habla → habla, hable', '[연습문제 2] hablar: habla, hable, hablad, hablen', 'O', '[연습문제 2] hablar 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'habla, hable, hablad, hablen', '-ar 규칙 동사 명령형: habla, hable, hablad, hablen.'],
+      ['[연습문제 2] pensar (tú, usted, vosotros, ustedes) → __________', 'piensa, piense, pensad, piensen', '[연습문제 2] pensar: pensa, pense, pensad, pensen', 'pensa, pense, pensen → piensa, piense, piensen', '[연습문제 2] pensar: piensa, piense, pensad, piensen', 'O', '[연습문제 2] pensar 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'piensa, piense, pensad, piensen', 'e→ie 불규칙 동사로 vosotros(pensad)만 어간 변화가 없습니다.'],
+      ['[연습문제 2] venir (tú, usted, vosotros, ustedes) → __________', 'ven, venga, venid, vengan', '[연습문제 2] venir: viene, venga, venid, vengan', 'viene → ven', '[연습문제 2] venir: ven, venga, venid, vengan', 'O', '[연습문제 2] venir 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'ven, venga, venid, vengan', 'venir의 tú 긍정 명령은 불규칙 ven입니다.'],
+      ['[연습문제 2] levantarse (tú, usted, vosotros, ustedes) → __________', 'levántate, levántese, levantaos, levántense', '[연습문제 2] levantarse: levántate, levántese, levantados, levántense', 'levantados → levantaos', '[연습문제 2] levantarse: levántate, levántese, levantaos, levántense', 'O', '[연습문제 2] levantarse 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'levántate, levántese, levantaos, levántense', 'vosotros 긍정 명령에서는 -d가 탈락해 levantaos가 됩니다.'],
+      ['[연습문제 2] decir (tú, usted, vosotros, ustedes) → __________', 'di, diga, decid, digan', '[연습문제 2] decir: dice, diga, decid, digan', 'dice → di', '[연습문제 2] decir: di, diga, decid, digan', 'O', '[연습문제 2] decir 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'di, diga, decid, digan', 'decir의 tú 긍정 명령은 불규칙 di입니다.'],
+      ['[연습문제 2] pedir (tú, usted, vosotros, ustedes) → __________', 'pide, pida, pedid, pidan', '[연습문제 2] pedir: pide, peda, pedid, pedan', 'peda, pedan → pida, pidan', '[연습문제 2] pedir: pide, pida, pedid, pidan', 'O', '[연습문제 2] pedir 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'pide, pida, pedid, pidan', 'e→i 불규칙 동사: pide, pida, pedid, pidan.'],
+      ['[연습문제 2] tener (tú, usted, vosotros, ustedes) → __________', 'ten, tenga, tened, tengan', '[연습문제 2] tener: tiene, tenga, tened, tengan', 'tiene → ten', '[연습문제 2] tener: ten, tenga, tened, tengan', 'O', '[연습문제 2] tener 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'ten, tenga, tened, tengan', 'tener의 tú 긍정 명령은 불규칙 ten입니다.'],
+      ['[연습문제 2] poner (tú, usted, vosotros, ustedes) → __________', 'pon, ponga, poned, pongan', '[연습문제 2] poner: pone, ponga, poned, pongan', 'pone → pon', '[연습문제 2] poner: pon, ponga, poned, pongan', 'O', '[연습문제 2] poner 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'pon, ponga, poned, pongan', 'poner의 tú 긍정 명령은 불규칙 pon입니다.'],
+      ['[연습문제 2] salir (tú, usted, vosotros, ustedes) → __________', 'sal, salga, salid, salgan', '[연습문제 2] salir: sale, salga, salid, salgan', 'sale → sal', '[연습문제 2] salir: sal, salga, salid, salgan', 'O', '[연습문제 2] salir 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'sal, salga, salid, salgan', 'salir의 tú 긍정 명령은 불규칙 sal입니다.'],
+      ['[연습문제 2] ponerse (tú, usted, vosotros, ustedes) → __________', 'ponte, póngase, poneos, pónganse', '[연습문제 2] ponerse: ponte, póngase, ponedos, pónganse', 'ponedos → poneos', '[연습문제 2] ponerse: ponte, póngase, poneos, pónganse', 'O', '[연습문제 2] ponerse 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'ponte, póngase, poneos, pónganse', 'vosotros 긍정 명령 poned + os에서 -d 탈락으로 poneos가 됩니다.'],
+      ['[연습문제 2] hacer (tú, usted, vosotros, ustedes) → __________', 'haz, haga, haced, hagan', '[연습문제 2] hacer: hace, haga, haced, hagan', 'hace → haz', '[연습문제 2] hacer: haz, haga, haced, hagan', 'O', '[연습문제 2] hacer 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'haz, haga, haced, hagan', 'hacer의 tú 긍정 명령은 불규칙 haz입니다.'],
+      ['[연습문제 2] ser (tú, usted, vosotros, ustedes) → __________', 'sé, sea, sed, sean', '[연습문제 2] ser: se, sea, sed, sean', 'se → sé', '[연습문제 2] ser: sé, sea, sed, sean', 'O', '[연습문제 2] ser 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'sé, sea, sed, sean', 'ser의 tú 긍정 명령 sé에는 재귀대명사 se와 구별하기 위해 악센트를 찍습니다.'],
+      ['[연습문제 2] lavarse (tú, usted, vosotros, ustedes) → __________', 'lávate, lávese, lavaos, lávense', '[연습문제 2] lavarse: lavate, lavese, lavaos, lavense', '강세 부호 누락 → lávate, lávese, lavaos, lávense', '[연습문제 2] lavarse: lávate, lávese, lavaos, lávense', 'O', '[연습문제 2] lavarse 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'lávate, lávese, lavaos, lávense', '대명사가 결합할 때 원래 동사 강세 위치에 악센트를 표기합니다.'],
+      ['[연습문제 2] irse (tú, usted, vosotros, ustedes) → __________', 'vete, váyase, idos, váyanse', '[연습문제 2] irse: vete, váyase, ios, váyanse', 'ios → idos', '[연습문제 2] irse: vete, váyase, idos, váyanse', 'O', '[연습문제 2] irse 동사를 tú, usted, vosotros, ustedes 명령형으로 쓰시오.', 'vete, váyase, idos, váyanse', 'irse의 vosotros 긍정 명령은 -d가 탈락하지 않는 유일한 예외 idos입니다.'],
+      ['[연습문제 3-1] Dime la verdad. → __________ (부정 명령)', 'No me la digas.', '[연습문제 3-1] Dime la verdad. → No dímela.', 'No dímela → No me la digas.', '[연습문제 3-1] No me la digas.', 'O', '[연습문제 3-1] Dime la verdad. → 부정 명령으로 바꾸시오.', 'No me la digas.', '부정 명령은 no + 간접목적어(me) + 직접목적어(la) + 접속법(digas)입니다.'],
+      ['[연습문제 3-2] Déle el regalo a su hija. → __________ (부정 명령)', 'No se lo dé.', '[연습문제 3-2] Déle el regalo a su hija. → No le lo dé.', 'No le lo dé → No se lo dé.', '[연습문제 3-2] No se lo dé.', 'O', '[연습문제 3-2] Déle el regalo a su hija. → 부정 명령으로 바꾸시오.', 'No se lo dé.', 'le + lo가 결합할 때 le는 se로 바뀝니다.'],
+      ['[연습문제 3-3] Lavaos la cara. → __________ (부정 명령)', 'No os lavéis la cara.', '[연습문제 3-3] Lavaos la cara. → No lavéisos la cara.', 'No lavéisos → No os lavéis', '[연습문제 3-3] No os lavéis la cara.', 'O', '[연습문제 3-3] Lavaos la cara. → 부정 명령으로 바꾸시오.', 'No os lavéis la cara.', '부정 명령에서 재귀대명사 os는 동사 앞에 위치합니다.'],
+      ['[연습문제 3-4] Ponle la chaqueta a tu hija. → __________ (부정 명령)', 'No se la pongas.', '[연습문제 3-4] Ponle la chaqueta a tu hija. → No le la pongas.', 'No le la pongas → No se la pongas.', '[연습문제 3-4] No se la pongas.', 'O', '[연습문제 3-4] Ponle la chaqueta a tu hija. → 부정 명령으로 바꾸시오.', 'No se la pongas.', 'le + la → se la로 변환되며 poner 접속법 pongas를 씁니다.'],
+      ['[연습문제 3-5] Hágalo. → __________ (부정 명령)', 'No lo haga.', '[연습문제 3-5] Hágalo. → No hágalo.', 'No hágalo → No lo haga.', '[연습문제 3-5] No lo haga.', 'O', '[연습문제 3-5] Hágalo. → 부정 명령으로 바꾸시오.', 'No lo haga.', '부정 명령에서는 목적대명사 lo가 동사 앞에 옵니다.'],
+      ['[연습문제 3-6] Coma el almuerzo. → __________ (부정 명령)', 'No coma el almuerzo.', '[연습문제 3-6] Coma el almuerzo. → No come el almuerzo.', 'No come → No coma', '[연습문제 3-6] No coma el almuerzo.', 'O', '[연습문제 3-6] Coma el almuerzo. → 부정 명령으로 바꾸시오.', 'No coma el almuerzo.', 'usted 부정 명령은 접속법 coma를 그대로 유지합니다.'],
+      ['[연습문제 3-7] Aféitate la barba. → __________ (부정 명령)', 'No te afeites la barba.', '[연습문제 3-7] Aféitate la barba. → No te afeitas la barba.', 'afeitas → afeites', '[연습문제 3-7] No te afeites la barba.', 'O', '[연습문제 3-7] Aféitate la barba. → 부정 명령으로 바꾸시오.', 'No te afeites la barba.', 'afeitarse의 tú 부정 명령은 접속법 afeites를 씁니다.'],
+      ['[연습문제 3-8] Sal de aquí. → __________ (부정 명령)', 'No salgas de aquí.', '[연습문제 3-8] Sal de aquí. → No sales de aquí.', 'No sales → No salgas', '[연습문제 3-8] No salgas de aquí.', 'O', '[연습문제 3-8] Sal de aquí. → 부정 명령으로 바꾸시오.', 'No salgas de aquí.', 'salir의 tú 부정 명령은 접속법 salgas를 씁니다.'],
+      ['[연습문제 3-9] Vende tu casa. → __________ (부정 명령)', 'No vendas tu casa.', '[연습문제 3-9] Vende tu casa. → No vendes tu casa.', 'No vendes → No vendas', '[연습문제 3-9] No vendas tu casa.', 'O', '[연습문제 3-9] Vende tu casa. → 부정 명령으로 바꾸시오.', 'No vendas tu casa.', 'vender의 tú 부정 명령은 접속법 vendas를 씁니다.'],
+      ['[연습문제 3-10] Bebed agua. → __________ (부정 명령)', 'No bebáis agua.', '[연습문제 3-10] Bebed agua. → No bebéis agua.', 'No bebéis → No bebáis', '[연습문제 3-10] No bebáis agua.', 'O', '[연습문제 3-10] Bebed agua. → 부정 명령으로 바꾸시오.', 'No bebáis agua.', 'beber의 vosotros 부정 명령은 접속법 bebáis를 씁니다.']
+    ];
+
+    // =========================================================================
+    // LECCIÓN 17 (43 items × 4 rounds = 172 items)
+    // =========================================================================
+    const L17_TUPLES = [
+      ['Espero que los estudiantes estudien mucho. → (Yo) esperaba que los estudiantes __________ mucho. (estudiar)', 'estudiaran', '(Yo) esperaba que los estudiantes estudien mucho.', 'estudien → estudiaran', '(Yo) Esperaba que los estudiantes estudiaran mucho.', 'O', '나는 학생들이 열심히 공부하기를 기대했었다.', '(Yo) Esperaba que los estudiantes estudiaran mucho.', '주절이 과거(esperaba)이므로 종속절에 접속법 불완료과거 estudiaran을 씁니다.'],
+      ['El médico me aconseja que yo deje de fumar. → El médico me aconsejó que yo __________ de fumar. (dejar)', 'dejara', 'El médico me aconsejó que yo deje de fumar.', 'deje → dejara', 'El médico me aconsejó que yo dejara de fumar.', 'O', '의사는 나에게 담배를 끊으라고 충고했다.', 'El médico me aconsejó que yo dejara de fumar.', '주절이 과거(aconsejó)이므로 접속법 불완료과거 dejara를 씁니다.'],
+      ['Es posible que lleguemos a tiempo. → Era posible que __________ a tiempo. (llegar - nosotros)', 'llegáramos', 'Era posible que llegamos a tiempo.', 'llegamos → llegáramos', 'Era posible que llegáramos a tiempo.', 'O', '우리는 정시에 도착하는 것이 가능했었다.', 'Era posible que llegáramos a tiempo.', '과거 가능성 era posible que 뒤에는 접속법 불완료과거 llegáramos를 씁니다.'],
+      ['Busco una secretaria que hable bien español. → Buscaba una secretaria que __________ bien español. (hablar)', 'hablara', 'Buscaba una secretaria que habla bien español.', 'habla → hablara', 'Buscaba una secretaria que hablara bien español.', 'O', '나는 스페인어를 잘하는 비서를 찾았었다.', 'Buscaba una secretaria que hablara bien español.', '과거에 찾던 불특정 조건 대상이므로 접속법 불완료과거 hablara를 씁니다.'],
+      ['Antes de que empiece la clase, nosotros terminamos el almuerzo. → Antes de que __________ la clase, nosotros terminamos el almuerzo. (empezar)', 'empezara', 'Antes de que empieza la clase, nosotros terminamos el almuerzo.', 'empieza → empezara', 'Antes de que empezara la clase, nosotros terminamos el almuerzo.', 'O', '수업이 시작하기 전에, 우리는 점심식사를 마쳤다.', 'Antes de que empezara la clase, nosotros terminamos el almuerzo.', '과거 맥락의 antes de que 뒤에는 접속법 불완료과거 empezara를 씁니다.'],
+      ['El gobierno convoca a los ministros para que resuelvan los problemas. → El gobierno convocó a los ministros para que __________ los problemas. (resolver)', 'resolvieran', 'El gobierno convocó a los ministros para que resolvieron los problemas.', 'resolvieron → resolvieran', 'El gobierno convocó a los ministros para que resolvieran los problemas.', 'O', '정부는 문제를 해결하도록 장관들을 소집시켰다.', 'El gobierno convocó a los ministros para que resolvieran los problemas.', '과거 목적절 para que 뒤에는 접속법 불완료과거 resolvieran을 씁니다.'],
+      ['No creo que él lo haya hecho sin pensar. → No creí que él lo __________ hecho sin pensar. (haber)', 'hubiera', 'No creí que él lo haya hecho sin pensar.', 'haya hecho → hubiera hecho', 'No creí que él lo hubiera hecho sin pensar.', 'O', '나는 그가 생각도 없이 그것을 했었다고 믿지 않았었다.', 'No creí que él lo hubiera hecho sin pensar.', '과거 부정 판단 no creí que 뒤에는 접속법 과거완료 hubiera hecho를 씁니다.'],
+      ['Si __________ tiempo, tomaría café con tranquilidad. (tener)', 'tuviera', 'Si tenía tiempo, tomaría café con tranquilidad.', 'tenía → tuviera', 'Si tuviera tiempo, tomaría café con tranquilidad.', 'O', '시간이 있으면, 차분히 커피 한 잔 마실 텐데.', 'Si tuviera tiempo, tomaría café con tranquilidad.', '현재 사실 반대 가정문의 조건절에는 접속법 불완료과거 tuviera를 씁니다.'],
+      ['Si yo __________ en España, hablaría español mejor que ahora. (estar)', 'estuviera', 'Si yo estaba en España, hablaría español mejor que ahora.', 'estaba → estuviera', 'Si yo estuviera en España, hablaría español mejor que ahora.', 'O', '만약 내가 스페인에 있었다면, 지금보다 스페인어를 더 잘했을 텐데.', 'Si yo estuviera en España, hablaría español mejor que ahora.', 'estar의 접속법 불완료과거 불규칙 어간은 estuvier-입니다.'],
+      ['Bésame, bésame mucho como si __________ esta noche la última vez. (ser)', 'fuera', 'Bésame, bésame mucho como si es esta noche la última vez.', 'es → fuera', 'Bésame, bésame mucho como si fuera esta noche la última vez.', 'O', '나에게 키스해 줘요. 마치 오늘 밤이 마지막인 것처럼 키스를 해 줘요.', 'Bésame, bésame mucho como si fuera esta noche la última vez.', 'como si(~인 것처럼) 뒤에는 접속법 불완료과거 fuera를 씁니다.'],
+      ['Mi amigo actuaba como si __________ mucha prisa. (tener)', 'tuviera', 'Mi amigo actuaba como si tiene mucha prisa.', 'tiene → tuviera', 'Mi amigo actuaba como si tuviera mucha prisa.', 'O', '내 친구는 마치 바쁜 것처럼 행동했었다.', 'Mi amigo actuaba como si tuviera mucha prisa.', 'como si 뒤에는 접속법 불완료과거 tuviera를 씁니다.'],
+      ['Si yo __________ otro trabajo mejor, le pediría la mano a mi novia. (encontrar)', 'encontrara', 'Si yo encontraba otro trabajo mejor, le pediría la mano a mi novia.', 'encontraba → encontrara', 'Si yo encontrara otro trabajo mejor, le pediría la mano a mi novia.', 'O', '만약 내가 더 나은 직장을 구한다면, 내 애인에게 청혼을 할 텐데.', 'Si yo encontrara otro trabajo mejor, le pediría la mano a mi novia.', '현재·미래 사실 반대 가정문의 조건절에는 접속법 불완료과거 encontrara를 씁니다.'],
+      ['Si me __________ con educación, te daría lo que tú __________. (pedir / querer)', 'pidieras / quisieras', 'Si me pedías con educación, te daría lo que tú querías.', 'pedías / querías → pidieras / quisieras', 'Si me pidieras con educación, te daría lo que tú quisieras.', 'O', '네가 나에게 정중히 부탁을 했다면, 네가 원했던 것을 주었을 텐데.', 'Si me pidieras con educación, te daría lo que tú quisieras.', '가정문 조건절 pidieras와 불확정 목적절 quisieras 모두 접속법 불완료과거를 씁니다.'],
+      ['Si __________ dinero, voy a comprar un coche. (tener)', 'tengo', 'Si tenga dinero, voy a comprar un coche.', 'tenga → tengo', 'Si tengo dinero, voy a comprar un coche.', 'O', '만약 내가 돈이 있다면, 차를 살 것이다.', 'Si tengo dinero, voy a comprar un coche.', '단순 실현 가능 조건 si절에는 직설법 현재 tengo를 씁니다.'],
+      ['Si __________ dinero, compra un coche. (tener)', 'tienes', 'Si tengas dinero, compra un coche.', 'tengas → tienes', 'Si tienes dinero, compra un coche.', 'O', '만약 네가 돈이 있다면, 차를 사라.', 'Si tienes dinero, compra un coche.', '단순 조건 si + 직설법 현재(tienes) + 명령법(compra) 구조입니다.'],
+      ['Si no __________ venir mañana, no vengas mañana. (querer)', 'quieres', 'Si no quieras venir mañana, no vengas mañana.', 'quieras → quieres', 'Si no quieres venir mañana, no vengas mañana.', 'O', '만약 네가 내일 오고 싶지 않다면, 내일 오지 마라.', 'Si no quieres venir mañana, no vengas mañana.', 'si절에는 접속법 현재를 쓰지 않고 직설법 현재 quieres를 씁니다.'],
+      ['Si el jefe de la empresa pretende comprar otra compañía, __________. (dejar - tú)', 'déjale', 'Si el jefe de la empresa pretende comprar otra compañía, dejale.', 'dejale → déjale', 'Si el jefe de la empresa pretende comprar otra compañía, déjale.', 'O', '만약 회사 사장이 다른 회사를 구매하기를 원한다면, 그냥 둬라.', 'Si el jefe de la empresa pretende comprar otra compañía, déjale.', '명령형 deja + le 결합 시 강세 부호를 붙여 déjale로 씁니다.'],
+      ['Si el abogado __________ llegado, lo recibiré yo mismo. (haber)', 'ha', 'Si el abogado haya llegado, lo recibiré yo mismo.', 'haya llegado → ha llegado', 'Si el abogado ha llegado, lo recibiré yo mismo.', 'O', '만약 변호사가 도착했다면, 내가 직접 그를 맞이할 것이다.', 'Si el abogado ha llegado, lo recibiré yo mismo.', '단순 조건 si절에 직설법 현재완료 ha llegado를 씁니다.'],
+      ['Si yo __________ tenido dinero, habría comprado ese coche. (haber)', 'hubiera', 'Si yo había tenido dinero, habría comprado ese coche.', 'había tenido → hubiera tenido', 'Si yo hubiera tenido dinero, habría comprado ese coche.', 'O', '만약 (그때) 내가 돈이 있었더라면, 차를 샀었을 텐데.', 'Si yo hubiera tenido dinero, habría comprado ese coche.', '과거 사실 반대 가정문 조건절에는 접속법 과거완료 hubiera tenido를 씁니다.'],
+      ['Si tú __________ estudiado inglés, habrías ido a Inglaterra. (haber)', 'hubieras', 'Si tú hubieras estudiado inglés, irías a Inglaterra.', 'irías → habrías ido', 'Si tú hubieras estudiado inglés, habrías ido a Inglaterra.', 'O', '만약 네가 영어를 공부했더라면, 영국으로 갔었을 텐데.', 'Si tú hubieras estudiado inglés, habrías ido a Inglaterra.', '과거 사실 반대 가정문의 귀결절에는 조건법 완료 habrías ido를 씁니다.'],
+      ['Si ellos __________ insistido más, habría sido diferente el resultado. (haber)', 'hubieran', 'Si ellos hubieran insistido más, habría sido diferente el resultado. (구어체 hubiera sido 허용)', 'habría sido (또는 hubiera sido)', 'Si ellos hubieran insistido más, habría sido diferente el resultado.', 'O', '만약 그들이 좀 더 주장을 했었다면, 다른 결과가 되었을 텐데.', 'Si ellos hubieran insistido más, habría sido diferente el resultado.', '과거 사실 반대 가정문입니다(구어체에서는 hubiera sido도 허용됩니다).'],
+      ['Si yo __________ ido a Colombia de niño, ahora __________ español bien. (haber / hablar)', 'hubiera / hablaría', 'Si yo hubiera ido a Colombia de niño, ahora habría hablado español bien.', 'ahora habría hablado → ahora hablaría', 'Si yo hubiera ido a Colombia de niño, ahora hablaría español bien.', 'O', '만약 내가 어릴 때 콜롬비아에 갔었더라면, 지금 스페인어를 잘했을 텐데.', 'Si yo hubiera ido a Colombia de niño, ahora hablaría español bien.', '과거 조건(hubiera ido)이 현재(ahora)의 결과로 이어질 때 귀결절은 단순 가능형 hablaría를 씁니다.'],
+      ['Si me __________ casado con Ana, ahora yo __________ un hijo como tú. (haber / tener)', 'hubiera / tendría', 'Si me hubiera casado con Ana, ahora yo tendría un hijo como tú. (혼합 가정문)', 'hubiera casado / tendría (옳음)', 'Si me hubiera casado con Ana, ahora yo tendría un hijo como tú.', 'O', '만약 내가 아나와 결혼했었더라면, 지금 나는 너 같은 아들을 가졌을 텐데.', 'Si me hubiera casado con Ana, ahora yo tendría un hijo como tú.', '과거 조건 + 현재 결과의 혼합 가정문(hubiera casado ~ tendría)입니다.'],
+      ['[연습문제 1-1] Yo esperaba que tú __________ a la biblioteca para estudiar. (ir)', 'fueras', '[연습문제 1-1] Yo esperaba que tú vas a la biblioteca para estudiar.', 'vas → fueras', '[연습문제 1-1] Yo esperaba que tú fueras a la biblioteca para estudiar.', 'O', '[연습문제 1-1] 나는 네가 공부하기 위해 도서관에 가기를 기대했었다.', 'Yo esperaba que tú fueras a la biblioteca para estudiar.', '과거 희망 esperaba que 뒤에는 접속법 불완료과거 fueras를 씁니다.'],
+      ['[연습문제 1-2] Usted le aconsejó a Pedro que __________ un poco más temprano. (levantarse)', 'se levantara', '[연습문제 1-2] Usted le aconsejó a Pedro que se levanta un poco más temprano.', 'se levanta → se levantara', '[연습문제 1-2] Usted le aconsejó a Pedro que se levantara un poco más temprano.', 'O', '[연습문제 1-2] 당신은 페드로에게 조금 더 일찍 일어나라고 충고했었다.', 'Usted le aconsejó a Pedro que se levantara un poco más temprano.', '과거 권고 aconsejó 뒤에는 접속법 불완료과거 se levantara를 씁니다.'],
+      ['[연습문제 1-3] Si usted me __________ ayuda, yo lo ayudaría. (pedir)', 'pidiera', '[연습문제 1-3] Si usted me pedía ayuda, yo lo ayudaría.', 'pedía → pidiera', '[연습문제 1-3] Si usted me pidiera ayuda, yo lo ayudaría.', 'O', '[연습문제 1-3] 만약 당신이 나에게 도움을 요청한다면, 내가 그를 도와줄 텐데.', 'Si usted me pidiera ayuda, yo lo ayudaría.', '귀결절이 조건법 단순(ayudaría)이므로 조건절에 접속법 불완료과거 pidiera를 씁니다.'],
+      ['[연습문제 1-4] Carmen se alegró mucho de que su novio __________ a verla con un regalo sorpresa. (venir)', 'viniera', '[연습문제 1-4] Carmen se alegró mucho de que su novio viene a verla con un regalo sorpresa.', 'viene → viniera', '[연습문제 1-4] Carmen se alegró mucho de que su novio viniera a verla con un regalo sorpresa.', 'O', '[연습문제 1-4] 카르멘은 그녀의 남자친구가 깜짝 선물을 가지고 그녀를 보러 와서 매우 기뻐했었다.', 'Carmen se alegró mucho de que su novio viniera a verla con un regalo sorpresa.', '과거 감정 alegró 뒤에는 venir의 접속법 불완료과거 viniera를 씁니다.'],
+      ['[연습문제 1-5] – ¿Por qué no le suplicaste a Juan que te __________ alguna asignatura? (recomendar)', 'recomendara', '[연습문제 1-5] – ¿Por qué no le suplicaste a Juan que te recomendó alguna asignatura?', 'recomendó → recomendara', '[연습문제 1-5] – ¿Por qué no le suplicaste a Juan que te recomendara alguna asignatura?', 'O', '[연습문제 1-5] – 왜 후안에게 어떤 과목을 추천해 달라고 간청하지 않았니?', '– ¿Por qué no le suplicaste a Juan que te recomendara alguna asignatura?', '과거 간청 suplicaste 뒤에는 접속법 불완료과거 recomendara를 씁니다.'],
+      ['[연습문제 1-6] Si yo __________ tenido dinero, habría comprado esa casa. (haber)', 'hubiera', '[연습문제 1-6] Si yo había tenido dinero, habría comprado esa casa.', 'había tenido → hubiera tenido', '[연습문제 1-6] Si yo hubiera tenido dinero, habría comprado esa casa.', 'O', '[연습문제 1-6] 만약 내가 돈이 있었더라면, 그 집을 샀었을 텐데.', 'Si yo hubiera tenido dinero, habría comprado esa casa.', '과거 사실 반대 가정문 조건절에는 hubiera tenido를 씁니다.'],
+      ['[연습문제 1-7] Podríamos volver el día que habíamos decidido, a no ser que __________ algún inconveniente. (haber)', 'hubiera', '[연습문제 1-7] Podríamos volver el día que habíamos decidido, a no ser que hubo algún inconveniente.', 'hubo → hubiera', '[연습문제 1-7] Podríamos volver el día que habíamos decidido, a no ser que hubiera algún inconveniente.', 'O', '[연습문제 1-7] 비행에 어떤 차질이 있지 않는 한, 우리가 결정했던 날에 돌아갈 수 있을 텐데.', 'Podríamos volver el día que habíamos decidido, a no ser que hubiera algún inconveniente.', '가정·과거 시점 호응의 a no ser que 뒤에는 접속법 불완료과거 hubiera를 씁니다.'],
+      ['[연습문제 1-8] Era probable que __________ al día siguiente. (llover)', 'lloviera', '[연습문제 1-8] Era probable que llovió al día siguiente.', 'llovió → lloviera', '[연습문제 1-8] Era probable que lloviera al día siguiente.', 'O', '[연습문제 1-8] 다음 날에 비가 올 가능성이 있었었다.', 'Era probable que lloviera al día siguiente.', 'era probable que 뒤에는 접속법 불완료과거 lloviera를 씁니다.'],
+      ['[연습문제 1-9] Ellos querían tener un piso que __________ cerca de la playa. (estar)', 'estuviera', '[연습문제 1-9] Ellos querían tener un piso que está cerca de la playa.', 'está → estuviera', '[연습문제 1-9] Ellos querían tener un piso que estuviera cerca de la playa.', 'O', '[연습문제 1-9] 그들은 해변 근처에 있는 아파트를 갖기를 원했었다.', 'Ellos querían tener un piso que estuviera cerca de la playa.', '과거 희망 querían 맥락의 불특정 조건절에는 estuviera를 씁니다.'],
+      ['[연습문제 1-10] – ¿Conocías a alguien que __________ tres hijos en aquel momento? (tener)', 'tuviera', '[연습문제 1-10] – ¿Conocías a alguien que tiene tres hijos en aquel momento?', 'tiene → tuviera', '[연습문제 1-10] – ¿Conocías a alguien que tuviera tres hijos en aquel momento?', 'O', '[연습문제 1-10] – 그 당시에 세 자녀를 둔 누군가를 알고 있었니?', '– ¿Conocías a alguien que tuviera tres hijos en aquel momento?', '과거 질문 conocías와 호응하는 불특정 대상 수식절에는 tuviera를 씁니다.'],
+      ['[연습문제 1-11] Te habíamos regalado un diccionario para que __________ otro idioma en el futuro. (aprender - tú)', 'aprendieras', '[연습문제 1-11] Te habíamos regalado un diccionario para que aprendes otro idioma en el futuro.', 'aprendes → aprendieras', '[연습문제 1-11] Te habíamos regalado un diccionario para que aprendieras otro idioma en el futuro.', 'O', '[연습문제 1-11] 우리는 미래를 위해 네가 다른 언어를 배우도록 사전을 선물했었었다.', 'Te habíamos regalado un diccionario para que aprendieras otro idioma en el futuro.', '과거 시제 주절(habíamos regalado)에 이어지므로 aprendieras를 씁니다.'],
+      ['[연습문제 1-12] A lo mejor ella __________ aquella noche con su familia. (salir)', 'salió', '[연습문제 1-12] A lo mejor ella saliera aquella noche con su familia.', 'saliera → salió', '[연습문제 1-12] A lo mejor ella salió aquella noche con su familia.', 'O', '[연습문제 1-12] 아마 그녀는 그날 밤 그녀의 가족과 함께 나갔을 것이다.', 'A lo mejor ella salió aquella noche con su familia.', 'a lo mejor 뒤에는 항상 직설법을 쓰므로 과거 사실은 salió로 씁니다.'],
+      ['[연습문제 1-13] ¡Ojalá que yo __________ viajar a la luna contigo! (poder)', 'pudiera', '[연습문제 1-13] ¡Ojalá que yo puedo viajar a la luna contigo!', 'puedo → pudiera', '[연습문제 1-13] ¡Ojalá que yo pudiera viajar a la luna contigo!', 'O', '[연습문제 1-13] 내가 너와 함께 달에 여행할 수 있다면 얼마나 좋을까!', '¡Ojalá que yo pudiera viajar a la luna contigo!', '비현실적 소망 ojalá que 뒤에는 poder의 접속법 불완료과거 pudiera를 씁니다.'],
+      ['[연습문제 1-14] ¿No creíste que Juan __________ un actor conocido? (ser)', 'fuera', '[연습문제 1-14] ¿No creíste que Juan es un actor conocido?', 'es → fuera', '[연습문제 1-14] ¿No creíste que Juan fuera un actor conocido?', 'O', '[연습문제 1-14] 너는 후안이 유명한 배우라고 믿지 않았니?', '¿No creíste que Juan fuera un actor conocido?', '과거 부정 판단 ¿No creíste que ~? 뒤에는 접속법 불완료과거 fuera를 씁니다.'],
+      ['[연습문제 1-15] Mi tío nos recomendó que __________ los libros clásicos. (leer - nosotros)', 'leyéramos', '[연습문제 1-15] Mi tío nos recomendó que leemos los libros clásicos.', 'leemos → leyéramos', '[연습문제 1-15] Mi tío nos recomendó que leyéramos los libros clásicos.', 'O', '[연습문제 1-15] 나의 삼촌은 우리에게 고전 책들을 읽으라고 추천했었다.', 'Mi tío nos recomendó que leyéramos los libros clásicos.', 'leer의 접속법 불완료과거 1인칭 복수는 leyéramos입니다.'],
+      ['[연습문제 1-16] Usted prohibió a los chicos que __________ esa asignatura. (escoger)', 'escogieran', '[연습문제 1-16] Usted prohibió a los chicos que escogen esa asignatura.', 'escogen → escogieran', '[연습문제 1-16] Usted prohibió a los chicos que escogieran esa asignatura.', 'O', '[연습문제 1-16] 당신은 아이들에게 그 과목을 선택하는 것을 금지했었다.', 'Usted prohibió a los chicos que escogieran esa asignatura.', '과거 금지 prohibió 뒤에는 접속법 불완료과거 escogieran을 씁니다.'],
+      ['[연습문제 1-17] Si me __________ que me querías, yo te habría dado todo lo que tenía en mi mano. (haber - tú + decir)', 'hubieras dicho', '[연습문제 1-17] Si me decías que me querías, yo te habría dado todo lo que tenía en mi mano.', 'decías → hubieras dicho', '[연습문제 1-17] Si me hubieras dicho que me querías, yo te habría dado todo lo que tenía en mi mano.', 'O', '[연습문제 1-17] 만약 네가 나를 사랑했다고 나에게 말했었더라면, 내가 내 손에 갖고 있던 모든 것을 너에게 주었을 텐데.', 'Si me hubieras dicho que me querías, yo te habría dado todo lo que tenía en mi mano.', '귀결절이 habría dado이므로 조건절에 접속법 과거완료 hubieras dicho를 씁니다.'],
+      ['[연습문제 1-18] Te dije que te fueras a España, a condición de que __________ dentro de cuatro meses. (volver - tú)', 'volvieras', '[연습문제 1-18] Te dije que te fueras a España, a condición de que vuelves dentro de cuatro meses.', 'vuelves → volvieras', '[연습문제 1-18] Te dije que te fueras a España, a condición de que volvieras dentro de cuatro meses.', 'O', '[연습문제 1-18] 나는 네가 4개월 안에 돌아온다는 조건으로 스페인에 가라고 말했다.', 'Te dije que te fueras a España, a condición de que volvieras dentro de cuatro meses.', '과거 시제 dije에 이어지므로 volvieras를 씁니다.'],
+      ['[연습문제 1-19] Luis quería esperar a su amigo hasta que __________ la reunión de la compañía. (terminar)', 'terminara', '[연습문제 1-19] Luis quería esperar a su amigo hasta que termina la reunión de la compañía.', 'termina → terminara', '[연습문제 1-19] Luis quería esperar a su amigo hasta que terminara la reunión de la compañía.', 'O', '[연습문제 1-19] 루이스는 회사의 회의가 끝날 때까지 그의 친구를 기다리기를 원했었다.', 'Luis quería esperar a su amigo hasta que terminara la reunión de la compañía.', '과거 의도 quería esperar 시점에서 아직 끝나지 않았던 일이므로 terminara를 씁니다.'],
+      ['[연습문제 1-20] Por muy fácil que te __________ el examen, deberías esforzarte más. (parecer)', 'pareciera', '[연습문제 1-20] Por muy fácil que te parece el examen, deberías esforzarte más.', 'parece → pareciera', '[연습문제 1-20] Por muy fácil que te pareciera el examen, deberías esforzarte más.', 'O', '[연습문제 1-20] 시험이 너에게 아무리 쉽게 보였더라도, 너는 더 노력했어야 한다.', 'Por muy fácil que te pareciera el examen, deberías esforzarte más.', '주절의 가능형 deberías와 호응하여 접속법 불완료과거 pareciera를 씁니다.']
+    ];
+
+    const EXAM_DATA = [
+      buildLessonRounds(13, '제13과', '현재완료·과거완료 vs 부정과거 · 접속사 · 관사[II] & 중성 lo', L13_TUPLES),
+      buildLessonRounds(14, '제14과', '관계대명사·관계형용사·관계부사 · 수사[II](100 이상 기수 & 서수)', L14_TUPLES),
+      buildLessonRounds(15, '제15과', '접속법 현재 변화형 · 명사절·형용사절·부사절 · 단문 접속법 vs 직설법', L15_TUPLES),
+      buildLessonRounds(16, '제16과', '미래·미래완료·가능·가능완료 · 명령법(긍정/부정) & 목적대명사 결합', L16_TUPLES),
+      buildLessonRounds(17, '제17과', '접속법 불완료과거(-ra/-se) & si 가정문(단순조건 · 현재반대 · 과거반대)', L17_TUPLES)
+    ];
+
+    const SPANISH_CHARS = ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'];
+    const STORAGE_KEY = 'es_13_17_full_dataset_webapp_v2';
+    const THEME_STORAGE_KEY = 'es_13_17_theme_preference';
+
+    let state = {
+      theme: 'light',       // 'light' | 'dark'
+      selectedLesson: 13,   // 13 | 14 | 15 | 16 | 17
+      selectedRound: 1,     // 1 | 2 | 3 | 4
+      statusFilter: 'all',  // 'all' | 'incomplete' | 'review'
+      printModeAll: false,
+      userAnswers: {},      // qId -> string
+      completed: {},        // qId -> boolean
+      grading: {},          // qId -> 'correct' | 'review' | null
+      openAnswers: {}       // qId -> boolean
+    };
+
+    let lastFocusedInput = null;
+
+    function applyTheme(theme) {
+      const resolvedTheme = theme === 'dark' ? 'dark' : 'light';
+      state.theme = resolvedTheme;
+      document.documentElement.classList.toggle('dark', resolvedTheme === 'dark');
+
+      const iconEl = document.getElementById('theme-toggle-icon');
+      const labelEl = document.getElementById('theme-toggle-label');
+      if (iconEl) iconEl.textContent = resolvedTheme === 'dark' ? '☀️' : '🌙';
+      if (labelEl) labelEl.textContent = resolvedTheme === 'dark' ? '밝은 모드' : '어두운 모드';
+    }
+
+    function toggleTheme() {
+      const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme(nextTheme);
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+      } catch (err) {
+        console.error('Failed to save theme preference:', err);
+      }
+      saveState();
+      showToast(nextTheme === 'dark' ? '어두운 모드로 전환되었습니다.' : '밝은 모드로 전환되었습니다.');
+    }
+
+    function loadState() {
+      try {
+        const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = {
+            theme: savedTheme || parsed.theme || 'light',
+            selectedLesson: parsed.selectedLesson || 13,
+            selectedRound: parsed.selectedRound || 1,
+            statusFilter: parsed.statusFilter || 'all',
+            printModeAll: Boolean(parsed.printModeAll),
+            userAnswers: parsed.userAnswers || {},
+            completed: parsed.completed || {},
+            grading: parsed.grading || {},
+            openAnswers: parsed.openAnswers || {}
+          };
+        } else if (savedTheme) {
+          state.theme = savedTheme;
+        }
+      } catch (err) {
+        console.error('Failed to load state:', err);
+      }
+      applyTheme(state.theme);
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.error('Failed to save state:', err);
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('status-toast');
+      if (!el) return;
+      el.textContent = msg;
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        el.textContent = '';
+      }, 2400);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function normalizeAnswer(str) {
+      return String(str || '')
+        .trim()
+        .toLowerCase()
+        .replace(/[.!?¡¿]+$/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    function isAnswerMatch(userInput, modelAnswer) {
+      const u = normalizeAnswer(userInput);
+      if (!u) return false;
+
+      const m = normalizeAnswer(modelAnswer);
+      if (u === m) return true;
+
+      // Split alternative valid answers by "/" or "(또는 ...)"
+      const cleanedNoParens = m.replace(/\([^)]*\)/g, '').trim();
+      if (cleanedNoParens && u === cleanedNoParens) return true;
+
+      const variants = m
+        .split('/')
+        .map((part) => part.replace(/\([^)]*\)/g, '').trim())
+        .filter(Boolean);
+
+      return variants.some((v) => u === v);
+    }
+
+    function getCurrentLessonObj() {
+      return EXAM_DATA.find((l) => l.lesson === state.selectedLesson) || EXAM_DATA[0];
+    }
+
+    function getCurrentRoundObj() {
+      const lessonObj = getCurrentLessonObj();
+      return lessonObj.rounds.find((r) => r.round === state.selectedRound) || lessonObj.rounds[0];
+    }
+
+    function filterQuestions(questions) {
+      if (state.statusFilter === 'incomplete') {
+        return questions.filter((q) => !state.completed[q.id]);
+      }
+      if (state.statusFilter === 'review') {
+        return questions.filter((q) => state.grading[q.id] === 'review');
+      }
+      return questions;
+    }
+
+    function updateProgressAndTabs() {
+      let totalAll = 0;
+      let doneAll = 0;
+
+      EXAM_DATA.forEach((lesson) => {
+        lesson.rounds.forEach((round) => {
+          round.questions.forEach((q) => {
+            totalAll += 1;
+            if (state.completed[q.id]) doneAll += 1;
+          });
+        });
+      });
+
+      const pct = totalAll > 0 ? Math.round((doneAll / totalAll) * 100) : 0;
+      const bar = document.getElementById('overall-progress-bar');
+      const label = document.getElementById('overall-progress-label');
+      if (bar) bar.style.width = `${pct}%`;
+      if (label) label.textContent = `${doneAll} / ${totalAll} (${pct}%)`;
+
+      const currentRound = getCurrentRoundObj();
+      const roundDone = currentRound.questions.filter((q) => state.completed[q.id]).length;
+      const roundBadge = document.getElementById('round-progress-badge');
+      if (roundBadge) {
+        roundBadge.textContent = `현재 회차: ${roundDone} / ${currentRound.questions.length}`;
+      }
+
+      // Render top-level lesson tabs
+      const lessonTabsEl = document.getElementById('lesson-tabs-container');
+      if (lessonTabsEl) {
+        lessonTabsEl.innerHTML = EXAM_DATA.map((l) => {
+          const isActive = l.lesson === state.selectedLesson;
+          let totalInLesson = 0;
+          let doneInLesson = 0;
+          l.rounds.forEach((r) => {
+            r.questions.forEach((q) => {
+              totalInLesson += 1;
+              if (state.completed[q.id]) doneInLesson += 1;
+            });
+          });
+          return `
+            <button
+              type="button"
+              data-select-lesson="${l.lesson}"
+              class="px-3.5 py-2 text-xs font-bold rounded-xl border transition whitespace-nowrap cursor-pointer flex items-center gap-2 ${
+                isActive
+                  ? 'border-ink bg-ink text-paper'
+                  : 'border-rule bg-paper text-ink hover:bg-wash'
+              }"
+            >
+              <span>${escapeHtml(l.title)}</span>
+              <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded ${
+                isActive ? 'bg-paper/20 text-paper' : 'surface-chip text-muted border'
+              } tabular-nums">
+                ${doneInLesson}/${totalInLesson}
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        lessonTabsEl.querySelectorAll('[data-select-lesson]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.selectedLesson = Number(btn.getAttribute('data-select-lesson'));
+            saveState();
+            renderApp();
+          });
+        });
+      }
+
+      // Render secondary round tabs (1차~4차)
+      const roundTabsEl = document.getElementById('round-tabs-container');
+      if (roundTabsEl) {
+        const lessonObj = getCurrentLessonObj();
+        const shortLabels = {
+          1: '1차 · 빈칸 채우기',
+          2: '2차 · 틀린 문법 찾기',
+          3: '3차 · 고치기 / 그대로 두기(O)',
+          4: '4차 · 작문'
+        };
+        roundTabsEl.innerHTML = lessonObj.rounds.map((r) => {
+          const isActive = r.round === state.selectedRound && !state.printModeAll;
+          const doneCount = r.questions.filter((q) => state.completed[q.id]).length;
+          return `
+            <button
+              type="button"
+              data-select-round="${r.round}"
+              class="px-3 py-1.5 text-xs font-semibold rounded-lg border transition whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
+                isActive
+                  ? 'border-ink bg-ink text-paper'
+                  : 'border-rule bg-wash text-muted hover:text-ink'
+              }"
+            >
+              <span>${shortLabels[r.round]}</span>
+              <span class="text-[10px] tabular-nums opacity-80">(${doneCount}/${r.questions.length})</span>
+            </button>
+          `;
+        }).join('');
+
+        roundTabsEl.querySelectorAll('[data-select-round]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.selectedRound = Number(btn.getAttribute('data-select-round'));
+            state.printModeAll = false;
+            saveState();
+            renderApp();
+          });
+        });
+      }
+
+      // Filter button styling
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        const f = btn.getAttribute('data-filter');
+        const active = state.statusFilter === f;
+        btn.className = active
+          ? 'filter-btn px-2.5 py-1 text-[11px] font-semibold rounded border border-ink bg-ink text-paper transition cursor-pointer'
+          : 'filter-btn px-2.5 py-1 text-[11px] font-semibold rounded border border-rule bg-paper text-muted hover:text-ink transition cursor-pointer';
+      });
+
+      // Print toggle button styling
+      const printBtn = document.getElementById('btn-print-view');
+      if (printBtn) {
+        if (state.printModeAll) {
+          printBtn.className = 'px-3 py-1.5 text-xs font-semibold rounded-lg border border-ink bg-ink text-paper transition cursor-pointer';
+          printBtn.textContent = '단일 회차 보기로 복귀';
+        } else {
+          printBtn.className = 'px-3 py-1.5 text-xs font-medium rounded-lg border border-rule bg-paper hover:bg-wash text-ink transition cursor-pointer';
+          printBtn.textContent = '전체 보기 / 인쇄용';
+        }
+      }
+    }
+
+    function renderQuestionItem(q, index) {
+      const val = state.userAnswers[q.id] || '';
+      const isDone = Boolean(state.completed[q.id]);
+      const isOpen = Boolean(state.openAnswers[q.id]);
+      const grade = state.grading[q.id] || null;
+
+      let statusBadge = '';
+      if (grade === 'correct') {
+        statusBadge = `<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-700 dark:bg-emerald-600 text-white">정답 일치</span>`;
+      } else if (grade === 'review') {
+        statusBadge = `<span class="text-[11px] font-semibold px-2 py-0.5 rounded border border-amber-500/60 bg-amber-500/15 text-amber-800 dark:text-amber-300">모범답안 대조 필요</span>`;
+      }
+
+      const quickKeepButton =
+        q.round === 3
+          ? `<button
+              type="button"
+              data-q-keep-o="${q.id}"
+              class="px-2.5 py-1 text-xs font-bold rounded-md border border-ink bg-paper hover:bg-ink hover:text-paper text-ink transition cursor-pointer"
+              title="문법적으로 옳으므로 O 입력"
+            >
+              O (그대로 두기)
+            </button>`
+          : '';
+
+      const inputFieldHtml =
+        q.round === 4
+          ? `<textarea
+              data-q-input="${q.id}"
+              rows="2"
+              placeholder="스페인어 작문 답안을 입력하세요..."
+              class="es-copy input-surface w-full mt-2.5 px-3 py-2 text-sm rounded-lg border placeholder:text-muted focus:outline-none focus:border-ink transition"
+            >${escapeHtml(val)}</textarea>`
+          : `<input
+              type="text"
+              data-q-input="${q.id}"
+              value="${escapeHtml(val)}"
+              placeholder="${
+                q.round === 3
+                  ? '틀린 부분을 고쳐 쓰거나, 옳으면 O 를 입력하세요...'
+                  : '답안을 입력하세요...'
+              }"
+              class="es-copy input-surface w-full mt-2.5 px-3 py-2 text-sm rounded-lg border placeholder:text-muted focus:outline-none focus:border-ink transition"
+            />`;
+
+      return `
+        <article class="question-item p-4 rounded-xl border ${
+          isDone ? 'border-ink/40 bg-wash' : 'border-rule bg-paper'
+        } transition">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-xs font-bold text-ink tabular-nums">${index + 1}.</span>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded surface-chip text-ink border">
+                ${escapeHtml(q.lessonTitle)} · ${q.round}차
+              </span>
+              ${statusBadge}
+            </div>
+
+            <label class="inline-flex items-center gap-1.5 text-xs font-medium text-muted hover:text-ink cursor-pointer select-none no-print">
+              <input
+                type="checkbox"
+                data-q-complete="${q.id}"
+                ${isDone ? 'checked' : ''}
+                class="w-3.5 h-3.5 rounded border-rule accent-current cursor-pointer"
+              />
+              <span>완료 체크</span>
+            </label>
+          </div>
+
+          <p class="es-copy text-sm sm:text-[15px] font-medium text-ink mt-2 leading-relaxed">
+            ${escapeHtml(q.prompt)}
+          </p>
+
+          ${inputFieldHtml}
+
+          <div class="mt-2.5 flex flex-wrap items-center gap-2 no-print">
+            ${quickKeepButton}
+            <button
+              type="button"
+              data-q-check="${q.id}"
+              class="px-2.5 py-1 text-xs font-semibold rounded-md border border-ink bg-paper hover:bg-wash text-ink transition cursor-pointer"
+            >
+              정답 확인
+            </button>
+            <button
+              type="button"
+              data-q-reveal="${q.id}"
+              class="px-2.5 py-1 text-xs font-medium rounded-md border border-rule bg-paper hover:bg-wash text-muted hover:text-ink transition cursor-pointer"
+            >
+              ${isOpen ? '모범답안·해설 숨기기' : '모범답안·해설 보기'}
+            </button>
+          </div>
+
+          <div class="answer-panel mt-3 p-3 rounded-lg border border-rule bg-wash text-xs sm:text-[13px] space-y-1.5 ${
+            isOpen ? '' : 'hidden'
+          }">
+            <div>
+              <span class="font-bold text-ink">정답 / 모범답안:</span>
+              <span class="es-copy font-semibold text-ink ml-1">${escapeHtml(q.answer)}</span>
+            </div>
+            <div class="text-muted leading-relaxed">
+              <span class="font-semibold text-ink">해설:</span>
+              ${escapeHtml(q.explanation)}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderRoundSection(lessonObj, roundObj) {
+      const filteredQs = filterQuestions(roundObj.questions);
+      const listHtml =
+        filteredQs.length > 0
+          ? filteredQs.map((q) => {
+              const originalIndex = roundObj.questions.findIndex((item) => item.id === q.id);
+              return renderQuestionItem(q, originalIndex);
+            }).join('')
+          : `<div class="p-6 text-center text-xs text-muted border border-dashed border-rule rounded-xl">선택한 필터 조건에 해당하는 문항이 없습니다.</div>`;
+
+      return `
+        <section class="round-section rounded-2xl border border-rule bg-paper p-5 sm:p-6">
+          <div class="pb-3.5 border-b border-rule flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold px-2 py-0.5 rounded bg-ink text-paper">
+                  ${escapeHtml(lessonObj.title)}
+                </span>
+                <h2 class="text-base sm:text-lg font-bold text-ink">
+                  ${escapeHtml(roundObj.name)}
+                </h2>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                ${escapeHtml(lessonObj.topic)}
+              </p>
+            </div>
+            <span class="text-xs font-semibold text-muted tabular-nums no-print">
+              표시 ${filteredQs.length} / 전체 ${roundObj.questions.length}문항
+            </span>
+          </div>
+
+          <p class="text-xs sm:text-[13px] font-medium text-ink/90 mt-3.5 mb-3">
+            ${escapeHtml(roundObj.instruction)}
+          </p>
+
+          <div class="grid grid-cols-1 gap-3">
+            ${listHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function checkSingleQuestion(q) {
+      const userVal = state.userAnswers[q.id] || '';
+      const matched = isAnswerMatch(userVal, q.answer);
+      state.grading[q.id] = matched ? 'correct' : 'review';
+      if (matched) {
+        state.completed[q.id] = true;
+      }
+      state.openAnswers[q.id] = true;
+    }
+
+    function findQuestionById(qId) {
+      for (const lesson of EXAM_DATA) {
+        for (const round of lesson.rounds) {
+          const found = round.questions.find((q) => q.id === qId);
+          if (found) return found;
+        }
+      }
+      return null;
+    }
+
+    function insertCharAtCursor(ch) {
+      if (!lastFocusedInput || !document.body.contains(lastFocusedInput)) {
+        showToast('먼저 답안을 입력할 칸을 클릭하세요.');
+        return;
+      }
+      const start = lastFocusedInput.selectionStart ?? lastFocusedInput.value.length;
+      const end = lastFocusedInput.selectionEnd ?? lastFocusedInput.value.length;
+      const current = lastFocusedInput.value;
+      lastFocusedInput.value = current.slice(0, start) + ch + current.slice(end);
+      lastFocusedInput.focus();
+      lastFocusedInput.setSelectionRange(start + ch.length, start + ch.length);
+
+      const qId = lastFocusedInput.getAttribute('data-q-input');
+      if (qId) {
+        state.userAnswers[qId] = lastFocusedInput.value;
+        saveState();
+      }
+    }
+
+    function renderCharButtons() {
+      const el = document.getElementById('char-helper-buttons');
+      if (!el) return;
+      el.innerHTML = SPANISH_CHARS.map(
+        (ch) => `
+          <button
+            type="button"
+            data-char="${ch}"
+            class="es-copy w-7 h-7 text-xs font-semibold rounded border border-rule bg-paper hover:bg-ink hover:text-paper text-ink transition cursor-pointer"
+            title="특수문자 ${ch} 입력"
+          >${ch}</button>
+        `
+      ).join('');
+
+      el.querySelectorAll('[data-char]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          insertCharAtCursor(btn.getAttribute('data-char'));
+        });
+      });
+    }
+
+    function renderApp() {
+      const container = document.getElementById('exam-container');
+      if (!container) return;
+
+      const lessonObj = getCurrentLessonObj();
+      const printTitleEl = document.getElementById('print-doc-title');
+      if (printTitleEl) {
+        printTitleEl.textContent = `스페인어 시험 대비 연습문제 (${lessonObj.title} · ${
+          state.printModeAll ? '1차~4차 전체' : `${state.selectedRound}차`
+        })`;
+      }
+
+      if (state.printModeAll) {
+        container.innerHTML = lessonObj.rounds
+          .map((roundObj) => renderRoundSection(lessonObj, roundObj))
+          .join('');
+      } else {
+        const roundObj = getCurrentRoundObj();
+        container.innerHTML = renderRoundSection(lessonObj, roundObj);
+      }
+
+      updateProgressAndTabs();
+      bindDynamicEvents();
+    }
+
+    function bindDynamicEvents() {
+      document.querySelectorAll('[data-q-input]').forEach((el) => {
+        el.addEventListener('focus', () => {
+          lastFocusedInput = el;
+        });
+        el.addEventListener('input', () => {
+          const qId = el.getAttribute('data-q-input');
+          state.userAnswers[qId] = el.value;
+          saveState();
+        });
+      });
+
+      document.querySelectorAll('[data-q-complete]').forEach((chk) => {
+        chk.addEventListener('change', () => {
+          const qId = chk.getAttribute('data-q-complete');
+          state.completed[qId] = chk.checked;
+          saveState();
+          renderApp();
+        });
+      });
+
+      document.querySelectorAll('[data-q-keep-o]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const qId = btn.getAttribute('data-q-keep-o');
+          const q = findQuestionById(qId);
+          if (!q) return;
+          state.userAnswers[qId] = 'O';
+          checkSingleQuestion(q);
+          saveState();
+          renderApp();
+        });
+      });
+
+      document.querySelectorAll('[data-q-check]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const qId = btn.getAttribute('data-q-check');
+          const q = findQuestionById(qId);
+          if (!q) return;
+          checkSingleQuestion(q);
+          saveState();
+          renderApp();
+        });
+      });
+
+      document.querySelectorAll('[data-q-reveal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const qId = btn.getAttribute('data-q-reveal');
+          state.openAnswers[qId] = !state.openAnswers[qId];
+          saveState();
+          renderApp();
+        });
+      });
+    }
+
+    function bindGlobalEvents() {
+      const themeBtn = document.getElementById('btn-theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', toggleTheme);
+      }
+
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.statusFilter = btn.getAttribute('data-filter');
+          saveState();
+          renderApp();
+        });
+      });
+
+      document.getElementById('btn-check-round').addEventListener('click', () => {
+        const lessonObj = getCurrentLessonObj();
+        const targetRounds = state.printModeAll ? lessonObj.rounds : [getCurrentRoundObj()];
+        let correctCount = 0;
+        let totalCount = 0;
+
+        targetRounds.forEach((r) => {
+          r.questions.forEach((q) => {
+            totalCount += 1;
+            checkSingleQuestion(q);
+            if (state.grading[q.id] === 'correct') correctCount += 1;
+          });
+        });
+
+        saveState();
+        renderApp();
+        showToast(`채점 완료: ${correctCount} / ${totalCount}문항 정답 일치`);
+      });
+
+      document.getElementById('btn-toggle-all-answers').addEventListener('click', () => {
+        const lessonObj = getCurrentLessonObj();
+        const targetRounds = state.printModeAll ? lessonObj.rounds : [getCurrentRoundObj()];
+        const questions = targetRounds.flatMap((r) => r.questions);
+        const allOpen = questions.length > 0 && questions.every((q) => state.openAnswers[q.id]);
+
+        questions.forEach((q) => {
+          state.openAnswers[q.id] = !allOpen;
+        });
+
+        saveState();
+        renderApp();
+        showToast(!allOpen ? '현재 화면의 모범답안을 모두 열었습니다.' : '모범답안을 모두 숨겼습니다.');
+      });
+
+      document.getElementById('btn-print-view').addEventListener('click', () => {
+        state.printModeAll = !state.printModeAll;
+        saveState();
+        renderApp();
+        if (state.printModeAll) {
+          showToast('선택한 과의 1차~4차 전체 보기 모드입니다. 브라우저 인쇄(Ctrl+P)를 이용할 수 있습니다.');
+        }
+      });
+
+      document.getElementById('btn-reset-round').addEventListener('click', () => {
+        const lessonObj = getCurrentLessonObj();
+        const targetRounds = state.printModeAll ? lessonObj.rounds : [getCurrentRoundObj()];
+        targetRounds.forEach((r) => {
+          r.questions.forEach((q) => {
+            delete state.userAnswers[q.id];
+            delete state.completed[q.id];
+            delete state.grading[q.id];
+            delete state.openAnswers[q.id];
+          });
+        });
+        saveState();
+        renderApp();
+        showToast('현재 회차의 답안과 채점 기록이 초기화되었습니다.');
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      renderCharButtons();
+      bindGlobalEvents();
+      renderApp();
+    });
+  </script>
+</body>
+</html>
